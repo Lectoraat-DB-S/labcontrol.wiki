@@ -10,6 +10,7 @@ Daarnaast is er in semester 2 van studiejaar 2023-2024 geëxperimenteerd met het
 # Downloaden en installeren van Python
 In de installer map zitten een aantal .ps1 bestanden die a) een installer van python van een internetlocatie downloaden en b) de installer uitvoert. De installer vraagt van het systeem de Downloads locatie van de uitvoerende user op. Dit script werkt in een een powershell, maar je kunt het script niet uitvoeren door er dubbel op te klikken. Daarvoor is er het bestand runinstaller.bat.
 
+Tijdens test van de installer.bat en bijpassende powershell script viel het volgende op.
 Hoewel dit prima werkt, moet een student na downloaden van beide files 'deblokkeren'. Dat is vervelend.
 
 
