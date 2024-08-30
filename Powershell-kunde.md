@@ -1,0 +1,1 @@
+pwsh -> shortcut for Powershell executable: zie link:[hier](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pwsh?view=powershell-7.4)
