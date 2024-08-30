@@ -1,4 +1,4 @@
-Crafting a Standalone Executable with PyInstaller
+bron: zie link[link](https://medium.com/@moraneus/crafting-a-standalone-executable-with-pyinstaller-f9a99ea24432)
 [Moraneus](https://medium.com/@moraneus?source=post_page-----f9a99ea24432--------------------------------)
 
 Moraneus
