@@ -1,4 +1,4 @@
-bron: zie 
+bron: zie [link](https://medium.com/@moraneus/crafting-a-standalone-executable-with-pyinstaller-f9a99ea24432)
 
 
 Creating an executable from a Python script can significantly ease the distribution and execution process, making your application more accessible to users without Python installed. PyInstaller is a popular tool that simplifies this process by packaging Python scripts into standalone executables for Windows, Linux, and macOS. Here’s a comprehensive guide to using PyInstaller to create an executable from a Python script.
