@@ -1,4 +1,4 @@
-Om zelf aan de slag te gaan met Labcontrol, moet minimaal de volgende software op de PC geïnstalleerd worden:
+Om zelf aan de slag met Labcontrol te kunnen gaan, moeten er op jouw laptop/PC tenminste de volgende softwarepakketten geïnstalleerd worden:
 * VISA.
 * Python.
-* Pythonscripts van deze repo.   
+* Pythonscripts uit deze repo.   
