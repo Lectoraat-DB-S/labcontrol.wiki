@@ -43,7 +43,9 @@ Er moeten 2 pakketten worden gedownload:
 2. Installer WinPyhon: dubbelklik op de installer. Een popup verschijnt. Vul in `c:\`. 
 ![afbeelding](https://github.com/user-attachments/assets/e1c949a1-375b-4267-88f1-073413504eaa)
 
-Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". In deze directory vind je shortcuts naar de benodige software
+Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". In deze directory vind je alle benodigde shortcuts.
+
+## Configuratie WinPython
 
 
 
