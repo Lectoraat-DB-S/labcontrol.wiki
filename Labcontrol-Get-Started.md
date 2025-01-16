@@ -11,16 +11,14 @@ Deze lijst maakt het mogelijk om scripts uit te kunnen voeren. Aanpassen van scr
 <summary>Toelichting test labcontrol met studenten</summary>
 
 Tijdens semester 2 van studiejaar 2023-2024 heb ik labcontrol uitgeprobeerd onder een groot aantal studenten van de minor Elektronica.
-Het belangrijkste leerpunt van die test: installatie groot probleem. Die had ik niet zien aankomen, een enorme verrassing dus. De twee mogelijke en naar ik denk de belangrijkste oorzaken zijn: 
-1. Slordigheid. Studenten voerden de stap voor stap handleiding niet foutloos uit. Soms door gebrek aan "Windows ervaring", soms door onzorgvuldigheid of ongeduldigheid of om een andere redenen. 
-2. Windows. Naast de versie 10 of 11 die studenten draaien op welhaast oneindig verschillende hardware, bestaan er vele subversies. Al die variaties hebben zo een eigen verrassende en veelal frustrerend nukjes en vreemde responsie.
+Het belangrijkste leerpunt van die test: installatie groot probleem. Die had ik niet zien aankomen, een enorme verrassing dus. De mogelijke  oorzaken zijn: 
+1. Te veel pakketten. Studenten moesten zelf vier verschillende software pakketten downloaden en installeren. Dat is te veel of te onduidelijk. 
+2. Slordigheid. Studenten voerden de stap voor stap handleiding niet foutloos uit. Soms door gebrek aan "Windows ervaring", soms door onzorgvuldigheid of ongeduldigheid of om een andere redenen. 
+3. Windows. Naast de versie 10 of 11 die studenten draaien op zeer verschillende hardware, kent Windows vele subversies. Elk zo met zijn een eigen verrassende en frustrerende nukjes en onbegrijpelijke reacties.
 
 </details>
 
 
 # Most Easy Install
-Het belangrijkste leerpunt van de labcontrol test met studenten: installatie van de software is lastig een probleem. De twee mogelijke maar belangrijke oorzaken: 
-1. Slordigheid. Studenten voerden de stap voor stap handleiding niet foutloos uit. Soms door gebrek aan "Windows ervaring", soms door onzorgvuldigheid of ongeduldigheid of om een andere redenen. 
-2. Windows. Naast de versie 10 of 11 die studenten draaien op welhaast oneindig verschillende hardware, bestaan er vele subversies. Al die variaties hebben zo een eigen verrassende en veelal frustrerend nukjes en vreemde responsie.
+Door de ervaringen met studenten, zoek ik naar de simpelste manier van installeren. Hoe simpeler, hoe minder kans op fouten. 
 
-1. 
