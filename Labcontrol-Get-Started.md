@@ -40,7 +40,7 @@ Er moeten 2 pakketten worden gedownload:
 
 ## Installatie voorschrift
 1. Installeer VISA: start de installer. Kies alle standaard opties. Wacht tot installer gereed is.
-2. Installer WinPyhon: dubbelklik op de installer. Een popup verschijnt. Vul in c:\. WinPython installer creeert een eigen subdirectory, iets als "WPy64-31241"
+2. Installer WinPyhon: dubbelklik op de installer. Een popup verschijnt. Vul in `c:\`. WinPython installer creeert een eigen subdirectory, iets als "WPy64-31241"
 
 
 
