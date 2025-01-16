@@ -33,8 +33,16 @@ Leo van der Ploeg kwam met de suggestie Google Colab te onderzoeken. Colab biedt
 
 Jupyter Notebook geeft, via Python, de student de mogelijkheid om connectie te maken met fysieke hardware. Daarnaast is Jypyter Notebook een elegante interactieve manier: een tekstverwerker met de kracht van Matlab. 
 
-## Benodigde pakketten.
-1. VISA
+## Minimale benodigde pakketten
+Er moeten 2 pakketten worden gedownload:
+1. VISA driversuite. Link:
+2. WinPython. Link:
+
+## Installatie voorschrift
+a. Installeer VISA
+
+
+
 
 
 
