@@ -31,7 +31,10 @@ Door de ervaringen met studenten, zoek ik naar de simpelste manier van installer
 ## De denkwijze: Jupyter Notebook
 Leo van der Ploeg kwam met de suggestie Google Colab te onderzoeken. Colab biedt een kant en klare cloudbased omgeving voor dataverwerking. Colab draait in een sandbox omgeving, waardoor toegang tot fysieke randapparatuur een probleem is. Google geeft als oplossing hiervoor het draaien van een lokale Jupyter Notebook instanties of Docker image, waarmee Colab verbonden kan worden. Leo adviseerde Jupyter.
 
-Jupyter Notebook geeft, via Python, de student de mogelijkheid om connectie te maken met fysieke hardware. Daarnaast is Jypyter Notebook een elegante interactieve manier: een tekstverwerker met de kracht van Matlab.
+Jupyter Notebook geeft, via Python, de student de mogelijkheid om connectie te maken met fysieke hardware. Daarnaast is Jypyter Notebook een elegante interactieve manier: een tekstverwerker met de kracht van Matlab. 
+
+## Benodigde pakketten.
+1. VISA
 
 
 
