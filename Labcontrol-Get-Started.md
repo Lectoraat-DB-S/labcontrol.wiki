@@ -53,8 +53,8 @@ WinPython is volgens de makers : 'a free open-source portable distribution of th
 ![afbeelding](https://github.com/user-attachments/assets/47ea39e2-2893-4bf9-b422-816a45d2ba5d)
 ### Pyvisa
 WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driver. Die moet zelf binnen Python worden geïnstalleerd:
-* Open de map waarin WinPython is geïnstalleerd en dubbelklik op de `WinPython Command Prompt.exe` shortcut<details><summary>Laat me zien hoe!</summary>Uitgaande `Winpython64-3.12.4.1.exe` met de juiste uitpak directory (c:\), is WinPython te vinden in de map WPy64-31241, zoals te zien is in onderstaande afbeelding ![afbeelding](https://github.com/user-attachments/assets/f9699ff6-c06c-420c-8ca7-a0db380fc465)</details>.
-* Klik op de <details><summary>Laat me zien hoe!</summary>
+* Open de map waarin WinPython is geïnstalleerd en dubbelklik op de `WinPython Command Prompt.exe` shortcut<details><summary>Laat me zien hoe!</summary>Uitgaande `Winpython64-3.12.4.1.exe` met de juiste uitpak directory (c:\), is WinPython te vinden in de map WPy64-31241, zoals te zien is in onderstaande afbeelding ![afbeelding](https://github.com/user-attachments/assets/f9699ff6-c06c-420c-8ca7-a0db380fc465)Er verschijnt een cmd venster(ook wel 'shell' of dos-box genoemd)</details>.
+* Voer<details><summary>Laat me zien hoe!</summary>
 ![afbeelding](https://github.com/user-attachments/assets/3d9a0f61-fae9-48e8-a13c-e795db7f8e1c)
 </details>.
 
