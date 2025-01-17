@@ -49,7 +49,7 @@ Naast de Python scripts van deze repo, moeten er 2 pakketten worden gedownload:
 Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". Het uitpakken duurt even. In de door de installer aangemaakte directory vind je alle shortcuts naar de benodigde software, met name Jupyter Notebook.
 
 ## Configuratie WinPython
-WinPython beoogt een 'portable' 
+WinPython is volgens de makers : 'a free open-source portable distribution of the [Python programming language](https://www.python.org/) for Windows 10/11 and scientific and educational usage.' WinPython is complete set Python, gericht om wetenschappers,  (big) data-scientists en het onderwijs direct 'out-of-the-box' tooling te bieden voor o.a. databewerking en plotting.
 
 
 
