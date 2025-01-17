@@ -34,20 +34,23 @@ Leo van der Ploeg kwam met de suggestie Google Colab te onderzoeken. Colab biedt
 Jupyter Notebook geeft, via Python, de student de mogelijkheid om connectie te maken met fysieke hardware. Daarnaast is Jypyter Notebook een elegante interactieve manier: een tekstverwerker met de kracht van Matlab. 
 
 ## Minimale benodigde pakketten
-Er moeten 2 pakketten worden gedownload:
-1. VISA driversuite. Link:
-2. WinPython. Link:
-Alternatief. In de map 'Installers' van deze repo staan beide installers: versie `ni-visa_24.8_online.exe` van VISA en versie Winpython64-3.12.4.1.exe van WinPython. Beiden gedownload op 16-1-2025.
+Naast de Python scripts van deze repo, moeten er 2 pakketten worden gedownload:
+1. VISA driversuite. Klik [hier](https://www.ni.com/en/support/downloads/drivers/download.ni-visa.html). Om de NI-VISA te kunnen downloaden, moet je inloggen.
+2. WinPython. Klik [hier](https://winpython.github.io/).
+
+**Alternatief**. In de map 'Installers' van deze repo staan beide installers: versie `ni-visa_24.8_online.exe` van VISA en versie Winpython64-3.12.4.1.exe van WinPython. Beiden gedownload op 16-1-2025.
 
 ## Installatie voorschrift
-1. Installeer VISA: start de installer. Kies alle standaard opties. Wacht tot installer gereed is.
+
+1. Installeer VISA: start de installer en kies verder alle standaard opties die eventueel worden aangeboden . Wacht tot installer gereed is.
 2. Installer WinPyhon: dubbelklik op de installer. Een popup verschijnt. Vul in `c:\`. 
 ![afbeelding](https://github.com/user-attachments/assets/e1c949a1-375b-4267-88f1-073413504eaa)
 
-Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". In deze directory vind je alle benodigde shortcuts.
-
+Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". Het uitpakken duurt even. In de door de installer aangemaakte directory vind je alle shortcuts naar de benodigde software, met name Jupyter Notebook.
 
 ## Configuratie WinPython
+WinPython beoogt een 'portable' 
+
 
 
 
