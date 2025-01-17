@@ -38,7 +38,7 @@ Naast de Python scripts van deze repo, moeten er 2 pakketten worden gedownload:
 1. VISA driversuite. Klik [hier](https://www.ni.com/en/support/downloads/drivers/download.ni-visa.html). Om de NI-VISA te kunnen downloaden, moet je inloggen.
 2. WinPython. Klik [hier](https://winpython.github.io/).
 
-**Alternatief**. In de map 'Installers' van deze repo staan beide installers: versie `ni-visa_24.8_online.exe` van VISA en versie Winpython64-3.12.4.1.exe van WinPython. Beiden gedownload op 16-1-2025.
+**Alternatief**. In de map 'Installers' van deze repo staan beide installers: versie `ni-visa_24.8_online.exe` van VISA en versie `Winpython64-3.12.4.1.exe` van WinPython. Beiden gedownload op 16-1-2025. Let op: dit zijn niet de nieuwste versies! Daarvoor wordt verwezen naar de links hierboven.
 
 ## Installatie voorschrift
 
@@ -49,7 +49,21 @@ Naast de Python scripts van deze repo, moeten er 2 pakketten worden gedownload:
 Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". Het uitpakken duurt even. In de door de installer aangemaakte directory vind je alle shortcuts naar de benodigde software, met name Jupyter Notebook.
 
 ## Configuratie WinPython
-WinPython is volgens de makers : 'a free open-source portable distribution of the [Python programming language](https://www.python.org/) for Windows 10/11 and scientific and educational usage.' WinPython is complete set Python, gericht om wetenschappers,  (big) data-scientists en het onderwijs direct 'out-of-the-box' tooling te bieden voor o.a. databewerking en plotting.
+WinPython is volgens de makers : 'a free open-source portable distribution of the [Python programming language](https://www.python.org/) for Windows 10/11 and scientific and educational usage.' WinPython is Python met een hele set aan leuke bibliotheken voor geïnstalleerd, zodat wetenschappers,  (big) data-scientists en studenten 'out-of-the-box' naar hartelust hun data kunnen manipuleren, modellen kunnen trainen en het resultaat op enorm veel manieren kunnen plotten. Erg handig!
+![afbeelding](https://github.com/user-attachments/assets/47ea39e2-2893-4bf9-b422-816a45d2ba5d)
+### Pyvisa
+WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driver. Die moet binnen Python zelf worden geïnstalleerd:
+* Open de map waarin WinPython is geinstalleerd.
+<details>
+<summary>Laat me zien hoe!</summary>
+bla
+</details>
+* Dubbelklik op 
+
+![afbeelding](https://github.com/user-attachments/assets/f9699ff6-c06c-420c-8ca7-a0db380fc465)
+
+![afbeelding](https://github.com/user-attachments/assets/3d9a0f61-fae9-48e8-a13c-e795db7f8e1c)
+
 
 
 
