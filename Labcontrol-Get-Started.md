@@ -54,11 +54,11 @@ WinPython is volgens de makers : 'a free open-source portable distribution of th
 ### Pyvisa
 WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driver. Die moet binnen Python zelf worden geïnstalleerd:
 * Open de map waarin WinPython is geïnstalleerd.
-* Klik op de shortcut.
 <details>
 <summary>Laat me zien hoe!</summary>
 bla
 </details>
+* Klik op de shortcut.
 
 <details>
 <summary>Laat me zien hoe!</summary>
