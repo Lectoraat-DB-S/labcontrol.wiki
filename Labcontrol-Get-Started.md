@@ -37,6 +37,7 @@ Jupyter Notebook geeft, via Python, de student de mogelijkheid om connectie te m
 Er moeten 2 pakketten worden gedownload:
 1. VISA driversuite. Link:
 2. WinPython. Link:
+Alternatief. In de map 'Installers' van deze repo staan beide installers: versie `ni-visa_24.8_online.exe` van VISA en versie Winpython64-3.12.4.1.exe van WinPython. Beiden gedownload op 16-1-2025.
 
 ## Installatie voorschrift
 1. Installeer VISA: start de installer. Kies alle standaard opties. Wacht tot installer gereed is.
@@ -45,7 +46,9 @@ Er moeten 2 pakketten worden gedownload:
 
 Klik op Extract. De installer creëert vervolgens een nieuwe subdirectory, zoiets als "WPy64-31241". In deze directory vind je alle benodigde shortcuts.
 
+
 ## Configuratie WinPython
+
 
 
 
