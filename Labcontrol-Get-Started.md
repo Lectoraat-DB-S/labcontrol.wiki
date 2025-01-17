@@ -58,6 +58,8 @@ WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driv
 ![afbeelding](https://github.com/user-attachments/assets/3d9a0f61-fae9-48e8-a13c-e795db7f8e1c)
 </details>.
 
+Hiermee is jouw computer klaar voor het gebruiken van labcontrol!
+
 
 
 
