@@ -58,7 +58,7 @@ WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driv
 <summary>Laat me zien hoe!</summary>
 bla
 </details>
-* Dubbelklik op de `WinPython Command Prompt.exe` shortcut.
+* Dubbelklik op de WinPython Command Prompt.exe shortcut.
 <details>
 <summary>Laat me zien hoe!</summary>
 bla
