@@ -58,6 +58,7 @@ WinPython mist maar één ding: een koppeling vanuit Python naar de NI-VISA driv
 <details>
 <summary>Laat me zien hoe!</summary>
 ![afbeelding](https://github.com/user-attachments/assets/f9699ff6-c06c-420c-8ca7-a0db380fc465)
+
 ![afbeelding](https://github.com/user-attachments/assets/3d9a0f61-fae9-48e8-a13c-e795db7f8e1c)
 </details>.
 
