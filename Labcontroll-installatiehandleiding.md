@@ -1,7 +1,7 @@
 # De installatiehandleiding (concept!) is:
 1. Download labcontrol.exe via deze <<link>>.
 2. Verplaats labcontrol naar een gewenste plek op de HDD. Let op: geen spaties in de mapnaam. Suggestie: zet de sfx in de root, dus ”c:\”.
-3.Pak de sfx uit, wat behoorlijk wat tijd kost. Het uitpakken kun je starten door te dubbelklikken op labcontrol.exe. De SFX maakt zelf een subdirectory “WPy64-31241” aan. Hierin worden alle relevante shortcuts en software ingezet. Deze directory wordt hierbij ROOTDIR_LABCONTROL genoemd.
+3.Pak de sfx uit, wat behoorlijk wat tijd kost. Het uitpakken kun je starten door te dubbelklikken op labcontrol.exe. De SFX maakt zelf een subdirectory “WPy64-31241” aan. Hierin worden alle relevante shortcuts en software gezet. Deze directory wordt hierbij ROOTDIR_LABCONTROL genoemd.
 4. Nadat de installer alles heeft ingepakt, open de zojuist aangemaakt ROOTDIR_LABCONTROL
 5. Start Jupyter Notebook, door op de snelkoppeling te klikken.
 6. Open, via het Jupyter Notebook startscherm, het bestand getStarted.ipynb
