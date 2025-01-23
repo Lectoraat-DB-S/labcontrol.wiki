@@ -5,7 +5,7 @@
 4. Dubbelklik op labcontrol.exe. De installer maakt als eerste een subdirectory “labcontrol” aan. Daarin wordt alle benodigde software gezet en relevante snelkoppelingen aangemaakt. Deze directory wordt vanaf nu kortweg root genoemd. Let op: het uitpakken van de software door de installer kan een poosje duren!
 4. Wacht tot installer klaar is met installeren. Open nu de zojuist aangemaakte root map met de Windows Verkenner.
 5. Start Jupyter Notebook, doet dat via de snelkoppeling in de root map. Er verschijnt een CMD shell, waarin een Jupyter Notebook Server instantie wordt opgestart. Er wordt ook een webpagina geopend, waarin het startscherm van Jupyter Notebook wordt getoond.
-6. Open het bestand getStarted.ipynb. **Let op: niet openen via Windows Verkenner!! Alleen openen via het Jupyter Notebook startscherm!!!**
+6. Voor een complete de installatie van labcontrol is een Windows VISA driver nodig. Het opstarten van de installer voor deze driver gaat via een Jupyter Notebook pagina. Open het bestand getStarted.ipynb. **Let op: niet openen via Windows Verkenner!! Alleen openen via het Jupyter Notebook startscherm!!!**
 7. Lees de uitleg en instructie goed door. Voer het codeblok onderaan de pagina uit.
 8. Nadat de driver volledig is geïnstalleerd, kun je dit notebook sluiten. De computer is labcontrol ready!
 
