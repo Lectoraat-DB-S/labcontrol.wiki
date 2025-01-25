@@ -1,3 +1,6 @@
+Om Ni-driver automatisch en stil te installeren:
+ni-visa_24.8_online.exe /q /AcceptLicenses yes
+
 Zie deze links:
 
 https://knowledge.ni.com/KnowledgeArticleDetails?id=kA03q000000YIUlCAO&l=nl-NL
