@@ -34,5 +34,7 @@ Met het commando start "" /wait "ni-488.2_25.0_online.exe" --quiet--accept-eulas
 ### Dan passively proberen.
 Vervolgens het commando `start "" /wait "ni-488.2_25.0_online.exe" --passive --accept-eulas --prevent-reboot` uitgeprobeerd. Dat is hetzelfde, maar dan wordt er wel een GUI opgestart, waar je verder geen enkele interactie mee kunt hebben. Dat is beter. Dus dat gaan we gebruiken.
 
-## NI software
-
+## NI software installers
+Installers van National Instruments zijn irritant, omdat je op basis van de naam van de installer denkt dat je alleen de drivers voor GPIP IEEE 488 installeert. Niets is minder waar. In onderstaand scherm zie je de indrukwekkende lijst software die in één keer op jouw computer gezet wordt:
+![afbeelding](https://github.com/user-attachments/assets/103d94f8-e4f4-457c-969c-0d81d511c32b)
+Voor het gebruik van labcontrol heb je de server van NI echt niet nodig. Die kan er wel af. Dat mag en kan ook via deze interface, maar liever had je al die software sowieso niet op je PC willen hebben. Als je de installer gewoon opstart, kan je via de GUI wel een aantal pakketten aan of uit zetten. Daar moet wel bij vermeld worden dat de omschrijvingen niet direct relateren aan bovenstaand plaatje. 
