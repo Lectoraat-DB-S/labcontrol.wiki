@@ -10,5 +10,11 @@ Gebaseerd op onderstaande links:
 Maar dat klopt blijkbaar niet. Uitgaande dat voor NI-VISA driver install hetzelfde geldt als voor Labview, legt deze[link](https://forums.ni.com/t5/LabVIEW/LabView-silent-install-not-working/m-p/4371110#M1284704) uit, dat tegenwoordig een 'Package Manager-based installer' gebruikt wordt. Daarmee zijn de command-line parameters ook veranderd. Voor informatie hierover zie:
  https://www.ni.com/docs/en-US/bundle/package-manager/page/automate-installer.html
 
-Het nadeel van de huidige werkwijze, het downloaden en installeren van NI-VISA, is dat je een pakket van heel veel MB's binnen de deur haalt, terwijl je daarvan eigenlijk heel weinig van gebruikt. 
+Het nadeel van de huidige werkwijze, het downloaden en installeren van NI-VISA, is dat je een pakket van heel veel MB's binnen de deur haalt, terwijl je daarvan eigenlijk heel weinig van gebruikt. De vraag: kan dat niet anders, ligt voor de hand. Na een korte zoektocht op de NI site, had ik de volgende driver opties had gevonden:
+* https://sine.ni.com/apps/utf8/niid_web_display.model_page?p_model_id=2126
+* https://www.ni.com/en/support/downloads/drivers/download.ni-device-drivers.html#327643
+* https://www.ni.com/en/support/downloads/drivers/download.gpib-serial-converter-software.html#338006
+* https://www.ni.com/en/support/downloads/drivers/download.ni-linux-device-drivers.html#548386
+* https://www.ni.com/en/support/downloads/drivers/download.ni-488-2.html#559044
+* https://www.ni.com/en/support/downloads/drivers/download.instrument-i-o-assistant.html#348056
 
