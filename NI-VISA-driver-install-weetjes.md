@@ -18,3 +18,6 @@ Het nadeel van de huidige werkwijze, het downloaden en installeren van NI-VISA, 
 * https://www.ni.com/en/support/downloads/drivers/download.ni-488-2.html#559044
 * https://www.ni.com/en/support/downloads/drivers/download.instrument-i-o-assistant.html#348056
 
+De NI device driver download is een zip met een volume van 14Gb!
+Update 26 januari 2025: ik heb ni-488.2_25.0_online.exe silently geïnstalleerd. Daar was de computer wel een poos mee bezig en in die periode heb je geen enkele feedback, dat is ook niet handig.
+
