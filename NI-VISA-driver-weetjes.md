@@ -33,6 +33,7 @@ Met het commando start "" /wait "ni-488.2_25.0_online.exe" --quiet--accept-eulas
 
 ### Dan passively proberen.
 Vervolgens het commando `start "" /wait "ni-488.2_25.0_online.exe" --passive --accept-eulas --prevent-reboot` uitgeprobeerd. Dat is hetzelfde, maar dan wordt er wel een GUI opgestart, waar je verder geen enkele interactie mee kunt hebben. Dat is beter. Dus dat gaan we gebruiken.
+De NI-488.2 installer is voldoende om in Python en via USB en py-VISA de apparatuur vinden (door gebruik te maken van de ResourceManager). 
 
 ## NI software installers
 Installers van National Instruments zijn irritant, omdat je op basis van de naam van de installer denkt dat je alleen de drivers voor GPIP IEEE 488 installeert. Niets is minder waar. In onderstaand scherm zie je de indrukwekkende lijst software die in één keer op jouw computer gezet wordt:
