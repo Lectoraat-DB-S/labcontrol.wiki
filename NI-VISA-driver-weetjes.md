@@ -24,7 +24,20 @@ Het nadeel van de huidige werkwijze, het downloaden en installeren van NI-VISA, 
 * https://www.ni.com/en/support/downloads/drivers/download.instrument-i-o-assistant.html#348056
 
 De NI device driver download is een zip met een volume van 14Gb!
-Update 26 januari 2025: ik heb ni-488.2_25.0_online.exe silently geïnstalleerd. Daar was de computer wel een poos mee bezig en in die periode heb je geen enkele feedback, dat is ook niet handig.
+Op 26 januari 2025 heb ik geëxperimenteerd met commandline installeren. Er blijken twee modus te zijn:
+* passive
+* silent
+
+### Silently eerst
+Met het commando start "" /wait "ni-488.2_25.0_online.exe" --quiet--accept-eulas --prevent-reboot,  heb ik de ni-488.2_25.0_online installer helemaal silently kunnen installeren. Deze info klopt blijkbaar wel. Installeren was succesvol maar dat duurde nogal even en tijdens de installatie kreeg je geen enkele feedback, wat niet handig is.
+
+### Dan passively proberen.
+Vervolgens het commando start "" /wait "ni-488.2_25.0_online.exe" --passive --accept-eulas --prevent-reboot uitgeprobeerd. Dat is hetzelfde, maar dan wordt er wel een GUI opgestart, waar je verder geen enkele interactie mee kunt hebben. Dat is beter. Dus dat gaan we gebruiken.
+
+
+
+
+start "" /wait "ni-488.2_25.0_online.exe" --passive --accept-eulas --prevent-reboot
 
 ## NI software
 
