@@ -1,3 +1,5 @@
+# Command-line control installer
+Doel: stil installeren van de NI-VISA, zodat iemand die met labcontrol wil (of moet) werken, niets hoeft te doen tijdens het installeren van de driver. Dus heb je ook niet een hangende installer, omdat je ergens op 'ja' had moeten klikken. 
 Na enig onderzoek dacht ik dat de instructie om Ni-VISA driver automatisch en stil te installeren was:
 ni-visa_24.8_online.exe /q /AcceptLicenses yes
 
