@@ -1,4 +1,4 @@
-# De installatiehandleiding (concept!) is:
+# Installatiehandleiding labcontrol:
 1. Je krijgt van de practicumbegeleiding een downloadlink naar het bestand labcontrol.exe.
 2. Download het bestand labcontrol.exe naar jouw computer.
 3. Verplaats labcontrol.exe naar de root van jouw HDD. Zeer waarschijnlijk is dat `c:\`.
