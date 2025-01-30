@@ -17,7 +17,7 @@ De kans is groot dat Windows weigert de installer uit te voeren. Dit komt omdat 
 * rechtsklikken op het bestand waarvan je de blokkering wilt verwijderen (Tip: houd shift ingedrukt tijdens het klikken)
 * kies voor 'Eigenschappen'. Als die niet in de lijst staat, kies je voor meer opties.
 * Zet een vinkje in vierkantje bij 'Blokkering opheffen'.
-![afbeelding](https://github.com/user-attachments/assets/932a12eb-6e5b-4d01-bca1-c0dc636ae039)
+![afbeelding](https://github.com/user-attachments/assets/8e4e99bd-3e30-4967-9ff7-900b86454e42)
 
 
 ![afbeelding](https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31)
