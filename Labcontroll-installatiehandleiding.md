@@ -14,6 +14,7 @@ De basis is WinPython, die ik heb uitgebreid door er een VISA installer en de re
 
 # Blokkering opheffen
 Als je zoiets als onderstaand scherm te zien krijgt, betekent dat Windows de executable die je wilt laten uitvoeren niet vertrouwt:
+
 <img src="https://github.com/user-attachments/assets/19957f11-656b-4084-bcf4-0575152f7a50" width="248">
 
 Omdat jij de installer van een externe locatie naar jouw laptop download, is de kans is groot dat Windows weigert die installer uit te voeren. Dit komt omdat Windows per definitie code die van buiten de computer komt, wantrouwt. Het gevolg: de uitvoering wordt geblokkeerd. Gelukkig kun je die blokkering eenvoudig opheffen:
@@ -24,15 +25,15 @@ Omdat jij de installer van een externe locatie naar jouw laptop download, is de 
 Hieronder zie je voorbeeld op een met de browser gedownloade executable:
 1. Shift + rechtermuisklik op het bestand waarvan de blokkering verwijderd moet worden. Kies voor de optie 'Eigenschappen'
 
-![afbeelding](https://github.com/user-attachments/assets/8e4e99bd-3e30-4967-9ff7-900b86454e42)
+<img src="https://github.com/user-attachments/assets/8e4e99bd-3e30-4967-9ff7-900b86454e42" width="300">
 
 2. Een popup verschijnt waarin diverse eigenschappen van het bestand worden weergegeven. Onder in het venster kun is te zien dat het vinkje mist: Windows vertrouwt dit bestand niet, omdat het van buiten de computer komt. Uitvoering wordt geblokt.
 
-![afbeelding](https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31)
+<img src="https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31" width="300">
 
 3. Hef de blokkering op, door het vinkje te zetten middels klikken op het vierkantje. Klik op toepassen en dan op OK.
  
-![afbeelding](https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8)
+<img src="https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8" width="300">
 
 
   
