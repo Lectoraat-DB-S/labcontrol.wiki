@@ -19,14 +19,16 @@ De kans is groot dat Windows weigert de installer uit te voeren. Dit komt omdat 
 * Zet een vinkje in vierkantje bij 'Blokkering opheffen'.
 
 Hieronder zie je voorbeeld op een met de browser gedownloade executable:
-1. Shift + rechtermuisklik op het bestand waarvan de blokkering verwijderd moet worden
+1. Shift + rechtermuisklik op het bestand waarvan de blokkering verwijderd moet worden. Kies voor de optie 'Eigenschappen'
 
 ![afbeelding](https://github.com/user-attachments/assets/8e4e99bd-3e30-4967-9ff7-900b86454e42)
 
-2. Bla
+2. Een popup verschijnt waarin diverse eigenschappen van het bestand worden weergegeven. Onder in het venster kun is te zien dat het vinkje mist: Windows vertrouwt dit bestand niet, omdat het van buiten de computer komt. Uitvoering wordt geblokt.
+
 ![afbeelding](https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31)
 
-3. Bla
+3. Hef de blokkering op, door het vinkje te zetten middels klikken op het vierkantje.
+ 
 ![afbeelding](https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8)
 
 
