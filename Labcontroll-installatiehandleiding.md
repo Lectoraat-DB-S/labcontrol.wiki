@@ -27,7 +27,7 @@ Hieronder zie je voorbeeld op een met de browser gedownloade executable:
 
 ![afbeelding](https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31)
 
-3. Hef de blokkering op, door het vinkje te zetten middels klikken op het vierkantje.
+3. Hef de blokkering op, door het vinkje te zetten middels klikken op het vierkantje. Klik op toepassen en dan op OK.
  
 ![afbeelding](https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8)
 
