@@ -11,3 +11,18 @@
 
 # Achtergrond info
 De basis is WinPython, die ik heb uitgebreid door er een VISA installer en de relevante labcontrol python scripts eraan toe te voegen. Het mooie van WinPython: het is een zelfstandige, losdraaiende Python distro voor Windows. Registreren binnen Windows hoeft niet: pleur de WinPython directory ergens op je computer en runnen maar. Ben je er klaar mee, verwijder je de directory en je bent ervan af, zonder dat je blijft zitten met een nog zwaarder vervuilde WinReg. WinPython heeft naast plotting zo’n beetje alle leuke wiskundige en data-analytische pakketten aan boord met daarbij ook Jupyter. 
+
+# Blokkering opheffen
+De kans is groot dat Windows weigert de installer uit te voeren. Dit komt omdat Windows per definitie code die van buiten de computer komt, wantrouwt met als gevolg dat de uitvoering van die code geblokkeerd wordt. Die blokkering kun je zelf eenvoudig opheffen:
+* rechtsklikken op het bestand waarvan je de blokkering wilt verwijderen (Tip: houd shift ingedrukt tijdens het klikken)
+* kies voor 'Eigenschappen'. Als die niet in de lijst staat, kies je voor meer opties.
+* Zet een vinkje in vierkantje bij 'Blokkering opheffen'.
+![afbeelding](https://github.com/user-attachments/assets/932a12eb-6e5b-4d01-bca1-c0dc636ae039)
+
+
+![afbeelding](https://github.com/user-attachments/assets/32f251ba-c506-4b17-8764-335477d18e31)
+
+![afbeelding](https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8)
+
+
+  
