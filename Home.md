@@ -12,3 +12,7 @@ The desire to control equipment remotely goes back to the very early days of com
 
 
 Oscilloscoopkunde: zie https://www.tek.com/en/documents/primer/oscilloscope-systems-and-controls
+
+##References
+<a id="1">[1]</a> 
+https://www.hp9845.net/9845/tutorials/hpib/
