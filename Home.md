@@ -5,6 +5,7 @@ Labcontrol is software for controlling typical lab devices such as functiongener
 
 # What do you want to control in your Lab
 A typical setup of an electronic laboratory is de gathering of a number of measurement equipment like a power supply, an oscilloscope etc. The picture below show such a setup.
+![afbeelding](https://github.com/user-attachments/assets/72c1beac-636a-4d19-b07d-2c733df1b43b)
 
  
 
