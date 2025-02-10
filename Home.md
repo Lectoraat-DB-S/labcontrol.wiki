@@ -3,6 +3,11 @@ Welcome to the labcontrol wiki!
 # Labcontrol 
 Labcontrol is software for controlling typical lab devices such as functiongenerators, power supplies and oscilloscopes. Labcontrol uses VISA to access the instruments and will be written in Python. See: [VISA Product Page](https://www.ni.com/nl-nl/shop/product/ni-visa.html)  
 
+# What do you want to control in your Lab
+A typical setup of an electronic laboratory is de gathering of a number of measurement equipment like a power supply, an oscilloscope etc. The picture below show such a setup.
+
+ 
+
 ## Why Labcontrol
 Labcontrol is a system in development for circumventing some of today’s ‘educational trends ’ such as insufficient reading skills and having difficulties to memorize some important rules of thumbs. These problems prevent students from doing their labs the right way, yielding to incorrect measurements and there confusing results, preventing them to learn effectively. Labcontrol: a combination of “electronic laboratory” and “digital control”. It aims to  control test and measurement device to be found at a lab bench  of an educational institute and trying help the student during its lab, by forcing correct order of each step of the measurement, by assessing the results of each step and to check the final results and conclusions drawn by the student.
 VISA is the standard for configuring, programming, and troubleshooting instrumentation systems. It's owned and maintained by National Instrument. 
