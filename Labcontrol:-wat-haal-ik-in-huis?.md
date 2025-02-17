@@ -9,7 +9,7 @@ In onderstaande paragrafen wordt nader uitgelegd waarom deze pakketten zijn geko
 
 Elk serieus meetapparaat heeft, naast de functionele aansluitbussen op de voorkant, extra diagnostische aansluitingen op de achterkant. Op de achterkant vind je o.a. aansluitingen voor synchronisatie (in- of output BNC connectoren) en remote control. In onderstaand figuur zie je een meetapparaat van een iets beter merk met een flink aantal aansluitingen op de achterkant. 
 
-![alt text](image.png)
+![afbeelding](https://github.com/user-attachments/assets/73e22645-5a29-4b40-8f48-57dd14e3ada8)
 
 Alleen de remote control bussen op de achterkant zijn van belang voor labcontrol, bovenstaand plaatje. Om met verschillende bussen te kunnen communiceren, moet er op een Windows computer de NI-VISA driver geïnstalleerd worden. National Instruments (NI) is het bedrijf dat de zogenaamde Virtual Instrument System Architecture (VISA) beheert. De taak van VISA is te zorgen voor een standaard control interface, voor alle gangbare meetbussen.
 In onderstaand plaatje geeft het concept grafisch weer.
