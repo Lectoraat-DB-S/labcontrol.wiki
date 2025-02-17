@@ -4,12 +4,12 @@ Een voorzichtige conclusie na 20 jaar bachelor onderwijs is dat studenten Bsc. E
 In onderstaande figuur wordt schematisch weergegeven hoe een werkbank in het elektronica lab (T3.62) eruit ziet.
 ![conceptLabcontrol-werkbankKaal drawio](https://github.com/user-attachments/assets/01d2f72d-58ed-44e2-9e78-ca55f7495517)
 
-
 Het doen van meting is normaal gesproken om te bepalen of een systeem voldoet aan vooraf gestelde eisen. Tijdens een practicum, waar metingen worden uitgevoerd als onderdeel van een vak binnen een leerlijn, ligt dat iets anders. De reden om metingen door studenten te laten uitvoeren, is laten zien dat de theorie ook echt werkt. Een goed uitgevoerde meting geeft de student kans om aan de abstracte theorie een fysieke betekenis te geven. En dat is een enorme belangrijke leerervaring.
 
 Voordat er tijdens een practicum metingen gedaan kunnen worden, zal er eerst een schakeling opgebouwd moeten worden. Daarna moet deze schakeling (Device Under Test) worden aangesloten op bijvoorbeeld labvoeding, functiegenerator en oscilloscoop:
 
-![image.png](attachment:image.png)
+![conceptLabcontrol-werkbankDUThandmatig drawio](https://github.com/user-attachments/assets/5be3ed75-036c-4e8a-83fb-2ab51e9ddcc0)
+
 
 Een meting aan een DUT wordt meestal als volt uitgevoerd:
 1. De DUT wordt volgens de voorschriften opgebouwd.
