@@ -1,1 +1,0 @@
-Wat is de makkelijkste manier om te beginnen met Labcontrol, als alle software op jouw machine staat?
