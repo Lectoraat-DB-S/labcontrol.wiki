@@ -9,9 +9,6 @@
 7. Labcontrol leunt voor de werking zwaar op National Instrument's VISA driver. Installeer deze driver als je dat nog niet gedaan hebt, door het uitvoeren van het codeblok
 8. Het laatste codeblok bevat de instructie om de Python binding te installeren. Voer dit codeblok pas uit, als de installatie van VISA volledig afgerond is.
 
-# Achtergrond info
-De basis is WinPython, die ik heb uitgebreid door er een VISA installer en de relevante labcontrol python scripts eraan toe te voegen. Het mooie van WinPython: het is een zelfstandige, losdraaiende Python distro voor Windows. Registreren binnen Windows hoeft niet: pleur de WinPython directory ergens op je computer en runnen maar. Ben je er klaar mee, verwijder je de directory en je bent ervan af, zonder dat je blijft zitten met een nog zwaarder vervuilde WinReg. WinPython heeft naast plotting zo’n beetje alle leuke wiskundige en data-analytische pakketten aan boord met daarbij ook Jupyter. 
-
 # Blokkering opheffen
 Wanneer je de installer (labcontrol.exe) wilt uitvoeren, is de kans groot dat je geconfronteerd wordt onderstaand scherm:
 <img src="https://github.com/user-attachments/assets/19957f11-656b-4084-bcf4-0575152f7a50" width="248">
@@ -33,6 +30,9 @@ Hieronder zie je voorbeeld op een met de browser gedownloade executable:
 3. Hef de blokkering op, door het vinkje te zetten middels klikken op het vierkantje. Klik op toepassen en dan op OK.
  
 <img src="https://github.com/user-attachments/assets/721ef910-efdb-4a23-a032-3ea386005aa8" width="300">
+
+# Achtergrond info
+De basis is WinPython, die ik heb uitgebreid door er een VISA installer en de relevante labcontrol python scripts eraan toe te voegen. Het mooie van WinPython: het is een zelfstandige, losdraaiende Python distro voor Windows. Registreren binnen Windows hoeft niet: pleur de WinPython directory ergens op je computer en runnen maar. Ben je er klaar mee, verwijder je de directory en je bent ervan af, zonder dat je blijft zitten met een nog zwaarder vervuilde WinReg. WinPython heeft naast plotting zo’n beetje alle leuke wiskundige en data-analytische pakketten aan boord met daarbij ook Jupyter. 
 
 
   
