@@ -16,7 +16,7 @@ De basis is WinPython, die ik heb uitgebreid door er een VISA installer en de re
 Wanneer je de installer (labcontrol.exe) wilt uitvoeren, is de kans groot dat je geconfronteerd wordt onderstaand scherm:
 <img src="https://github.com/user-attachments/assets/19957f11-656b-4084-bcf4-0575152f7a50" width="248">
 
-Omdat jij de installer van een externe locatie naar jouw laptop download, is de kans is groot dat Windows weigert die installer uit te voeren. Dit komt omdat Windows per definitie code die van buiten de computer komt, wantrouwt. Het gevolg: de uitvoering wordt geblokkeerd. Gelukkig kun je die blokkering eenvoudig opheffen:
+Omdat de installer van een externe locatie naar jouw laptop gedownload wordt, is de kans is groot dat Windows weigert die installer uit te voeren. Windows wantrouwt per definitie uitvoerbare code die van buiten komt. Gelukkig kun je deze blokkering eenvoudig verwijderen:
 * rechtsklikken op het bestand waarvan je de blokkering wilt verwijderen (Tip: houd shift ingedrukt tijdens het klikken)
 * kies voor 'Eigenschappen'. Als die niet in de lijst staat, kies je voor meer opties.
 * Zet een vinkje in vierkantje bij 'Blokkering opheffen'.
