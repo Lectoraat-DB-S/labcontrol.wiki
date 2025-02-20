@@ -28,6 +28,8 @@ devUrls = rm.list_resources()
 for scope in cls.scopeList:
   dev = scope.getDevice(devUrls)
 ```
+Bovenstaande bestaat op het moment alleen nog in een dummy implementatie. Er is een klasse FakeScope, waarvan de methode getDevice() niks anders doet dan een nieuw FakeScope object te retourneren. Niet nuttig, maar zoals hieronder te zien is, één die wel werkt:
+![afbeelding](https://github.com/user-attachments/assets/9f4c5a85-adc4-496c-b48a-63519ee896f1)
 
 
 
