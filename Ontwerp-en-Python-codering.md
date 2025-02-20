@@ -15,8 +15,8 @@ In code ziet het zo uit:
 2. Je probeert een scope object aan te maken, waarbij een lege param list betekent dat je voor USB gaat:
 `scoopje = BaseScope()`
 3. Tijdens creatie van BaseScope, wordt `__new__` aangeroepen. Deze loopt de lijst met aangemelde (sub) Scope klassen af:
-`rm = visa.ResourceManager()`
 
+`rm = visa.ResourceManager()`
 `devUrls = rm.list_resources()`
 
 `for scope in cls.scopeList:`
