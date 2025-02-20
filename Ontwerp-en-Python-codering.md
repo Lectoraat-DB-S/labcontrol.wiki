@@ -28,10 +28,10 @@ devUrls = rm.list_resources()
 for scope in cls.scopeList:
   dev = scope.getDevice(devUrls)
 ```
-Bovenstaande bestaat op het moment alleen nog in een dummy implementatie. Er is een klasse FakeScope, waarvan de methode getDevice() niks anders doet dan een nieuw FakeScope object te retourneren. Niet nuttig, maar zoals hieronder te zien is, één die wel werkt:
+Bovenstaande bestaat op het moment alleen nog in een dummy implementatie. Er is een klasse FakeScopie aangemaakt, waarvan de methode getDevice() niks anders doet dan een nieuw FakeScope object te retourneren. Niet nuttig, maar zoals hieronder te zien is, één die wel lijkt te werken:
 ![afbeelding](https://github.com/user-attachments/assets/9f4c5a85-adc4-496c-b48a-63519ee896f1)
 
-
+Te zien is dat variabele scope een referentie bevat naar FakeScopie en niet slechts naar een BaseScope object. Daarom is het te verwachten dat je op deze manier nieuw gemaakt BaseScope subclasse (bijvoorbeeld voor Owon, Hantek, Rigol etc) op eenvoudige wijze in labcontrol 'kan hangen'. Het enige punt is of de registratie van nieuwe subklassen ook soort van automatisch gaat, bijvoorbeeld door gebruik te maken het `__init__.py` bestand, dat in elke map van de src boom te vinden is.
 
 Bij voorkeur zou de Python code bij creatie van een object via de constructor van de BaseOscilloscope klas het object van de klasse van het daadwerkelijke aangesloten apparaat moet retourneren. Dat lijkt te kunnen. Zie dit artikel: https://mathspp.com/blog/customising-object-creation-with-__new__ 
 Maar ander optie is om een zgn. class_method te gebruiken als een soort factory, zodat er een object van het juiste type wordt geretourneerd. Die truuk wordt hier uitgelegd; https://pynative.com/python-class-method/
