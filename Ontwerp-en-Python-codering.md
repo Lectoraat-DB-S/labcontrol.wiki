@@ -11,9 +11,15 @@ V.w.b. de implementatie in Python had ik nog steeds de voorkeur om iets van fact
 
 In code ziet het zo uit:
 1. Een scope-klasse moet zich registreren bij BaseScope:
-`BaseScope.register(FakeScopie)`
+
+```Python
+BaseScope.register(FakeScopie)
+```
+
 2. Je probeert een scope object aan te maken, waarbij een lege param list betekent dat je voor USB gaat:
-`scoopje = BaseScope()`
+```Python
+scoopje = BaseScope()
+```
 3. Tijdens creatie van BaseScope, wordt `__new__` aangeroepen. Deze loopt de lijst met aangemelde (sub) Scope klassen af:
 
 ```Python
