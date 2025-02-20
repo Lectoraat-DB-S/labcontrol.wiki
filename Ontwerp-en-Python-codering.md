@@ -16,12 +16,13 @@ In code ziet het zo uit:
 `scoopje = BaseScope()`
 3. Tijdens creatie van BaseScope, wordt `__new__` aangeroepen. Deze loopt de lijst met aangemelde (sub) Scope klassen af:
 
-`rm = visa.ResourceManager()`
-`devUrls = rm.list_resources()`
+```Python
+rm = visa.ResourceManager()
+devUrls = rm.list_resources()
+for scope in cls.scopeList:
+  dev = scope.getDevice(devUrls)
+```
 
-`for scope in cls.scopeList:`
-
-`  dev = scope.getDevice(devUrls)`
 
 
 Bij voorkeur zou de Python code bij creatie van een object via de constructor van de BaseOscilloscope klas het object van de klasse van het daadwerkelijke aangesloten apparaat moet retourneren. Dat lijkt te kunnen. Zie dit artikel: https://mathspp.com/blog/customising-object-creation-with-__new__ 
