@@ -16,8 +16,11 @@ In code ziet het zo uit:
 `scoopje = BaseScope()`
 3. Tijdens creatie van BaseScope, wordt `__new__` aangeroepen. Deze loopt de lijst met aangemelde (sub) Scope klassen af:
 `rm = visa.ResourceManager()`
+
 `devUrls = rm.list_resources()`
+
 `for scope in cls.scopeList:`
+
 `  dev = scope.getDevice(devUrls)`
 
 
