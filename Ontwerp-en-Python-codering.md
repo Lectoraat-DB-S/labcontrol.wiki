@@ -7,18 +7,49 @@ De basis methodes per klasse moeten nog worden uitgewerkt, net als de combinatie
 
 ## Factory-like implementatie in Python
 
-V.w.b. de implementatie in Python had ik nog steeds de voorkeur om iets van factory-achtig patroon te kunnen gebruiken. Eerste pogingen waren mislukt, maar via een pagina dat de classmethod in Python uitlegt (zie [link](https://pynative.com/python-class-method/)) en een ander artikel dat uitlegt wanneer je `__new__` zou moeten gebruiken i.p.v. `__init__` (zie [link](https://mathspp.com/blog/customising-object-creation-with-__new__)), heb ik een stukje code kunnen schrijven waarbij a) BaseScope een abonneer-functie aanbiedt b) een subclass zich hiermee kan registreren c) dat de `__new__ `functie van BaseScope een lijst met geabonneerde objecten afloopt, waarbij d) de subclass via een overridden methode kijkt of de aangeboden VISA url een match is. Zo ja, dan retourneert deze functie een object van de subclass en dus niet van de BaseScope klasse. 
+V.w.b. de implementatie in Python had ik nog steeds de voorkeur om iets van factory-achtig patroon te kunnen gebruiken. Eerste pogingen waren mislukt, maar via een pagina dat de classmethod in Python uitlegt (zie [link](https://pynative.com/python-class-method/)) en een ander artikel dat uitlegt wanneer je `__new__` zou moeten gebruiken i.p.v. `__init__` (zie [link](https://mathspp.com/blog/customising-object-creation-with-__new__)), kwam ik op een stackoverflow pagina waar werd verwezen naar [pep487](https://peps.python.org/pep-0487/). Sinds Python 3.6 kunnen subclasses zich automatisch laten registreren bij de ouderklasse. Op basis heb ik testcode kunnen schrijven waarbij a) BaseScope de zgn `__init_subclass__` implementeert, waarbij subclasses in een lijst worden opgenomen. Subclasses moeten dan wel in het "import pad" staan, anders wordt een gedefinieerde subclasse niet geregistreerd. b) dat de `__new__ `functie van BaseScope een lijst met geabonneerde objecten afloopt, waarbij d) de subclass via de getDevice methode (een overridden classpath methode van BaseScope) controleert of er op basis van de VISA url of IDN een match is. Zo ja, dan retourneert deze een object van de subclass en dus niet van de BaseScope klasse. 
 
-In code ziet het zo uit:
-1. Een scope-klasse moet zich registreren bij BaseScope:
+De werkwijze voor auto registratie van Scope subklassen:
+1. Een nieuw toe te voegen besturing voor een oscilloscoop moet geïmplementeerd worden als een subklasse van BaseScope, bijvoorbeeld:
 
 ```Python
-BaseScope.register(FakeScopie)
+class TekScope(BaseScope):
 ```
 
-2. Je probeert een scope object aan te maken, waarbij een lege param list betekent dat je voor USB gaat:
+2. De implementatie van een oscilloscoop moet de methode `getDevice(cls,url)` implementeren, bijvoorbeeld:
 ```Python
-scoopje = BaseScope()
+ @classmethod
+    def getDevice(cls, urls, host):
+        """
+            Tries to get (instantiate) this device, based on matched url or idn response
+            This method will ONLY be called by the BaseScope class, to instantiate the proper object during
+            creation by the __new__ method of BaseScope.     
+        """    
+        urlPattern = "USB" #fix for now, TODO: make more robust e.g. able to connect to TCP or serial.
+        if host == None:
+            for url in urls:
+                if urlPattern in url:
+                    rm = visa.ResourceManager()
+                    mydev = rm.open_resource(url)
+                    mydev.timeout = 10000  # ms
+                    mydev.read_termination = '\n'
+                    mydev.write_termination = '\n'
+                    desc = mydev.query("*idn?")
+                    if desc.find("TEKTRONIX,TDS") > -1: #Tektronix device found via IDN.
+                        cls.visaInstr = mydev
+                        return cls        
+        else:
+            try:
+                ip_addr = socket.gethostbyname(host)
+                addr = 'TCPIP::'+str(ip_addr)+'::INSTR'
+                mydev = rm.open_resource('TCPIP::'+str(ip_addr)+'::INSTR')
+                cls.visaInstr = mydev
+                return cls
+            except socket.gaierror:
+                
+                return None
+        
+        return None
 ```
 3. Tijdens creatie van BaseScope, wordt `__new__` aangeroepen. Deze loopt de lijst met aangemelde (sub) Scope klassen af:
 
