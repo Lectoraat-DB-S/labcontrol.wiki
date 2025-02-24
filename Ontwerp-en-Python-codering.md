@@ -69,7 +69,8 @@ Een kleine zoektocht op Internet over hoe je klassen automatisch kan registreren
 
 ## Links naar diverse artikelen.
 
-Artikel over new: https://mathspp.com/blog/customising-object-creation-with-__new__ 
+Artikel over new: https://mathspp.com/blog/customising-object-creation-with-__new__
+ 
 Artikel over gebruik class_method als een soort factory, zodat er een object van het juiste type wordt geretourneerd. Die truuk wordt hier uitgelegd; https://pynative.com/python-class-method/
 Artikel over het verschil tussen new en init, legt ook uit welke functie eerst wordt aangeroepen.: https://builtin.com/data-science/new-python
 Artikel over metaclasses: https://www.geeksforgeeks.org/python-metaclass-__new__-method/
