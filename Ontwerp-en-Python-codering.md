@@ -67,6 +67,24 @@ Te zien is dat variabele scope een referentie bevat naar FakeScopie en niet slec
 ## Auto registratie van klassen
 Een kleine zoektocht op Internet over hoe je klassen automatisch kan registreren op het moment van definitie van die klasse of aanroepen ervan, leverde heel snel een interessante info. Zo wordt [hier](https://stackoverflow.com/questions/5189232/how-to-auto-register-a-class-when-its-defined) een aantal opties beschreven. De meest interessantste optie is een verbeterde manier om subclasses te registreren die sinds Python 3.6 geboden wordt, zie uitleg [hier](https://peps.python.org/pep-0487/#subclass-registration)
 
+#Python weetjes 
+Hier staan een aantal python zaken die tijdens het coderingsproces waren weggezakt en die toch wel handig bleken bij de hand te hebben.
+
+## Init methode
+De init methode initialiseert het object. En je moet dat strikt letterlijk nemen: initten, niet creëren. Als init wordt uitgevoerd, bestaat het object al. Daarom mag de init methode ook niets retourneren, daar zijn ander methoden voor.
+Init kan je aanroepen met vaste parameters, maar ook met een variabele argumentenlijst:
+
+``` python
+class MyClass:
+    def __init__(self, *args, **kwargs):
+        self.args = args
+        self.kwargs = kwargs
+
+# Example usage
+obj = MyClass(1, 2, a=3, b=4)
+print(obj.args)    # Output: (1, 2)
+print(obj.kwargs)  # Output: {'a': 3, 'b': 4} '''
+
 ## Links naar diverse artikelen.
 
 Artikel over new: zie [hier](https://mathspp.com/blog/customising-object-creation-with-__new__)
