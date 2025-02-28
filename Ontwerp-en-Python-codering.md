@@ -74,7 +74,7 @@ Hier staan een aantal python zaken die tijdens het coderingsproces waren weggeza
 De init methode initialiseert het object. En je moet dat strikt letterlijk nemen: initten, niet creëren. Als init wordt uitgevoerd, bestaat het object al. Daarom mag de init methode ook niets retourneren, daar zijn ander methoden voor.
 Init kan je aanroepen met vaste parameters, maar ook met een variabele argumentenlijst:
 
-``` python
+```Python
 class MyClass:
     def __init__(self, *args, **kwargs):
         self.args = args
@@ -83,7 +83,8 @@ class MyClass:
 # Example usage
 obj = MyClass(1, 2, a=3, b=4)
 print(obj.args)    # Output: (1, 2)
-print(obj.kwargs)  # Output: {'a': 3, 'b': 4} '''
+print(obj.kwargs)  # Output: {'a': 3, 'b': 4}
+```
 
 ## Links naar diverse artikelen.
 
