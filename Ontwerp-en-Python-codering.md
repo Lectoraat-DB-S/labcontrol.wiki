@@ -88,11 +88,12 @@ print(obj.kwargs)  # Output: {'a': 3, 'b': 4}
 
 ## Links naar diverse artikelen.
 
-[introspectie]([https://www.geeksforgeeks.org/code-introspection-in-python/](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.geeksforgeeks.org%2Fcode-introspection-in-python%2F&data=05%7C02%7Ce.snijder%40windesheim.nl%7C3f4b01b44db9491c542008dd63ad3838%7Ce36377b770c44493a338095918d327e9%7C0%7C0%7C638776317811996794%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nMhdW%2FhrewHDOj4qCE%2FT32Qs1slekcXHwsphP1F8kGk%3D&reserved=0)) 
+[introspectie](https://www.geeksforgeeks.org/code-introspection-in-python/)
+[Casts en objecten](https://stackoverflow.com/questions/9112300/how-to-cast-object-in-python)
 
-[Casts en objecten]([https://stackoverflow.com/questions/9112300/how-to-cast-object-in-python](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F9112300%2Fhow-to-cast-object-in-python&data=05%7C02%7Ce.snijder%40windesheim.nl%7Cb52654dfce524b16dcd108dd63ad06d2%7Ce36377b770c44493a338095918d327e9%7C0%7C0%7C638776316977003570%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=DlLOJOn%2FzRuUrK%2F4heLFvuh3bq7kSm%2Fa3FKEX4HecoE%3D&reserved=0))
+[Uitgebreid verhaal of decoration in Python](https://stackoverflow.com/questions/739654/how-do-i-make-function-decorators-and-chain-them-together)
 
-[Uitgebreid verhaal of decoration in Python]([https://stackoverflow.com/questions/739654/how-do-i-make-function-decorators-and-chain-them-together](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F739654%2Fhow-do-i-make-function-decorators-and-chain-them-together&data=05%7C02%7Ce.snijder%40windesheim.nl%7Ce0078ac6cea9436e58ff08dd63acf9e8%7Ce36377b770c44493a338095918d327e9%7C0%7C0%7C638776316791198744%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D%2FjHnaYUQB9ZXoGZzr%2Bzy3xTn47OvDVjVqITcPJLaLY%3D&reserved=0))
+
 
 
 Artikel over new: zie [hier](https://mathspp.com/blog/customising-object-creation-with-__new__)
