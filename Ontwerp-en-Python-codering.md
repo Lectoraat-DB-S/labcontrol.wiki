@@ -68,7 +68,7 @@ Te zien is dat variabele scope een referentie bevat naar FakeScopie en niet slec
 Op [python docs datamodel](https://docs.python.org/3/reference/datamodel.html#invoking-descriptors) staat onder de paragraaf over het aanroepen van o.a. properties het volgende 
 ![afbeelding](https://github.com/user-attachments/assets/465aec3e-04b8-47c1-900d-300a100ffaa4)
 
- 
+Dit past, helaas, bij de ervaringen met properties: als de baseclass al een property geïmplementeerd heeft door er iets van een waarde te retourneren, lukte het bijv. niet meer om i.p.v. de waarde nu een object te retourneren.  
 
 ## Auto registratie van klassen
 Een kleine zoektocht op Internet over hoe je klassen automatisch kan registreren op het moment van definitie van die klasse of aanroepen ervan, leverde heel snel een interessante info. Zo wordt [hier](https://stackoverflow.com/questions/5189232/how-to-auto-register-a-class-when-its-defined) een aantal opties beschreven. De meest interessantste optie is een verbeterde manier om subclasses te registreren die sinds Python 3.6 geboden wordt, zie uitleg [hier](https://peps.python.org/pep-0487/#subclass-registration)
