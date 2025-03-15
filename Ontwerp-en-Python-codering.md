@@ -88,13 +88,16 @@ print(obj.kwargs)  # Output: {'a': 3, 'b': 4}
 
 ## Links naar diverse artikelen.
 
+[Vragen over het retourneren van objecten d.m.v. methods](https://stackoverflow.com/questions/25158930/how-to-return-objects-from-methods-in-python)
+
 [introspectie](https://www.geeksforgeeks.org/code-introspection-in-python/)
 [Casts en objecten](https://stackoverflow.com/questions/9112300/how-to-cast-object-in-python)
 
 [Uitgebreid verhaal of decoration in Python](https://stackoverflow.com/questions/739654/how-do-i-make-function-decorators-and-chain-them-together)
 
+[Python documentatie over compound statements](https://docs.python.org/3/reference/compound_stmts.html#function)
 
-
+[Over naming en binding](https://docs.python.org/3/reference/executionmodel.html#naming)
 
 Artikel over new: zie [hier](https://mathspp.com/blog/customising-object-creation-with-__new__)
  
