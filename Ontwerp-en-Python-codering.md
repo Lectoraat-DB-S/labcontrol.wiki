@@ -65,7 +65,7 @@ Bovenstaande bestaat op het moment alleen nog in een dummy implementatie. Er is 
 Te zien is dat variabele scope een referentie bevat naar FakeScopie en niet slechts naar een BaseScope object. Daarom is het te verwachten dat je op deze manier nieuw gemaakt BaseScope subclasse (bijvoorbeeld voor Owon, Hantek, Rigol etc) op eenvoudige wijze in labcontrol 'kan hangen'. Het enige punt is of de registratie van nieuwe subklassen ook soort van automatisch gaat. Misschien kan dat door gebruik te maken het `__init__.py` bestand, dat in elke map van de src boom te vinden is.
 
 ## Iets over Python property() of @property decoration
-Op  staat 
+Op [python docs datamodel](https://docs.python.org/3/reference/datamodel.html#invoking-descriptors) staat onder de paragraaf over het aanroepen van o.a. properties het volgende 
 ![afbeelding](https://github.com/user-attachments/assets/465aec3e-04b8-47c1-900d-300a100ffaa4)
 
  
