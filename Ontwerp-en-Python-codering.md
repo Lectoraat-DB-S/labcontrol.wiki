@@ -70,6 +70,11 @@ Op [python docs datamodel](https://docs.python.org/3/reference/datamodel.html#in
 
 Dit past, helaas, bij de ervaringen met properties: als de baseclass al een property geïmplementeerd heeft door er iets van een waarde te retourneren, lukte het bijv. niet meer om i.p.v. de waarde nu een object te retourneren.  
 
+Update 17 maart 2025: de pesterij met Python is dat a) er behoorlijke nog aan de taal geknutseld wordt b) dat er van alles en nog wat geschreven wordt en c) ik weet er gewoon te weinig van. Maar dan lees je op https://realpython.com/python-property/#overriding-properties-in-subclasses :
+![afbeelding](https://github.com/user-attachments/assets/71e2466b-7a42-4c91-bc9d-db55e9ae8ff8)
+
+Dus zeggen deze gasten dat het wel kan.... AAAA.....
+
 ## Auto registratie van klassen
 Een kleine zoektocht op Internet over hoe je klassen automatisch kan registreren op het moment van definitie van die klasse of aanroepen ervan, leverde heel snel een interessante info. Zo wordt [hier](https://stackoverflow.com/questions/5189232/how-to-auto-register-a-class-when-its-defined) een aantal opties beschreven. De meest interessantste optie is een verbeterde manier om subclasses te registreren die sinds Python 3.6 geboden wordt, zie uitleg [hier](https://peps.python.org/pep-0487/#subclass-registration)
 
