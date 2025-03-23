@@ -55,7 +55,7 @@ De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hant
 # Bronnen
 
 ## Sigrok
-Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat duidelijk omschreven wat het doel is: "he sigrok project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types". De Hantek pagina van sigrok vind je [hier](https://sigrok.org/wiki/Hantek_6022BE)
+Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat duidelijk omschreven wat het doel is: "The sigrok project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types". De Hantek pagina van sigrok vind je [hier](https://sigrok.org/wiki/Hantek_6022BE)
 
 ## OpenHantek
 Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie bovenop kan bouwen. Maar je kan ook via Github zo'n applicatie dowloaden. (OpenHantek)[https://github.com/OpenHantek] is zo'n implementatie. Op deze [repo](https://github.com/OpenHantek/OpenHantek6022) vind je een implementatie voor de 6022. De info die je nodig hebt om de open hardware drivers in te laden staat [hier](https://github.com/OpenHantek/OpenHantek6022?tab=readme-ov-file#usb-access). De benodige .inf vind je in deze repo, maar die wordt niet geupdate!
