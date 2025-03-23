@@ -21,11 +21,12 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 <details>
 
 <summary>Laat mij zien hoe ik een venv moet maken</summary>
-a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
-b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
-c. Navigeer naar deze map: `cd pyenv`
-d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
-e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
+
+* Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
+* Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
+* Navigeer naar deze map: `cd pyenv`
+* Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
+* Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
 
 </details>
 
