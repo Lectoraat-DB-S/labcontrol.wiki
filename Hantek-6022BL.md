@@ -50,8 +50,8 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 </details>
 
 ## Installatie van de Python HantekAPI
-Dit is de laatste stap om met Python de Hantek te kunnen besturen. Hiervoor moet de de volgend stappen uitvoeren:
-1. Als je de Python Virtual Environment (venv) nog niet geactiveerd hebt: `c:\pyenv\labcontrol\Scripts\activate`
+Dit is de laatste stap om met Python de Hantek te kunnen besturen. Hiervoor moet je de volgende stappen uitvoeren:
+1. Zorg dat jouw Python Virtual Environment (venv) geactiveerd is: `c:\pyenv\labcontrol\Scripts\activate`
 2. `git clone https://github.com/Ho-Ro/Hantek6022API`
 3. `cd Hantek6022API`
 4. `pip install .`
