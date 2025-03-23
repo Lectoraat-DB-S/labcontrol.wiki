@@ -9,7 +9,7 @@ Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie boveno
 ## Hantek6022API
 Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
-#Resumé: Windows 11 installatie instructie om Hantek vanuit Python te kunnen besturen
+# Windows 11 installatie instructie om Hantek vanuit Python te kunnen besturen
 Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop. LET OP: de besturing gaat op deze wijze NIET via VISA. Dat is duidelijk nog wel de wens voor de toekomst.
 
 ## Installeer Python en maak een virtual environment aan.
