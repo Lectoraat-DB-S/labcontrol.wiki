@@ -41,6 +41,7 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 4. In de map \firmware\Hantek staat het bestand `libusb-1.0.28.tar.bz2`. Pak dit bestand uit.
 5. Navigeer naar de uitgepakte map libusb-1.0.28. Open de submap MinGW64\dll. 
 6. Kopieer het bestand `libusb-1.0.dll`naar de map waar python.exe staat.
+
 <summary>Laat mij zien hoe</summary>
 
 * Ga naar de directory waar jij jouw Python virtual environment hebt aangemaakt. Bijvoorbeeld `c:\pyenv\labcontrol\scripts\`
