@@ -13,6 +13,7 @@ Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturi
 Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop.
 
 1. Maak een kloon van deze repo.
+## Installeren juiste Hantek Windows driver
 2. De meegeleverde Hantek Windows driver is niet geschikt. Je moet de Openhantek Windows Driver gebruiken. Die vind je in deze repo in de map \firmware\hantek\OpenHantek_Windriver of hier (todo: link)
 3. Open de map van de OpenHantek Driver via de File Explorer, selecteer de .inf file, klik rechter muisknop en kies voor "installeren". Doe dit ook als je (per ongeluk) de meegeleverde Hantek driver al had geïnstalleerd.
 
