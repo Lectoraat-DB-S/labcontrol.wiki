@@ -54,7 +54,10 @@ Dit is de laatste stap om met Python de Hantek te kunnen besturen. Hiervoor moet
 1. Zorg dat jouw Python Virtual Environment (venv) geactiveerd is: `c:\pyenv\labcontrol\Scripts\activate`
 2. `git clone https://github.com/Ho-Ro/Hantek6022API`
 3. `cd Hantek6022API`
-4. `pip install .`
+4. `pip install .` Vergeet de punt hier niet!
+Deze repo heeft map met voorbeelden die je kunt uitproberen. Bij mij werkt het!
+Opmerking: op Sigrok en op andere plekken is duidelijk te lezen dat de Hantek scope de firmware niet vasthoud.
+De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hantek voor dat er gecommuniceerd wordt.
 
     
 
