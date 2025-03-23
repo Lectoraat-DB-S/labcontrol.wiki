@@ -15,8 +15,12 @@ Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit wee
 ## Installeer Python en maak een virtual environment aan.
 **LET OP. Voor mensen die Python code schrijven in Visual Studio Code en denken via de ingebouwde terminal te kunnen installeren: dat dacht ik ook. Maar dat ging subtiel mis. De terminal in Visual mist bepaalde rechten waardoor onderstaand installatie proces gaat mislukken. Voor wie dit geldt: open een cmd shell en doe het handmatig!**
 
+Voor diegenen die nog geen Python en virtual environment (venv) op hun machine hebben:
 1. Als je dat nog niet hebt gedaan: installeer een recente Python versie op jouw systeem.
-2. Als je dat nog niet hebt gedaan: maak een Python virtual environment (venv) aan. LET OP: bij voorkeur korte paden gebruiken en vermijd spaties! Bijvoorbeeld:
+2. Als je dat nog niet hebt gedaan: maak een Python virtual environment (venv) aan. LET OP: bij voorkeur korte paden gebruiken en vermijd spaties!
+<details>
+
+<summary>Tips for collapsed sections</summary>
 2a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
 
 2b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
@@ -26,6 +30,8 @@ Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit wee
 2d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
 
 2e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
+
+</details>
 
 
 1. Maak een kloon van deze repo.
