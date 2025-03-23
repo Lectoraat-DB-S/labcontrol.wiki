@@ -49,6 +49,8 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 
 </details>
 
+## Installeer de Python HantekAPI
+bla bla.
     
 
 
