@@ -18,9 +18,13 @@ Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit wee
 1. Als je dat nog niet hebt gedaan: installeer een recente Python versie op jouw systeem.
 2. Als je dat nog niet hebt gedaan: maak een Python virtual environment (venv) aan. LET OP: bij voorkeur korte paden gebruiken en vermijd spaties! Bijvoorbeeld:
 2a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
+
 2b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
+
 2c. Navigeer naar deze map: `cd pyenv`
+
 2d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
+
 2e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
 
 
