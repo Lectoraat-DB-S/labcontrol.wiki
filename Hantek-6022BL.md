@@ -9,6 +9,20 @@ Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie boveno
 ## Hantek6022API
 Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
+#Resumé: Windows 11 installatie instructie om Hantek vanuit Python te kunnen besturen
+Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop.
+
+1. Maak een kloon van deze repo.
+2. De meegeleverde Hantek Windows driver is niet geschikt. Je moet de Openhantek Windows Driver gebruiken. Die vind je in deze repo in de map \firmware\hantek\OpenHantek_Windriver of hier (todo: link)
+3. Open de map van de OpenHantek Driver via de File Explorer, selecteer de .inf file, klik rechter muisknop en kies voor "installeren". Doe dit ook als je (per ongeluk) de meegeleverde Hantek driver al had geïnstalleerd.
+
+
+4. In de map \firmware\Hantek staat het bestand libusb-1.0.28.tar.bz2. Pak dit bestand uit.
+5. Navigeer naar de uitgepakte map libusb-1.0.28. Open de submap MinGW64\dll.
+    
+
+
+
 
 
 
