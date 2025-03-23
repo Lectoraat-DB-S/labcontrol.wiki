@@ -20,16 +20,12 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 2. Als je dat nog niet hebt gedaan: maak een Python virtual environment (venv) aan. LET OP: bij voorkeur korte paden gebruiken en vermijd spaties!
 <details>
 
-<summary>Tips for collapsed sections</summary>
-2a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
-
-2b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
-
-2c. Navigeer naar deze map: `cd pyenv`
-
-2d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
-
-2e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
+<summary>Laat mij zien hoe ik een venv moet maken</summary>
+a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
+b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
+c. Navigeer naar deze map: `cd pyenv`
+d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
+e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
 
 </details>
 
