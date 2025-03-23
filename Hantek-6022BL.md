@@ -10,13 +10,25 @@ Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie boveno
 Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
 #Resumé: Windows 11 installatie instructie om Hantek vanuit Python te kunnen besturen
-Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop.
+Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop. LET OP: de besturing gaat op deze wijze NIET via VISA. Dat is duidelijk nog wel de wens voor de toekomst.
+
+## Installeer Python en maak een virtual environment aan.
+**LET OP. Voor mensen die Python code schrijven in Visual Studio Code en denken via de ingebouwde terminal te kunnen installeren: dat dacht ik ook. Maar dat ging subtiel mis. De terminal in Visual mist bepaalde rechten waardoor onderstaand installatie proces gaat mislukken. Voor wie dit geldt: open een cmd shell en doe het handmatig!**
+
+1. Als je dat nog niet hebt gedaan: installeer een recente Python versie op jouw systeem.
+2. Als je dat nog niet hebt gedaan: maak een Python virtual environment (venv) aan. LET OP: bij voorkeur korte paden gebruiken en vermijd spaties! Bijvoorbeeld:
+2a. Open een cmd scherm (een shell) en ga naar de root, voer het volgende commando uit: `cd c:\`
+2b. Maak nu onder de root een map pyenv aan, door het uitvoeren van het volgende commando: `mkdir pyenv`
+2c. Navigeer naar deze map: `cd pyenv`
+2d. Maak een venv met de naam labcontrol aan: `python -m venv labcontrol`
+2e. Activeer deze omgeving: `c:\pyenv\labcontrol\Scripts\activate`
+
 
 1. Maak een kloon van deze repo.
 ## Installeren juiste Hantek Windows driver
-2. De meegeleverde Hantek Windows driver is niet geschikt. Je moet de Openhantek Windows Driver gebruiken. Die vind je in deze repo in de map \firmware\hantek\OpenHantek_Windriver of hier (todo: link)
+2. De meegeleverde Hantek Windows driver is niet geschikt. Om met Python de Hantek te kunnen besturen moet je de Openhantek Windows Driver gebruiken. Die vind je in deze repo in de map \firmware\hantek\OpenHantek_Windriver of hier (todo: link)
 3. Open de map van de OpenHantek Driver via de File Explorer, selecteer de .inf file, klik rechter muisknop en kies voor "installeren". Doe dit ook als je (per ongeluk) de meegeleverde Hantek driver al had geïnstalleerd.
-
+## 
 
 4. In de map \firmware\Hantek staat het bestand libusb-1.0.28.tar.bz2. Pak dit bestand uit.
 5. Navigeer naar de uitgepakte map libusb-1.0.28. Open de submap MinGW64\dll.
