@@ -1,8 +1,6 @@
-Hantek biedt een aantal low cost USB oscilloscopen aan. De 6022BL is daar één van en kost bij AliExpress ca 70 euro (maart 2025). Voor die 70 euro heb je een leuke hobby oscilloscoop met 2 kanalen met 20 Mhz bandbreedte (zo men beweert) en een logic analyzer van 16 kanalen. Leuk dingetje voor een leuke prijs. Extra leuk is dat je deze scoop ook kunt vinden op sigrok een 'open hardware community'. Daarmee kun je drivers van deze open source club op de hantek zetten. Dat is heel mooi, want deze Hantek ondersteunt 'out of the box' geen Python.
+Hantek biedt een aantal low cost USB oscilloscopen aan. De 6022BL is daar één van en kost bij AliExpress ca 70 euro (maart 2025). Voor die 70 euro heb je een leuke hobby oscilloscoop met 2 kanalen met 20 Mhz bandbreedte (zo men beweert) en een logic analyzer van 16 kanalen. Leuk dingetje voor een leuke prijs. Extra leuk is dat je deze scoop ook kunt vinden op sigrok een 'open hardware community'. Daarmee kun je drivers van deze open source club op de hantek zetten. Dat is heel mooi, want deze Hantek ondersteunt 'out of the box' geen Python. Deze pagina bestaat uit twee delen: 1. een complete instructie voor Windows 11, die is gebaseerd op verschillende 2. Bronnen
 
-
-
-# Resumé: Windows 11 installatie
+# Hantek Windows 11 installatie
 Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop. LET OP: de besturing gaat op deze wijze NIET via VISA. Dat is duidelijk nog wel de wens voor de toekomst.
 
 ## Installeer Python en maak een virtual environment aan.
@@ -54,7 +52,7 @@ De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hant
 
 ***
 
-# Achtergrond informatie
+# Bronnen
 
 ## Sigrok
 Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat duidelijk omschreven wat het doel is: "he sigrok project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types". De Hantek pagina van sigrok vind je [hier](https://sigrok.org/wiki/Hantek_6022BE)
