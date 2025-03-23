@@ -1,13 +1,6 @@
 Hantek biedt een aantal low cost USB oscilloscopen aan. De 6022BL is daar één van en kost bij AliExpress ca 70 euro (maart 2025). Voor die 70 euro heb je een leuke hobby oscilloscoop met 2 kanalen met 20 Mhz bandbreedte (zo men beweert) en een logic analyzer van 16 kanalen. Leuk dingetje voor een leuke prijs. Extra leuk is dat je deze scoop ook kunt vinden op sigrok een 'open hardware community'. Daarmee kun je drivers van deze open source club op de hantek zetten. Dat is heel mooi, want deze Hantek ondersteunt 'out of the box' geen Python.
 
-## Sigrok
-Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat duidelijk omschreven wat het doel is: "he sigrok project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types". De Hantek pagina van sigrok vind je [hier](https://sigrok.org/wiki/Hantek_6022BE)
 
-## OpenHantek
-Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie bovenop kan bouwen. Maar je kan ook via Github zo'n applicatie dowloaden. (OpenHantek)[https://github.com/OpenHantek] is zo'n implementatie. Op deze [repo](https://github.com/OpenHantek/OpenHantek6022) vind je een implementatie voor de 6022. De info die je nodig hebt om de open hardware drivers in te laden staat [hier](https://github.com/OpenHantek/OpenHantek6022?tab=readme-ov-file#usb-access). De benodige .inf vind je in deze repo, maar die wordt niet geupdate!
-
-## Hantek6022API
-Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
 # Resumé: Windows 11 installatie
 Als je de relevante info uit bovenstaande paragrafen weet te peuteren en uit weet te voeren, gaat het zeker lukken om de Hantek scope met Python te besturen. Het is mij, na wat geklier, uiteindelijk ook geluk. Daarom vind je in deze paragraaf, als samenvatting, de stap voor stap instructie waarmee het mij is gelukt op een Windows 11 laptop. LET OP: de besturing gaat op deze wijze NIET via VISA. Dat is duidelijk nog wel de wens voor de toekomst.
@@ -58,6 +51,19 @@ Dit is de laatste stap om met Python de Hantek te kunnen besturen. Hiervoor moet
 Deze repo heeft map met voorbeelden die je kunt uitproberen. Bij mij werkt het!
 Opmerking: op Sigrok en op andere plekken is duidelijk te lezen dat de Hantek scope de firmware niet vasthoud.
 De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hantek voor dat er gecommuniceerd wordt.
+
+***
+
+# Achtergrond informatie
+
+## Sigrok
+Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat duidelijk omschreven wat het doel is: "he sigrok project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types". De Hantek pagina van sigrok vind je [hier](https://sigrok.org/wiki/Hantek_6022BE)
+
+## OpenHantek
+Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie bovenop kan bouwen. Maar je kan ook via Github zo'n applicatie dowloaden. (OpenHantek)[https://github.com/OpenHantek] is zo'n implementatie. Op deze [repo](https://github.com/OpenHantek/OpenHantek6022) vind je een implementatie voor de 6022. De info die je nodig hebt om de open hardware drivers in te laden staat [hier](https://github.com/OpenHantek/OpenHantek6022?tab=readme-ov-file#usb-access). De benodige .inf vind je in deze repo, maar die wordt niet geupdate!
+
+## Hantek6022API
+Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
     
 
