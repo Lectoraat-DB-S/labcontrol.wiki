@@ -1,0 +1,2 @@
+'Automated Testing' is een techniek om software te testen (te valideren) op correcte functionaliteit, zie [hier](https://www.techtarget.com/searchsoftwarequality/definition/automated-software-testing) voor een uitleg hierover.
+Deze tak van sport is enorm gegroeid dankzij 'Agile' en 'DevOps' methodieken, wat je ook weer terug kun zien iets 'Continuous Delivery'. 
