@@ -7,8 +7,12 @@ Een ander, mogelijk groot voordeel van unittest is het bieden van 'mocking'. Een
 
 ## Een mock-up voor VISA
 Pyvisa-sim, de simulator van Python uitvoering van VISA, werkt helaas niet echt lekker: je moet behoorlijk editen in de 'happy flow' van de code om pyvisa-sim werkend te krijgen. Dat past niet in het denken over gestructureerd software schrijven. Gelukkig blijkt er, in aansluiting over bovenstaande opmerkingen over mock-ups een pyvisa mock-up implementatie te bestaan: 
+
 ![afbeelding](https://github.com/user-attachments/assets/1056ddf6-87f4-483d-bc02-3e036897626f)
+
 Op de github pagina van deze mock staat een korte uitleg. Veel belovend: in plaats van een obscure yml file kun je heldere code scfhrijven, zoals hieronder. Dit lijkt beter dan pyvisa. De vraag is of dit wel goed werkt.
+
+![afbeelding](https://github.com/user-attachments/assets/b06cdafe-0c3f-42d5-8860-22a25414fcee)
 
 Zie [link](https://github.com/microsoft/pyvisa-mock)  
 
