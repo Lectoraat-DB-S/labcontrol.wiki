@@ -17,8 +17,12 @@ Op de github pagina van deze mock staat een korte uitleg. Veel belovend: in plaa
 
 Zie [link](https://github.com/microsoft/pyvisa-mock)  
 
+
 # Automatisch Testen met Python
 Hieronder volgt een korte, niet specifiek gestructureerd en absoluut niet uitputtend, overzicht van aantal opties:
+
+## Testen in Visual Studio Code
+Zie [hier](https://code.visualstudio.com/docs/python/testing) voor een beschrijving.
 
 ## Geeks for Geeks
 
