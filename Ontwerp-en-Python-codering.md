@@ -2,6 +2,9 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol
 
 # BaseOscilloscope
+In onderstaande figuur staat het klassendiagram voor een oscilloscope:
+![afbeelding](https://github.com/user-attachments/assets/a9d204be-c18f-4e34-9c5a-dda943024bf5)
+
 [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio.pdf) staat het klassendiagram dat de opbouw van een standaard oscilloscoop weergeeft.
 De basis methodes per klasse moeten nog worden uitgewerkt, net als de combinatie van die methodes z.d.d. er een meting met een willekeurige oscilloscoop kan worden uitgevoerd.
 
