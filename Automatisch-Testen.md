@@ -6,6 +6,9 @@ Na een zeer kort onderzoek op Internet trek als voorzichtig conclusie: het eerst
 Een ander, mogelijk groot voordeel van unittest is het bieden van 'mocking'. Een 'mock' of een 'mock-up' is hulpsoftware dat  fysieke interfaces als het ware 'faket', zodat je kan testen, zonder de normaal benodigde hardware of netwerkconnecties.
 Daarnaast blijkt er een interessante, overkoepelende aanstuursoftware te zijn voor unittest: coverage.py. Zie [link](https://coverage.readthedocs.io/en/7.7.1/)
 
+#Niet mokken maar mocken
+De unittest module heeft interessante submodules: Mock. Een goed blog over het gebruik van Mock kun je [hier](https://medium.com/@moraneus/the-art-of-mocking-in-python-a-comprehensive-guide-8b619529458f) lezen.
+
 ## Een mock-up voor VISA
 Pyvisa-sim, de simulator van Python uitvoering van VISA, werkt helaas niet echt lekker: je moet behoorlijk editen in de 'happy flow' van de code om pyvisa-sim werkend te krijgen. Dat past niet in het denken over gestructureerd software schrijven. Gelukkig blijkt er, in aansluiting over bovenstaande opmerkingen over mock-ups een pyvisa mock-up implementatie te bestaan: 
 
@@ -18,7 +21,8 @@ Op de github pagina van deze mock staat een korte uitleg. Veel belovend: in plaa
 Zie [link](https://github.com/microsoft/pyvisa-mock)  
 
 
-# Automatisch Testen met Python
+
+# OverzichtAutomatisch Testen met Python
 Hieronder volgt een korte, niet specifiek gestructureerd en absoluut niet uitputtend, overzicht van aantal opties:
 
 ## Testen in Visual Studio Code
