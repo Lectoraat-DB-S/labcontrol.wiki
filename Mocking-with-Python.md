@@ -14,26 +14,26 @@ What is Mocking?
 
 Mocking is a technique used in unit testing to simulate the behavior of real objects. By creating mock objects, you can test your code in isolation, without relying on external dependencies. This makes your tests faster, more reliable, and easier to maintain.
 
-Why Use Mocking?
+# Why Use Mocking?
 
 * Isolation: Test individual components without dependencies.
 * Speed: Avoid slow operations like network calls or database queries.
 * Control: Simulate specific scenarios and edge cases.
 * Simplicity: Simplify complex test setups.
 
-Getting Started with unittest.mock
+# Getting Started with unittest.mock
 
 The unittest.mock module, included in Python's standard library, provides a powerful and flexible way to create mock objects. Let's start with a basic. example of mocking an API Call.
 
 Suppose we have a simple function that fetches data from an API:
 
-import requests
-from typing import Dict
+`import requests`
+`from typing import Dict`
 
 
-def get_data(url: str) -> Dict[str, str]:
-    response = requests.get(url)
-    return response.json()
+`def get_data(url: str) -> Dict[str, str]:`
+    `response = requests.get(url)`
+    `return response.json()`
 
 To test this function without making an actual HTTP request, we can use mocking:
 
