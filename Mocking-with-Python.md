@@ -13,12 +13,13 @@ When writing software, testing is crucial to ensure that your code behaves as ex
 What is Mocking?
 
 Mocking is a technique used in unit testing to simulate the behavior of real objects. By creating mock objects, you can test your code in isolation, without relying on external dependencies. This makes your tests faster, more reliable, and easier to maintain.
+
 Why Use Mocking?
 
-    Isolation: Test individual components without dependencies.
-    Speed: Avoid slow operations like network calls or database queries.
-    Control: Simulate specific scenarios and edge cases.
-    Simplicity: Simplify complex test setups.
+* Isolation: Test individual components without dependencies.
+* Speed: Avoid slow operations like network calls or database queries.
+* Control: Simulate specific scenarios and edge cases.
+* Simplicity: Simplify complex test setups.
 
 Getting Started with unittest.mock
 
