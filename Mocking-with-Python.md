@@ -26,15 +26,15 @@ Mocking is a technique used in unit testing to simulate the behavior of real obj
 The unittest.mock module, included in Python's standard library, provides a powerful and flexible way to create mock objects. Let's start with a basic. example of mocking an API Call.
 
 Suppose we have a simple function that fetches data from an API:
+"""
+import requests
+from typing import Dict
 
-`import requests`
-`from typing import Dict`
 
-
-`def get_data(url: str) -> Dict[str, str]:`
-    `response = requests.get(url)`
-    `return response.json()`
-
+def get_data(url: str) -> Dict[str, str]:`
+    response = requests.get(url)
+    return response.json()
+"""
 To test this function without making an actual HTTP request, we can use mocking:
 
 from unittest.mock import patch
