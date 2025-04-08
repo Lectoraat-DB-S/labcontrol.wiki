@@ -1,7 +1,7 @@
 # Intro
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol
 
-# BaseOscilloscope
+# Klassendiagram BaseOscilloscope
 In onderstaande figuur staat het klassendiagram voor een oscilloscope:
 ![afbeelding](https://github.com/user-attachments/assets/a9d204be-c18f-4e34-9c5a-dda943024bf5)
 
