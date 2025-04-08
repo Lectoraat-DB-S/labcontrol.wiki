@@ -26,8 +26,8 @@ V.w.b. de implementatie in Python bestond de voorkeur om iets van factory-achtig
 ### Autoregistratie van sub-klassen
 Sinds Python 3.6 kunnen subclasses zich automatisch laten registreren bij de ouderklasse. Op basis van enige testcode is er code geschreven waarbij:
 1. BaseScope de zgn `__init_subclass__` implementeert, waarbij subclasses in een lijst worden opgenomen. Subclasses moeten dan wel in het "import pad" staan, anders wordt een gedefinieerde subclasse niet geregistreerd. 
-2. dat de `__new__ `functie van BaseScope een lijst met geabonneerde objecten afloopt, waarbij 
-3. de subclass via de getDevice methode (een overridden classpath methode van BaseScope) controleert of er op basis van de VISA url of IDN een match is. Zo ja, dan retourneert deze methode het specifieke object van de subclass en dus niet van BaseScope. 
+2. De `__new__ `functie van BaseScope een lijst met geabonneerde objecten afloopt, waarbij 
+3. De subclass, via een eigen overridden `getDevice` methode, controleert of er een match is, op basis van een VISA url of IDN response. Als er een match is, retourneert `getDevice` het specifieke object van de subclass. 
 
 De werkwijze voor auto registratie van Scope subklassen:
 1. Een nieuw toe te voegen besturing voor een oscilloscoop moet geïmplementeerd worden als een subklasse van BaseScope, bijvoorbeeld:
