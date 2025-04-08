@@ -15,9 +15,9 @@ Een TDS2002B heeft, display buiten beschouwing latend, 4 secties:
 Die opdeling is terug te vinden in het ontwerp klassendiagram oscilloscopen binnen Labcontrol:
 ![afbeelding](https://github.com/user-attachments/assets/a9d204be-c18f-4e34-9c5a-dda943024bf5)
 
-[Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio) kun je het brondocument vinden. Het ontwerp maakt gebruik van de volgende twee uitgangspunten: 
-1. Het klassendiagram kent dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop
-2. De opbouw van de code reflecteert daardoor de wijze van gebruik. Als voorbeeld: de timebase van een oscilloscoop is instelbaar via 'horizontal'. 
+[Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio) kun je het brondocument vinden. Zoals je kunt zien leunt het klassendiagram vooral op twee uitgangspunten: 
+1. Het klassendiagram kent (vrijwel) dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop
+2. De opbouw van de code reflecteert daardoor de wijze van gebruik. Als voorbeeld: Een gebruiker stel de timebase van een oscilloscoop in via 'horizontal'. Dat moet een gebruiker van Labcontrol dan ook in de code doen.
 
 ## Factory-like implementatie in Python
 
