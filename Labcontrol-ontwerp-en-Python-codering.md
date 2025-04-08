@@ -2,10 +2,18 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol
 
 # Klassendiagram BaseOscilloscope
+Labcontrol is ontstaan via het betere 'jatwerk'. Daarbij is er alleen gejat wat ook begrepen werd. Op een gegeven moment werd het teveel een 'zooitje', met name de implementatie van de TDS2002B en SDS12012XE oscilloscopen. Daarom is er een begin gemaakt met het structuren van de Python implementatie van de oscilloscoop. Omdat Labcontrol geschikt wordt gedacht voor gebruik buiten het E-lab is het belangrijk om de structurering zo algemeen mogelijk te houden en dus niet alleen gericht op elektronici. Daarom is er gekozen te structureren op basis van wat een gebruik ziet, zoals bijvoorbeeld een TDS2002:
+
+![afbeelding](https://github.com/user-attachments/assets/4089baab-6937-4623-9cd2-e3bb7fb6da9e)
+
+
+almogelijk buiten hVoor het ontwerp van de softwarematige representatie van de meetapparaat is gekozen o
 In onderstaande figuur staat het ontwerp klassendiagram voor alle oscilloscopen binnen Labcontrol:
 ![afbeelding](https://github.com/user-attachments/assets/a9d204be-c18f-4e34-9c5a-dda943024bf5)
 
-[Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio) kun je het brondocument vinden. Het ontwerp gemaakt op basis van de volgende twee uitgangspunten: 1. het volgt dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop, met andere woorden: wat een gebruiker ziet, vindt hij/zij terug in de API. 2. De indeling reflecteert de wijze van gebruik van de scoop: dus manipulatie van de timebase gaat via de horizontal sectie. 
+[Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio) kun je het brondocument vinden. Het ontwerp maakt gebruik van de volgende twee uitgangspunten: 
+1. Het klassendiagram kent dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop
+2. De opbouw van de code reflecteert daardoor de wijze van gebruik. Als voorbeeld: de timebase van een oscilloscoop is instelbaar via 'horizontal'. 
 
 ## Factory-like implementatie in Python
 
