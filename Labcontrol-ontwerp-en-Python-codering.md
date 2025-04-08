@@ -2,13 +2,17 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol
 
 # Klassendiagram BaseOscilloscope
-Labcontrol is ontstaan via het betere 'jatwerk'. Daarbij is er alleen gejat wat ook begrepen werd. Op een gegeven moment werd het teveel een 'zooitje', met name de implementatie van de TDS2002B en SDS12012XE oscilloscopen. Daarom is er een begin gemaakt met het structuren van de Python implementatie van de oscilloscoop. Omdat Labcontrol geschikt wordt gedacht voor gebruik buiten het E-lab is het belangrijk om de structurering zo algemeen mogelijk te houden en dus niet alleen gericht op elektronici. Daarom is er gekozen te structureren op basis van wat een gebruik ziet, zoals bijvoorbeeld een TDS2002:
+Labcontrol is ontstaan via het betere 'jatwerk'. Daarbij is er alleen gejat wat ook begrepen werd. Op een gegeven moment werd het teveel een 'zooitje', met name de implementatie van de TDS2002B en SDS12012XE oscilloscopen. Daarom is er een begin gemaakt met het structuren van de Python implementatie van de oscilloscoop. Omdat Labcontrol geschikt wordt gedacht voor gebruik buiten het E-lab alleen, is het belangrijk om de structurering zo algemeen mogelijk te houden. Daarom is de structureren op basis van de buitenkant, zoals bijvoorbeeld een TDS2002B:
 
 ![afbeelding](https://github.com/user-attachments/assets/4089baab-6937-4623-9cd2-e3bb7fb6da9e)
 
+Een TDS2002B heeft, display buiten beschouwing latend, 4 secties:
+1. Vertical
+2. Horizontal
+3. Trigger
+4. De rest ('utility').
 
-almogelijk buiten hVoor het ontwerp van de softwarematige representatie van de meetapparaat is gekozen o
-In onderstaande figuur staat het ontwerp klassendiagram voor alle oscilloscopen binnen Labcontrol:
+Die opdeling is terug te vinden in het ontwerp klassendiagram oscilloscopen binnen Labcontrol:
 ![afbeelding](https://github.com/user-attachments/assets/a9d204be-c18f-4e34-9c5a-dda943024bf5)
 
 [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/development/design/Labcontrol_classdiagram.drawio) kun je het brondocument vinden. Het ontwerp maakt gebruik van de volgende twee uitgangspunten: 
