@@ -29,9 +29,9 @@ Voor diegenen die nog geen Python en virtual environment (venv) op hun machine h
 3. Open de map van de OpenHantek Driver via de File Explorer, selecteer het `OpenHantek.inf` bestand, klik rechter muisknop en kies voor "installeren". Doe dit ook als je (per ongeluk) de meegeleverde Hantek driver al had geïnstalleerd.
 
 ## Installeer de juiste usb bibliotheek voor Python.
-4. In de map \firmware\Hantek staat het bestand `libusb-1.0.28.tar.bz2`. Pak dit bestand uit.
-5. Navigeer naar de uitgepakte map libusb-1.0.28. Open de submap MinGW64\dll. 
+4. In de map \firmware\Hantek\libusb staat het bestand `libusb-1.0.dll`.  
 6. Kopieer het bestand `libusb-1.0.dll`naar de map waar python.exe staat.
+Opmerking: de libusb-1.0.dll komt uit een sourceforge libusb archief. Dit archief (een .7z bestand) kun je [hier](https://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.28/) downloaden. Pak het bestand uit en dan vind je het dll bestand in de \libusb-1.0.28\MinGW64\dll map.
 <details>
 <summary>Laat mij zien hoe</summary>
 
