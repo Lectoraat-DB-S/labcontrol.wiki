@@ -47,7 +47,7 @@ Dit is de laatste stap om met Python de Hantek te kunnen besturen. Hiervoor moet
 3. `cd Hantek6022API`
 4. `pip install .` Vergeet de punt hier niet!
 Deze repo heeft map met voorbeelden die je kunt uitproberen. Bij mij werkt het!
-Opmerking: op Sigrok en op andere plekken is duidelijk te lezen dat de Hantek scope de firmware niet vasthoud.
+Opmerking: op Sigrok en op andere plekken is duidelijk te lezen dat de Hantek scope de firmware niet vasthoudt.
 De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hantek voor dat er gecommuniceerd wordt.
 
 ***
@@ -61,7 +61,7 @@ Bovenaan de homepagina van [Sigrok](https://sigrok.org/wiki/Main_Page) staat dui
 Sigrok levert de firmware voor de Hantek, waarmee je een eigen applicatie bovenop kan bouwen. Maar je kan ook via Github zo'n applicatie dowloaden. (OpenHantek)[https://github.com/OpenHantek] is zo'n implementatie. Op deze [repo](https://github.com/OpenHantek/OpenHantek6022) vind je een implementatie voor de 6022. De info die je nodig hebt om de open hardware drivers in te laden staat [hier](https://github.com/OpenHantek/OpenHantek6022?tab=readme-ov-file#usb-access). De benodige .inf vind je in deze repo, maar die wordt niet geupdate!
 
 ## Hantek6022API
-Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
+Om te zorgen dat je de aangepaste Hantek driver kunt inzetten met Python besturing, moet je op de [Hantek6022API](https://github.com/Ho-Ro/Hantek6022API) repo kijken. Hoewel alle software in principe voor Linux is gemaakt, werkt het dus ook op Windows 11. De instructie om dit voor elkaar te krijgen vind je [hier](https://github.com/Ho-Ro/Hantek6022API?tab=readme-ov-file#it-may-even-work-under-windows). 
 
     
 
