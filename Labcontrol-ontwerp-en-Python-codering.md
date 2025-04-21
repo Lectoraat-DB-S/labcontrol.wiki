@@ -84,6 +84,11 @@ Bovenstaande bestaat op het moment alleen nog in een dummy implementatie. Er is 
 
 Te zien is dat variabele scope een referentie bevat naar FakeScopie en niet slechts naar een BaseScope object. Daarom is het te verwachten dat je op deze manier nieuw gemaakt BaseScope subclasse (bijvoorbeeld voor Owon, Hantek, Rigol etc) op eenvoudige wijze in labcontrol 'kan hangen'. Het enige punt is of de registratie van nieuwe subklassen ook soort van automatisch gaat. Misschien kan dat door gebruik te maken het `__init__.py` bestand, dat in elke map van de src boom te vinden is.
 
+## Iets over Descriptors
+De hier bovengenoemde PEP487 heeft ook invloed op klasse-attributen en descriptoren. Dat laatste is een interessante, maar lastige feature van Python. Die dingen kan je overal voor gebruiken binnen Python, zo zou met descriptoren "getters/setters" functionaliteit kunnen maken, iets wat met decorators ook zou moeten kun, maar wat mij nog niet gelukt is.  Gelukkig zijn er verschillende tutorials en blogs over Python Descriptors te vinden. Een goede vind je [hier](https://medium.com/@dawranliou/writing-descriptors-in-python-3-6-b26affd15a0a)
+
+
+
 ## Iets over Python property() of @property decoration
 Op [python docs datamodel](https://docs.python.org/3/reference/datamodel.html#invoking-descriptors) staat onder de paragraaf over het aanroepen van o.a. properties het volgende 
 ![afbeelding](https://github.com/user-attachments/assets/465aec3e-04b8-47c1-900d-300a100ffaa4)
