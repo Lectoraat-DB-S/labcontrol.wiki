@@ -122,6 +122,11 @@ print(obj.kwargs)  # Output: {'a': 3, 'b': 4}
 
 ## Links naar diverse artikelen.
 
+Descriptoren: 
+-https://python-course.eu/oop/introduction-to-descriptors.php
+-https://elfi-y.medium.com/python-descriptor-a-thorough-guide-60a915f67aa9
+
+
 [Vragen over het retourneren van objecten d.m.v. methods](https://stackoverflow.com/questions/25158930/how-to-return-objects-from-methods-in-python)
 
 [introspectie](https://www.geeksforgeeks.org/code-introspection-in-python/)
