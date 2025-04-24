@@ -19,6 +19,19 @@ Die opdeling is terug te vinden in het ontwerp klassendiagram oscilloscopen binn
 1. Het klassendiagram kent (vrijwel) dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop
 2. De opbouw van de code reflecteert daardoor de wijze van gebruik. Als voorbeeld: Een gebruiker stel de timebase van een oscilloscoop in via 'horizontal'. Dat moet een gebruiker van Labcontrol dan ook in de code doen.
 
+# Python-kunde
+
+Python is een leuk scripttaaltje. Tegelijkertijd is het op het ene moment moeilijk, verwarrend of enorm irritant (import gezeik). Wat het voor mij weleens lastig maakt, dat ik Python te vaak gelijk wil schakelen aan Java of C#. En dat is niet zo. De taal is amorf en blijft in ontwikkeling. Het is een script, het is niet strongly typed.
+
+## Pythons object creation process
+Omdat Python amorfig is het ook heel flexibel, maar dat betekent niet dat je alles mag. Zo is het belangrijk om te weten hoe Python objecten aanmaakt. In de basis gaat dat heel makkelijk, maar als je factory pattroontjes wil maken, heb je wat meer kennis nodig. Daar gaat dit paragraafje over.
+
+### Hup, het diepe in
+[Hier](https://docs.python.org/3/reference/datamodel.html#basic-customization) wordt het process uitgelegd. Default is het simpel, maar als je iets anders wilt, staat hier uitgelegd hoe e.e.a in elkaar steekt. Er zijn twee methoden/functies belangrijk: new en init.
+
+
+ 
+
 ## Factory-like implementatie in Python
 
 V.w.b. de implementatie in Python bestond de voorkeur om iets van factory-achtig patroon te kunnen gebruiken. Eerste pogingen waren mislukt, maar na verloop van tijd en gepruts leer je dat Python iets als `classmethod` kent (zie [link](https://pynative.com/python-class-method/)). Via een  artikel dat uitlegt wanneer je `__new__` zou moeten gebruiken i.p.v. `__init__` (zie [link](https://mathspp.com/blog/customising-object-creation-with-__new__)), kwam ik op een stackoverflow pagina waar werd verwezen naar [pep487](https://peps.python.org/pep-0487/). Hier wordt ingegaan op het zogenaamde "autoregistratie van afgeleide klassen". Deze aanpak is als basis gebruikt voor de verdere factory-implementatie 
