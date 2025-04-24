@@ -21,7 +21,7 @@ Die opdeling is terug te vinden in het ontwerp klassendiagram oscilloscopen binn
 
 # Python-kunde
 
-Python is een leuk scripttaaltje. Tegelijkertijd is het op het ene moment moeilijk, verwarrend of enorm irritant (import gezeik). Wat het voor mij weleens lastig maakt, dat ik Python te vaak gelijk wil schakelen aan Java of C#. En dat is niet zo. De taal is amorf en blijft in ontwikkeling. Het is een script, het is niet strongly typed.
+Python is het plaktaaltje van vandaag de dag. Het doet relatief eenvoudig aan, maar dat is het niet altijd, omdat je op basis van ervaring met andere talen een bepaalde, maar onterechte, verwachting hebt. Dus is er af en toe wat kortsluiting over wijze hoe import werkt bij Python, of specifieke overervingszaken.
 
 ## Pythons object creation process
 Omdat Python amorfig is het ook heel flexibel, maar dat betekent niet dat je alles mag. Zo is het belangrijk om te weten hoe Python objecten aanmaakt. In de basis gaat dat heel makkelijk, maar als je factory pattroontjes wil maken, heb je wat meer kennis nodig. Daar gaat dit paragraafje over.
