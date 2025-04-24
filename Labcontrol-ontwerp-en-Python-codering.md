@@ -29,7 +29,10 @@ Omdat Python amorfig is het ook heel flexibel, maar dat betekent niet dat je all
 ### Hup, het diepe in
 [Hier](https://docs.python.org/3/reference/datamodel.html#basic-customization) wordt het process uitgelegd. Default is het simpel, maar als je iets anders wilt, staat hier uitgelegd hoe e.e.a in elkaar steekt. Er zijn twee methoden/functies belangrijk: new en init.
 
-
+Uit de link kun je het volgende halen:
+- new: hoef je niet te implementeren, maar als je iets als een factory-achtig patroon wil moet je dat in de new functie regelen. Reden: new retourneert doorgaans een instantie van cls (een object dus).
+Als new wordt gebruikt tijdens de creatie van een object én er wordt een instantie van cls teruggegeven, wordt in het proces automatisch de init functie van de geretourneerde instantie aangeroepen. Is dit niet het geval, dan wordt init niet aangeroepen
+- init: wordt 
  
 
 ## Factory-like implementatie in Python
