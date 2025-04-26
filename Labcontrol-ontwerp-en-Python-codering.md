@@ -19,21 +19,7 @@ Die opdeling is terug te vinden in het ontwerp klassendiagram oscilloscopen binn
 1. Het klassendiagram kent (vrijwel) dezelfde indeling als de buitenkant van een gemiddelde oscilloscoop
 2. De opbouw van de code reflecteert daardoor de wijze van gebruik. Als voorbeeld: Een gebruiker stel de timebase van een oscilloscoop in via 'horizontal'. Dat moet een gebruiker van Labcontrol dan ook in de code doen.
 
-# Python-kunde
 
-Python is het plaktaaltje van vandaag de dag. Het doet relatief eenvoudig aan, maar dat is het niet altijd, omdat je op basis van ervaring met andere talen een bepaalde, maar onterechte, verwachting hebt. Dus is er af en toe wat kortsluiting over wijze hoe import werkt bij Python, of specifieke overervingszaken.
-
-## Pythons object creation process
-Omdat Python amorfig is het ook heel flexibel, maar dat betekent niet dat je alles mag. Zo is het belangrijk om te weten hoe Python objecten aanmaakt. In de basis gaat dat heel makkelijk, maar als je factory pattroontjes wil maken, heb je wat meer kennis nodig. Daar gaat dit paragraafje over.
-
-### Hup, het diepe in
-[Hier](https://docs.python.org/3/reference/datamodel.html#basic-customization) wordt het process uitgelegd. Default is het simpel, maar als je iets anders wilt, staat hier uitgelegd hoe e.e.a in elkaar steekt. Er zijn twee methoden/functies belangrijk: new en init.
-
-Uit de link kun je het volgende halen:
-- new: hoef je niet te implementeren, maar als je iets als een factory-achtig patroon wil moet je dat in de new functie regelen. Reden: new retourneert doorgaans een instantie van cls (een object dus).
-Als new wordt gebruikt tijdens de creatie van een object én er wordt een instantie van cls teruggegeven, wordt in het proces automatisch de init functie van de geretourneerde instantie aangeroepen. Is dit niet het geval, dan wordt init niet aangeroepen
-- init: wordt 
- 
 
 ## Factory-like implementatie in Python
 
