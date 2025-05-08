@@ -62,5 +62,51 @@ class BaseScope(object):
 
     def method2(self):
         print("method2 BaseScope")
+```
 
+En in file2.py staat code die overerft van BaseScope:
+
+```Python
+from file1 import BaseScope
+
+class MyScope1(BaseScope):
+
+    @classmethod
+    def getDevice(cls, id):
+        if cls is MyScope1:
+            if id==1:
+                return cls
+        return None
+
+    def __init__(self, id):
+        super().__init__(id)
+        self.varretje1 = 5
+        self.channels = []
+
+    def method1(self):
+        print("method1 myscope")
+        #super().method1()
+```
+Het geheel wordt aangeroepen in main.py:
+
+```Python
+from file1 import BaseScope
+from file2 import MyScope1
+
+scope = BaseScope()
+scope2 = MyScope1(1)
+
+scope2.method1()
+scope2.method2()
+scope.method1()
+scope.method2()
+```
+
+wat dan de volgende output oplevert:
+
+```
+method1 myscope
+method2 BaseScope
+method1 BaseScope
+method2 BaseScope
 ```
