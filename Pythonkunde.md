@@ -49,7 +49,7 @@ class BaseScope(object):
                 #return scopeObj
                 return super().__new__(scopeObj)
             else:
-                instance = super().__new__(cls)  # to have Pylance detect the proper type of a variable, call this!
+                instance = super().__new__(cls)  
                 return instance
         return instance
 
