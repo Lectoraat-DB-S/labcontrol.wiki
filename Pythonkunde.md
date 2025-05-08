@@ -10,15 +10,18 @@ Zie [ref](https://docs.python.org/3/reference/datamodel.html#customizing-class-c
 * De id() functie geeft de identiteit van een object in een integer waarde weer, wat ultimo overeenkomt met het geheugenadres van het object.
 * Het type van een object bepaalt welke operaties het object ondersteunt. De type() functie retourneert een object type, wat zelf ook een object is. Het type van object verandert nooit. 
 
-## En nu iets geadvanceerders
+## Bovenstaande in praktijk
 Voor de ontwikkeling van Labcontrol bleek gaandeweg dat ik te weinig Python kennis had: je denkt dat je de functionaliteit op de juiste wijze hebt gecodeerd, weigert de boel! Voorbeeld is het geklier met de @property decorator i.c.m. overerving. Het geheel werkte niet lekker, dus heb ik alle decorators weer uit de code gehaald. Vervolgens ben je weer een poosje aan het klooien met een implementatie van een andere feature. Oorzaak is telkens hetzelfde: te weinig kennis van Pythons binnenkant i.c.m. de hoop dat ik met bestaande (C++/C#/Java) kennis er wel uitkom. Niet dus en vaak is dat de levenscyclus van een object binnen Python en met name de start ervan.
 [Hier](https://docs.python.org/3/reference/datamodel.html#basic-customization) wordt het proces van het aanmaken van een object uitgelegd. Standaard dingen zijn niet moeilijk, maar als je dat nu net niet wilt, staat hier uitgelegd hoe e.e.a in elkaar steekt. Er zijn twee methoden/functies belangrijk in het creatietraject: new en init.
 
 Uit de link kun je het volgende halen:
-- new: hoef je niet te implementeren, maar als je iets als een factory-achtig patroon wil moet je dat in/via de new functie regelen. Reden: new retourneert doorgaans een instantie van cls (een object dus).
-Indien er een new methode wordt geïmplementeerd waarbij deze new methode een instantie cls teruggeeft, wordt (verderop) in het proces de init functie (alleen van de geretourneerde instantie, of ook van de baseclass?) automatisch aangeroepen. Wordt er niets retourneert, dan wordt init niet opgestart. Zeer waarschijnlijk moet je dat dan zelf ergens regelen.
-- init: wordt na creatie uitgevoerd. Het object bestaat dan al. Daarom retourneert de init methode nooit iets (of hooguit None)
+* New() en init() hoef jezelf niet perse te implementeren. Python maakt voor jouw klasse een standaard new() en init() methode aan.
+* Init() zorgt voor de initialisatie van de datamembers. Implementaties van init() komt eerder voor dan van new().
+* New() wordt door Python eerst aangeroepen, hier wordt het object gemaakt. Daarom retourneert new() meestal het aangemaakte object en zoals hierboven te lezen is: als een object bestaat, kun de id ervan niet meer aanpassen.
+* Na new() wordt init() aangeroepen, waarin het object startwaardes kan worden meegegeven. Omdat het object bestaat en niet veranderd kan worden, retourneert init() nooit iets. Probeer je dat wel (anders dan None), dan krijg je foutmelding.
 
-combinatie van het gegeven dat binnen Python de identiteit van een object niet kan veranderen, betekent dus dat je een factory patroon in de new method moet zien te verwerken, omdat dan het object nog niet (helemaal) gecreëerd is.
- 
+## Ik wil een factory-pattern
+* Bovenstaande betekent simpel weg dat een factory-patroon in/via/voor het eind van de new functie geregeld moet zijn.
+* tijdens de uitvoering van new() verander dan je het type (=de waarde van cls) -> Zorg dan dat je voor het verlaten van new() de aangepast cls als parameter meegeeft aan de instructie super().new(). Doe je dat niet, dan wordt er ook geen object gecreeërd, althans niet de goede.
+* Als new() het nieuwe object retourneert, hoef je nergens in het proces de init() van jouw eigen klasse aan te roepen. Wel kan het verstandig zijn om binnen de eigen init() functie eerst super().init() uit te laten voeren, zodat je er zeker van kan zijn dat alle members van het nieuwe object op juiste wijze geïnitialiseerd worden.  
 
