@@ -28,3 +28,6 @@ Uit de link kun je het volgende halen:
 
 ## Voorbeeld factory
 
+```Python
+print("Dikke piemel")
+```
