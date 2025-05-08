@@ -24,10 +24,43 @@ Uit de link kun je het volgende halen:
 * Bovenstaande betekent simpel weg dat een factory-patroon in/via/voor het eind van de new functie geregeld moet zijn.
 * tijdens de uitvoering van new() verander dan je het type (=de waarde van cls) -> Zorg dan dat je voor het verlaten van new() de aangepast cls als parameter meegeeft aan de instructie super().new(). Doe je dat niet, dan wordt er ook geen object gecreeërd, althans niet de goede.
 * Als new() het nieuwe object retourneert, hoef je nergens in het proces de init() van jouw eigen klasse aan te roepen. Wel kan het verstandig zijn om binnen de eigen init() functie eerst super().init() uit te laten voeren, zodat je er zeker van kan zijn dat alle members van het nieuwe object op juiste wijze geïnitialiseerd worden.  
-* Sinds Python 3.6 worden klassen op een andere wijze geïnitialiseerd. Dit staat beschreven in PEP487. Op deze manier kun je gemakkelijk een soort van plug-in systeem maken, iets wat labcontrol wel kan gebruiken.
+* Sinds Python 3.6 worden klassen op een andere wijze geïnitialiseerd. Dit staat beschreven in PEP487, zie [link](https://peps.python.org/pep-0487/). Op deze manier kun je gemakkelijk een soort van plug-in systeem maken, iets wat labcontrol wel kan gebruiken.
 
 ## Voorbeeld factory
 
+In file1.py staat de code voor een BaseScope implementatie
 ```Python
-print("Dikke piemel")
+class BaseScope(object):
+    scopeList = []
+
+    def __init_subclass__(cls, **kwargs):
+        super().__init_subclass__(**kwargs)
+        cls.scopeList.append(cls)
+
+    @classmethod
+    def getDevice(cls, id):
+        return None
+
+    def __new__(cls, id=0):
+        instance = None
+        for scope in cls.scopeList:
+            scopeObj = scope.getDevice(id)
+            if scopeObj is not None:
+                #return scopeObj
+                return super().__new__(scopeObj)
+            else:
+                instance = super().__new__(cls)  # to have Pylance detect the proper type of a variable, call this!
+                return instance
+        return instance
+
+    def __init__(self, id=0):
+        self.myid = id
+        self.channels = None
+
+    def method1(self):
+        print("method1 BaseScope")
+
+    def method2(self):
+        print("method2 BaseScope")
+
 ```
