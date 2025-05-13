@@ -1,6 +1,7 @@
 # Blog, artikelen en tutorials:
 
 Een hele goede uitleg betreffende Mocking in Python vind je [hier](https://realpython.com/python-mock-library/#the-mock-object)
+Ook een aardige: een soort van cheatsheet, korte voorbeeldjes waar van alles en nog wat misgaat. zie [hier](https://yeraydiazdiaz.medium.com/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)
 
 The Art of Mocking in Python: A Comprehensive Guide
 [Moraneus](https://medium.com/@moraneus?source=post_page---byline--8b619529458f---------------------------------------)
