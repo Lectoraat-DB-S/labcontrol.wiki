@@ -8,3 +8,5 @@ Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die moo
 
 1. [Dynamics and Control](https://dynamics-and-control.readthedocs.io/en/latest/0_Getting_Started/Notebook%20introduction.html)
 2. [Python Control System Lib](https://python-control.readthedocs.io/en/latest/index.html)
+3. [Math notebooks](https://github.com/xandhiller/maths_notebooks)
+4. [Notebook Gallery](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
