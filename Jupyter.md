@@ -7,3 +7,4 @@ Jupyter's website vermeld duidelijk dat JupyterLab de toekomst. Moet ik maar een
 Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die mooie voorbeelden op. De lijst zal over de tijd heen vast wel groeien. Sommige mensen zijn bijzonder slim en hebben te veel tijd, of zoiets.
 
 1. [Dynamics and Control](https://dynamics-and-control.readthedocs.io/en/latest/0_Getting_Started/Notebook%20introduction.html)
+2. [Python Control System Lib](https://python-control.readthedocs.io/en/latest/index.html)
