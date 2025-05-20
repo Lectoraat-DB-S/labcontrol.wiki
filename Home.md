@@ -1,10 +1,11 @@
-Welcome to the labcontrol wiki!
+Welkom op de wiki van labcontrol!
+Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze wiki.
 
-# Labcontrol 
-Labcontrol is software for controlling typical lab devices such as functiongenerators, power supplies and oscilloscopes. Labcontrol uses VISA to access the instruments and will be written in Python. See: [VISA Product Page](https://www.ni.com/nl-nl/shop/product/ni-visa.html)  
-Controlling exotic measurement hardware, such as myDAQ or myRio (both NI), often requires additional Python packages and/or Windows drivers. For Python control of myRio, see this [link]([https://nidaqmx-python.readthedocs.io/en/latest/#installation](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnidaqmx-python.readthedocs.io%2Fen%2Flatest%2F%23installation&data=05%7C02%7Ce.snijder%40windesheim.nl%7C1e803c3f7fc74a62f9c508dd5cefd1e9%7Ce36377b770c44493a338095918d327e9%7C0%7C0%7C638768907285208165%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBBwPABufG4ISQULER7KDqAHgkK8jwr2HeeboSU3%2FXk%3D&reserved=0)
-
-# What do you want to control in your Lab
+# Wat is Labcontrol?
+Labcontrol is:
+1. Python: het is een verzameling van handige klassen.
+2. Remote: alle lab apparatuur in een (elektronica) lab kan op afstand bestuurd worden met behulp van je computer en
+3. Control: de mogelijkheid om via 'recepten' lab apparatuur gecoordineerd samen te laten werken, zodat je via metingen aan (sub)systemen of componenten kan automatiseren                   
 A typical setup of an electronic laboratory is de gathering of a number of measurement equipment like a power supply, an oscilloscope etc. The picture below show such a setup.
 ![afbeelding](https://github.com/user-attachments/assets/14b6918b-01e9-44c5-b921-7e2a2d21313c)
 
