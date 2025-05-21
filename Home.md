@@ -5,8 +5,10 @@ Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze w
 Labcontrol is:
 1. Python: het is een verzameling van handige klassen.
 2. Remote: alle lab apparatuur in een (elektronica) lab kan op afstand bestuurd worden met behulp van je computer en
-3. Control: de mogelijkheid om via 'recepten' lab apparatuur gecoordineerd samen te laten werken, zodat je via metingen aan (sub)systemen of componenten kan automatiseren                   
-A typical setup of an electronic laboratory is de gathering of a number of measurement equipment like a power supply, an oscilloscope etc. The picture below show such a setup.
+3. Control: Niet de besturing van een afzonderlijk meetapparaat op de werkbank, maar juist de wens om alle beschikbare apparatuur samen te laten werken, is de reden voor de ontwikkeling van Labcontrol. Met die gecontroleerde samenwerking van jouw computer kun 'recepten' maken zodat je automatisch een volledige karakterisatie van DUT (Device Under Test) kan uitvoeren. Denk dus aan amplitude of fase responsie of andere vormen van overdrachtsfuncties.
+
+In onderstaande tekening zie je schematische weergave van een elektronische werkbank in het E-lab op Hogeschool Windesheim te Zwolle.
+
 ![afbeelding](https://github.com/user-attachments/assets/14b6918b-01e9-44c5-b921-7e2a2d21313c)
 
 
