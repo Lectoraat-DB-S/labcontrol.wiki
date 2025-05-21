@@ -7,10 +7,27 @@ Labcontrol is:
 2. Remote: alle lab apparatuur in een (elektronica) lab kan op afstand bestuurd worden met behulp van je computer en
 3. Control: Niet de besturing van een afzonderlijk meetapparaat op de werkbank, maar juist de wens om alle beschikbare apparatuur samen te laten werken, is de reden voor de ontwikkeling van Labcontrol. Met die gecontroleerde samenwerking van jouw computer kun 'recepten' maken zodat je automatisch een volledige karakterisatie van DUT (Device Under Test) kan uitvoeren. Denk dus aan amplitude of fase responsie of andere vormen van overdrachtsfuncties.
 
-In onderstaande tekening zie je schematische weergave van een elektronische werkbank in het E-lab op Hogeschool Windesheim te Zwolle.
+In onderstaande tekening zie je schematische weergave van een elektronische werkbank in het E-lab op Hogeschool Windesheim te Zwolle, bestaande uit:
+* Een ruim aantal net aansluitingen,
+* Een functiegenerator,
+* Een labvoeding,
+* Een oscilloscoop en een
+* Digitale multimeter.
 
 ![afbeelding](https://github.com/user-attachments/assets/14b6918b-01e9-44c5-b921-7e2a2d21313c)
 
+# Waarom Labcontrol?
+
+Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken, vooral als het wat lastiger wordt. Daarmee bedoel ik, het laten zien van fysische fenomenen, die wiskundige uitgevoerd,  in het lab, :
+1. Dat de gemiddelde student, bij aanvang van de studie, minder nauwgezet geschreven tekst kan of wil lezen.
+2. Die observatie geldt ook voor algemeen algebraïsche rekenvaardigheden en al helemaal typische wiskundig B vaardigheden zoals het vlot kunnen omgaan met symbolisch manipuleren, integreren en differentiëren.
+3. De hele samenleving, dus ook de student, heeft minder tijd, minder geduld. Een hele duidelijk gedragstrend die keihard haaks staat op de vereiste grondhouding die hoort bij de bèta gebaseerde engineeringsdisciplines, dus ook voor Elektrotechniek. 
+Bovenstaande puntenlijst, zij het onvolledig, 
+
+
+, hoe feilbaar die mogelijk ook is
+
+Zonder negatief te willen zijn over de 'jongere van deze tijd',  
 
  
 
