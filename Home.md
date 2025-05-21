@@ -18,11 +18,12 @@ In onderstaande tekening zie je schematische weergave van een elektronische werk
 
 # Waarom Labcontrol?
 
-Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken, vooral als het wat lastiger wordt. Daarmee bedoel ik, het laten zien van fysische fenomenen, die wiskundige uitgevoerd,  in het lab, :
+Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken, vooral als het wat lastiger wordt. Daarmee wordt bedoeld, practica die de student de praktische toepasbaarheid en of fysische geldigheid van abstracte wiskundige bewerkingen (althans voor de meeste studenten). Met 'mislukken' wordt bedoeld dat de student, na uitvoering van het practicum, de koppeling theorie-praktijk niet kan zien, omdat de grafiek op basis van gedane metingen foutief is, waardoor de student met onbegrip, verwarring en/of frustratie het lab verlaat. Een zeer ongewenst, totaal tegengesteld resultaat van het betreffende practicum. Mogelijke redenen voor deze trend:
 1. Dat de gemiddelde student, bij aanvang van de studie, minder nauwgezet geschreven tekst kan of wil lezen.
 2. Die observatie geldt ook voor algemeen algebraïsche rekenvaardigheden en al helemaal typische wiskundig B vaardigheden zoals het vlot kunnen omgaan met symbolisch manipuleren, integreren en differentiëren.
 3. De hele samenleving, dus ook de student, heeft minder tijd, minder geduld. Een hele duidelijk gedragstrend die keihard haaks staat op de vereiste grondhouding die hoort bij de bèta gebaseerde engineeringsdisciplines, dus ook voor Elektrotechniek. 
-Bovenstaande puntenlijst, zij het onvolledig, 
+Bovenstaande puntenlijst is het resultaat van interpretatie, dus persoonlijk, onvolledig en mogelijk (meer of minder) incorrect.  
+
 
 
 , hoe feilbaar die mogelijk ook is
