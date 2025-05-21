@@ -18,13 +18,13 @@ In onderstaande tekening zie je schematische weergave van een elektronische werk
 
 # Waarom Labcontrol?
 
-Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken, vooral als het wat lastiger wordt. Daarmee wordt bedoeld, practica die de student de praktische toepasbaarheid en of fysische geldigheid van abstracte wiskundige bewerkingen (althans voor de meeste studenten). Met 'mislukken' wordt bedoeld dat de student, na uitvoering van het practicum, de koppeling theorie-praktijk niet kan zien, omdat de grafiek op basis van gedane metingen foutief is, waardoor de student met onbegrip, verwarring en/of frustratie het lab verlaat. Een zeer ongewenst, totaal tegengesteld resultaat van het betreffende practicum. Mogelijke redenen voor deze trend:
-1. Dat de gemiddelde student, bij aanvang van de studie, minder nauwgezet geschreven tekst kan of wil lezen.
-2. Die observatie geldt ook voor algemeen algebraïsche rekenvaardigheden en al helemaal typische wiskundig B vaardigheden zoals het vlot kunnen omgaan met symbolisch manipuleren, integreren en differentiëren.
-3. De hele samenleving, dus ook de student, heeft minder tijd, minder geduld. Een hele duidelijk gedragstrend die keihard haaks staat op de vereiste grondhouding die hoort bij de bèta gebaseerde engineeringsdisciplines, dus ook voor Elektrotechniek. 
+Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken.Met 'mislukken' wordt bedoeld dat de student, juist na uitvoering van het practicum, de koppeling theorie-praktijk niet kan leggen. Waarom? Omdat de grafiek, die de link had moeten leggen, gewoon fout is, waardoor de student met onbegrip, verwarring en/of frustratie het lab verlaat. In plaats van helderheid heeft de docent in kwestie de situatie verergerd. Die concluderende grafiek is steeds vaker foutief, omdat de student in de weg er naar toe ook steeds meer missertjes en andere slordigheden begaat. Waarom, is de vraag, maar een aantal suggesties hiervoor zijn:
+1. De gemiddelde student heeft meer en meer moeite met het kritisch en nauwgezet lezen van teksten. Dus ook met het lezen van practica instructies.
+2. Dee trend lijkt ook te gelden voor algemeen algebraïsche rekenvaardigheden en het vlot symbolisch kunnen manipuleren.
+3. De hele samenleving, dus ook de student, heeft meer haast, dus minder tijd, aandacht en geduld. Een trend die keihard haaks staat op een belangrijke houding die noodzakelijk is voor de uitoefening van bèta gebaseerde engineeringsdisciplines, dus ook voor Elektrotechniek. 
 Bovenstaande puntenlijst is het resultaat van interpretatie, dus persoonlijk, onvolledig en mogelijk (meer of minder) incorrect.  
 
-
+ vooral als het wat lastiger wordt. Daarmee wordt bedoeld, practica die de student de praktische toepasbaarheid en of fysische geldigheid van abstracte wiskundige bewerkingen (althans voor de meeste studenten).
 
 , hoe feilbaar die mogelijk ook is
 
