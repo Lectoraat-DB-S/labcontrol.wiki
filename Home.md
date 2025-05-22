@@ -2,7 +2,7 @@ Welkom op de wiki van labcontrol!
 Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze wiki.
 
 # Wat is Labcontrol?
-Labcontrol is:
+Labcontrol is Computer Guided Labassignment:
 1. Python: het is een verzameling van handige klassen.
 2. Remote: alle lab apparatuur in een (elektronica) lab kan op afstand bestuurd worden met behulp van je computer en
 3. Control: Niet de besturing van een afzonderlijk meetapparaat op de werkbank, maar juist de wens om alle beschikbare apparatuur samen te laten werken, is de reden voor de ontwikkeling van Labcontrol. Met die gecontroleerde samenwerking van jouw computer kun 'recepten' maken zodat je automatisch een volledige karakterisatie van DUT (Device Under Test) kan uitvoeren. Denk dus aan amplitude of fase responsie of andere vormen van overdrachtsfuncties.
