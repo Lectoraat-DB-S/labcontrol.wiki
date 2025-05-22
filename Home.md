@@ -1,5 +1,5 @@
 Welkom op de wiki van labcontrol!
-Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze wiki.
+Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze wiki. Het hoofddoel van de wiki is uit te leggen dat Labcontrol een tool is waarmee het doel "Guided labassignment" gehaald kan worden.
 
 # Wat is Labcontrol?
 Labcontrol is Computer Guided Labassignment:
