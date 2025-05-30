@@ -1,5 +1,10 @@
 Al programmerende leer je meer van de mogelijkheden van een taal, of anders gezegd gaandeweg het programmeren zie je in dat je van een facet van de taal geen bal snapt. Dan zoek je dat uit. Deze pagina is een verzameling van die zoektocht, om te voorkomen dat hetgeen geleerd is weer zo makkelijk vervliegt.
 
+# Python i.c.m. Windows 11 
+Soms kijk je bij problemen niet tegen een Python eigenschap aan, maar een Windows beheer dingetje. 
+1. Voor het makkelijk beheren van verschillen Python versies naast elkaar, installeer pyenv voor Windows. Voor informatie hierover klik [hier](https://github.com/pyenv-win/pyenv-win)
+2. Als je pyenv de Python versies laat beheren, zorg dan dat alle referenties naar andere geinstalleerde varianten van Python uit de `Path` omgevingsvariabele zijn gehaald. Waarbij geldt: zowel uit jouw user path als uit je system path. Doe je dat niet dan zal Windows bij missende pakketjes verder zoeken in het path en als er dan een python versie die de functie wel heeft, pakt Windows die!
+
 # Python's datamodel
 
 Zie [ref](https://docs.python.org/3/reference/datamodel.html#customizing-class-creation).
