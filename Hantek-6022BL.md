@@ -52,6 +52,11 @@ Deze repo heeft map met voorbeelden die je kunt uitproberen. Bij mij werkt het!
 Opmerking: op Sigrok en op andere plekken is duidelijk te lezen dat de Hantek scope de firmware niet vasthoudt.
 De Python code in de Hantek6022API laadt elke keer de juiste firmware in de Hantek voor dat er gecommuniceerd wordt.
 
+# Integratie van Hantek 6022 in Labcontrol
+De Hantek 6022 heeft alleen een eigen protocol over USB, geen VISA. De huidige aanpak is om met een minimale server, een VISA Socket interface te faken.  De namaak SCPI commando's worden door de server vertaald naar HANTEK usb commando's.
+Daarvoor is enig begrip van de Hantek6022API wel handig. Dat begrip is gebaseerd op de Python voorbeelden van deze repo. Het lastigste voorbeeld is de streaming in python. Deze staat in het bestand `realtime_qt.py`. Deze paragraaf probeert een analy 
+
+
 ***
 
 # Bronnen
