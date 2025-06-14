@@ -1,5 +1,10 @@
 Al programmerende leer je meer van de mogelijkheden van een taal, of anders gezegd gaandeweg het programmeren zie je in dat je van een facet van de taal geen bal snapt. Dan zoek je dat uit. Deze pagina is een verzameling van die zoektocht, om te voorkomen dat hetgeen geleerd is weer zo makkelijk vervliegt.
 
+# Python & bytes
+
+https://stackoverflow.com/questions/28130722/python-bytes-concatenation
+https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
+
 # Python i.c.m. Windows 11 
 Soms kijk je bij problemen niet tegen een Python eigenschap aan, maar een Windows beheer dingetje. 
 1. Voor het makkelijk beheren van verschillen Python versies naast elkaar, installeer pyenv voor Windows. Voor informatie hierover klik [hier](https://github.com/pyenv-win/pyenv-win)
