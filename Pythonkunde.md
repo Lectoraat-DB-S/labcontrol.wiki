@@ -3,6 +3,8 @@ Al programmerende leer je meer van de mogelijkheden van een taal, of anders geze
 # Python & bytes
 
 https://stackoverflow.com/questions/28130722/python-bytes-concatenation
+
+
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
 # Python i.c.m. Windows 11 
