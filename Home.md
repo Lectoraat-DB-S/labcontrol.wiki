@@ -5,7 +5,7 @@ Deze pagina heeft tot doel het startpunt te zijn van alle documentatie op deze w
 Labcontrol is Computer Guided Labassignment:
 1. Python: het is een verzameling van handige klassen.
 2. Remote: alle lab apparatuur in een (elektronica) lab kan op afstand bestuurd worden met behulp van je computer en
-3. Control: Niet de besturing van een afzonderlijk meetapparaat op de werkbank, maar juist de wens om alle beschikbare apparatuur samen te laten werken, is de reden voor de ontwikkeling van Labcontrol. Met die gecontroleerde samenwerking van jouw computer kun 'recepten' maken zodat je automatisch een volledige karakterisatie van DUT (Device Under Test) kan uitvoeren. Denk dus aan amplitude of fase responsie of andere vormen van overdrachtsfuncties.
+3. Control: het maken van 'recepten' waardoor je middels een strak gecoördineerde samenwerking van labapparatuur vol automatische een complete karakterisatie kan trekken van de DUT (Device Under Test).
 
 In onderstaande tekening zie je schematische weergave van een elektronische werkbank in het E-lab op Hogeschool Windesheim te Zwolle, bestaande uit:
 * Een ruim aantal net aansluitingen,
@@ -18,7 +18,7 @@ In onderstaande tekening zie je schematische weergave van een elektronische werk
 
 # Waarom Labcontrol?
 
-Labcontrol's primaire doel is gecoördineerde samenwerking van labapparatuur vanaf de computer. De oorzaak van die wens komt uit de dagelijkse praktijk van het onderwijs. Een constatering, die ik na ruim 20 jaar hoger onderwijs kan maken, is dat practica, vaker mislukken.Met 'mislukken' wordt bedoeld dat de student, juist na uitvoering van het practicum, de koppeling theorie-praktijk niet kan leggen. Waarom? Omdat de grafiek, die de link had moeten leggen, gewoon fout is, waardoor de student met onbegrip, verwarring en/of frustratie het lab verlaat. In plaats van helderheid heeft de docent in kwestie de situatie verergerd. Die concluderende grafiek is steeds vaker foutief, omdat de student in de weg er naar toe ook steeds meer missertjes en andere slordigheden begaat. Waarom, is de vraag, maar een aantal suggesties hiervoor zijn:
+De reden voor de ontwikkeling van Labcontrol komt uit de dagelijkse onderwijspraktijk: het steeds vaker mislukken van practica. De student kan de koppeling theorie-praktijk niet leggen. Waarom? Omdat de grafiek, die de student had moeten helpen de link te leggen, fout is. Gevolg: de student verlaat het lab in totale verwarring en frustratie. Uitvoering van het practicum heeft de situatie verergerd. Die concluderende grafiek is steeds vaker foutief, omdat de student in de weg er naar toe ook steeds meer missertjes en andere slordigheden begaat. Waarom, is de vraag, maar een aantal suggesties hiervoor zijn:
 1. De gemiddelde student heeft meer en meer moeite met het kritisch en nauwgezet lezen van teksten. Dus ook met het lezen van practica instructies.
 2. Dee trend lijkt ook te gelden voor algemeen algebraïsche rekenvaardigheden en het vlot symbolisch kunnen manipuleren.
 3. De hele samenleving, dus ook de student, heeft meer haast, dus minder tijd, aandacht en geduld. Een trend die keihard haaks staat op een belangrijke houding die noodzakelijk is voor de uitoefening van bèta gebaseerde engineeringsdisciplines, dus ook voor Elektrotechniek. 
