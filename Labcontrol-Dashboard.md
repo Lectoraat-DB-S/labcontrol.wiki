@@ -52,8 +52,10 @@ Grafische invoertools om uiteindelijk iets te programmeren zou je kunnen vangen 
 De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org/wiki/Visual_programming_language)  voor de link, bevat een lange lijst met allerlei opties op het vlak van grafische tooling om het programmeren te vereenvoudigen. Onderstaande lijst is een selectie van die tools die of open source zijn of die een goed voorbeeld vormen:
 ### Onderwijs
 * [Alice](https://en.wikipedia.org/wiki/Alice_(software))
-* [Blockly](https://en.wikipedia.org/wiki/Blockly), [Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language)) en [Snap!](https://en.wikipedia.org/wiki/Snap!_(programming_language))
+* [Blockly](https://en.wikipedia.org/wiki/Blockly), [Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language)), [Snap!](https://en.wikipedia.org/wiki/Snap!_(programming_language)), [Open Roberta](https://en.wikipedia.org/wiki/Open_Roberta) en [App Inventor](https://en.wikipedia.org/wiki/MIT_App_Inventor)
 * [Flowcode](https://en.wikipedia.org/wiki/Flowcode)
 * [Flowgorithm](https://en.wikipedia.org/wiki/Flowgorithm)
 
 ### Multimedia
+* [Blender](https://en.wikipedia.org/wiki/Blender_(software)) en dan met name de ingebouwde 'node graph' (of gerichte graaf in het Nederlands) om 'shaders',  'composites', 'textures' en 'non-destructive geometry' te kunnen maken.
+* [Blender Game Engine](https://en.wikipedia.org/wiki/Blender_Game_Engine) en zie [ook](github.com/upbge). Lijkt veel op vorige punt.
