@@ -49,4 +49,11 @@ Een voor de hand liggend alternatief voor het coderen van recepten is het tekene
 
 ## Dashboards en frontends op de markt
 Grafische invoertools om uiteindelijk iets te programmeren zou je kunnen vangen onder de term 'Visueel Programmeren'. Een inmiddels behoorlijk bejaarde term en ooit als grote revolutionaire belofte neergezet. Door het invoeren van de term 'Visueel Programmeren' in Google, maakte het onderzoek een goede start, met als een Wikipedia pagina als één van de eerste treffers.
-De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org/wiki/Visual_programming_language)  voor de link, bevat een lange lijst met allerlei opties op het vlak van grafische tooling om het programmeren te vereenvoudigen.
+De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org/wiki/Visual_programming_language)  voor de link, bevat een lange lijst met allerlei opties op het vlak van grafische tooling om het programmeren te vereenvoudigen. Onderstaande lijst is een selectie van die tools die of open source zijn of die een goed voorbeeld vormen:
+### Onderwijs
+* [Alice](https://en.wikipedia.org/wiki/Alice_(software))
+* [Blockly](https://en.wikipedia.org/wiki/Blockly), [Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language)) en [Snap!](https://en.wikipedia.org/wiki/Snap!_(programming_language))
+* [Flowcode](https://en.wikipedia.org/wiki/Flowcode)
+* [Flowgorithm](https://en.wikipedia.org/wiki/Flowgorithm)
+
+### Multimedia
