@@ -59,3 +59,14 @@ De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org
 ### Multimedia
 * [Blender](https://en.wikipedia.org/wiki/Blender_(software)) en dan met name de ingebouwde 'node graph' (of gerichte graaf in het Nederlands) om 'shaders',  'composites', 'textures' en 'non-destructive geometry' te kunnen maken.
 * [Blender Game Engine](https://en.wikipedia.org/wiki/Blender_Game_Engine) en zie [ook](github.com/upbge). Lijkt veel op vorige punt.
+
+### Systemen & Simulatie
+* [Flyde](https://github.com/flydelabs/flyde). Een AI tool, plugin voor Visual Studio Code.
+* [Gnuradio](https://en.wikipedia.org/wiki/GNU_Radio). Gnuradio heeft een ingebouwde grafische editor, GRC (GnuRadio Companion). Met GRC kun je een gewenste (de)modulatie vorm definiëren. GRC zet deze grafische beschrijving om in Python.
+* [Node-RED](https://en.wikipedia.org/wiki/Node-RED)
+* [OpenWire](https://en.wikipedia.org/wiki/OpenWire_(library))
+* [Scicos](https://en.wikipedia.org/wiki/Scicos). Een Simulink achtige tool. Scilab gebruikt een dergelijke tool. Xcos, dat gebaseerd is op Scicos.
+* [VEE](https://en.wikipedia.org/wiki/Agilent_VEE). Vroeger was dit HP Vee. Een vroege voorganger van Labview dat meer lijkt op node graphs.
+
+# Andere opties
+* [bdsim](https://github.com/petercorke/bdsim). Een Python tool voor het tekenen en simuleren van regeltechnische problemen. Het heeft een eigen editor 'bdedit' dat er heel goed uitziet.
