@@ -42,6 +42,11 @@ def makeCurveWithOnlySupply():
     plt.show()
 ```   
 
+Het kunnen schrijven van zo'n recept vereist enige kennis en vaardigheid met Python. Zo'n eis beperkt de mogelijke acceptatie van Labcontrol.
 
+# Grafische invoer: Labcontrol Dashboard
+Een voor de hand liggend alternatief voor het coderen van recepten is het tekenen van recepten. Denk bijvoorbeeld aan Labview, of al die tooling al jaren in staat zijn om een toestandsdiagram om te zetten in code naar keuze. Het zou heel mooi zijn als Labcontrol ooit zo'n frontend zou kunnen hebben, net als een open source tool als gnuradio heeft. Open source is hierbij een belangrijk woord. Het is absoluut niet de bedoeling om vanaf te grond een eigen grafische frontend te ontwikkelen, maar juist is te gebruiken wat er al is. Daarvoor is er een klein marktonderzoek op Internet gedaan om te kijken wat beschikbaar is en of er mogelijk iets tussen zit wat bruikbaar zou kunnen zijn voor Labcontrol.
 
-Enige kennis en vaardigheid met Python is dan een voorwaarde.   
+## Dashboards en frontends op de markt
+Grafische invoertools om uiteindelijk iets te programmeren zou je kunnen vangen onder de term 'Visueel Programmeren'. Een inmiddels behoorlijk bejaarde term en ooit als grote revolutionaire belofte neergezet. Door het invoeren van de term 'Visueel Programmeren' in Google, maakte het onderzoek een goede start, met als een Wikipedia pagina als één van de eerste treffers.
+De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org/wiki/Visual_programming_language)  voor de link, bevat een lange lijst met allerlei opties op het vlak van grafische tooling om het programmeren te vereenvoudigen.
