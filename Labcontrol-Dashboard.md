@@ -3,7 +3,7 @@ Een belangrijk doel van Labcontrol is het kunnen uitvoeren van vooraf aangemaakt
 # Huidige situatie
 Recepten kunnen nu alleen via een Python script vastgelegd worden. In een poging om het schrijven van meetscripts te versimpelen, is apparatuur binnen Labcontrol gecodeerd volgens een soort van 'Factory Pattern'. Hierdoor hoeft de gebruiker niet te weten welke merk en type oscilloscoop is aangesloten. Het aanmaken van een BaseScope() is voldoende. Labcontrol doet de rest. In Python ziet een 'recept' voor het meten van de HFE curve:
 
-```
+``` Python
 def makeCurveWithOnlySupply():
     supp = BaseSupply()
     baseControl = supp.CH2
