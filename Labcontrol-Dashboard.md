@@ -70,3 +70,4 @@ De Wikipedia pagina over Visual Programming, zie [hier](https://en.wikipedia.org
 
 # Andere opties
 * [bdsim](https://github.com/petercorke/bdsim). Een Python tool voor het tekenen en simuleren van regeltechnische problemen. Het heeft een eigen editor 'bdedit' dat er heel goed uitziet.
+* https://github.com/flowrails/awesome-node-editors
