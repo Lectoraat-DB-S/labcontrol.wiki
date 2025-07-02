@@ -2,8 +2,16 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol en over het besturen van apparatuur met Python.
 Een belangrijke keuze in het ontwikkelproces is die voor een USB verbinding i.p.v. via een netwerk communiceren. In een relatief grote organisatie als Windesheim levert connectie met een netwerk allerlei gedoe op. USB is vanuit gebruikersoogpunt als voor diegene die de computerservice wil aanbieden, veel minder lastig.
 
-# Alternatief voor NI-VISA
-NI-VISA is out-of-the-box nogal traag er is mogelijk een alternatief.
+# NI-VISA over USB: langzaam
+NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
+* Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qu geheugen en processorkracht zeker niet de bottleneck kan zijn.
+* Op deze laptop een verse NI-VISA driver en Python (3.13.3) installatie gedraaid.
+* Uitvoeren van een in Python gecodeerde AC sweep procedure waarbij na zetten van een frequentie waarde op een functiegenerator, een oscilloscoop een aantal maal bevraagd voor specifieke meetwaarden. Juist dat laatste kost per metingen een redelijk aantal seconden. Irritant, omdat in een loop de totaaltijd wel heel erg lang begint te worden.
+
+Bijvoorbaat zijn er wel een aantal dingen aan te passen en te verbeteren aan bovenstaande situatie:
+- Het updaten van de usbdriver in Windows. Standaard wordt iets als usb1.0 gebruikt, maar dit is nogal oud. Waarschijnlijk is een WinUSB driver veel beter en sneller.
+- Het configureren van de NI-VISA
+
 https://github.com/python-ivi/python-usbtmc
 
 # Klassendiagram BaseOscilloscope
