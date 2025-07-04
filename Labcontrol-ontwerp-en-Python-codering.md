@@ -10,9 +10,12 @@ NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
 
 Bijvoorbaat zijn er wel een aantal dingen aan te passen en te verbeteren aan bovenstaande situatie:
 - Het updaten van de usbdriver in Windows. Standaard wordt iets als usb1.0 gebruikt, maar dit is nogal oud. Waarschijnlijk is een WinUSB driver veel beter en sneller.
-- Het configureren van de NI-VISA
+- Het beter configureren van NI-VISA
 
+## opties
 https://github.com/python-ivi/python-usbtmc
+
+https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
 
 # Klassendiagram BaseOscilloscope
 Labcontrol is ontstaan via het betere 'jatwerk'. Daarbij is er alleen gejat wat ook begrepen werd. Op een gegeven moment werd het teveel een 'zooitje', met name de implementatie van de TDS2002B en SDS12012XE oscilloscopen. Daarom is er een begin gemaakt met het structuren van de Python implementatie van de oscilloscoop. Omdat Labcontrol geschikt wordt gedacht voor gebruik buiten het E-lab alleen, is het belangrijk om de structurering zo algemeen mogelijk te houden. Daarom is de structureren op basis van de buitenkant, zoals bijvoorbeeld een TDS2002B:
