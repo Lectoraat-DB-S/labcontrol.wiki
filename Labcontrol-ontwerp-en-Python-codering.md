@@ -2,6 +2,9 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol en over het besturen van apparatuur met Python.
 Een belangrijke keuze in het ontwikkelproces is die voor een USB verbinding i.p.v. via een netwerk communiceren. In een relatief grote organisatie als Windesheim levert connectie met een netwerk allerlei gedoe op. USB is vanuit gebruikersoogpunt als voor diegene die de computerservice wil aanbieden, veel minder lastig.
 
+# IVI foundation
+Zie https://www.ivifoundation.org/getting-started/
+
 # NI-VISA over USB: langzaam
 NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
