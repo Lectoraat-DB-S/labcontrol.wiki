@@ -4,7 +4,7 @@ Een belangrijke keuze in het ontwikkelproces is die voor een USB verbinding i.p.
 
 # NI-VISA over USB: langzaam
 NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
-* Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qu geheugen en processorkracht zeker niet de bottleneck kan zijn.
+* Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
 * Op deze laptop een verse NI-VISA driver en Python (3.13.3) installatie gedraaid.
 * Uitvoeren van een in Python gecodeerde AC sweep procedure waarbij na zetten van een frequentie waarde op een functiegenerator, een oscilloscoop een aantal maal bevraagd voor specifieke meetwaarden. Juist dat laatste kost per metingen een redelijk aantal seconden. Irritant, omdat in een loop de totaaltijd wel heel erg lang begint te worden.
 
