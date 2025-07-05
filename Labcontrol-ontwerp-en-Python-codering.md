@@ -6,15 +6,17 @@ Een belangrijke keuze in het ontwikkelproces is die voor communicatie via een US
 Virtual instrument software architecture (VISA) is tijdens de ontwikkeling van labcontrol het fundamentele uitgangspunt. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) apparatuur producerende bedrijven. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 
 # NI-VISA over USB: langzaam
-NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
+Tot nu toe werd National Instruments implementatie van VISA als standaard driver voor labcontrol gebruikt, omdat alle bezochte websites dat  adviseerden. Doordat de implementatie van labcontrol nu zover is dat er complexere meetscripts gemaakt en getest kunnen worden is gebleken dat NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
 * Op deze laptop een verse NI-VISA driver en Python (3.13.3) installatie gedraaid.
-* Uitvoeren van een in Python gecodeerde AC sweep procedure waarbij na zetten van een frequentie waarde op een functiegenerator, een oscilloscoop een aantal maal bevraagd voor specifieke meetwaarden. Juist dat laatste kost per metingen een redelijk aantal seconden. Irritant, omdat in een loop de totaaltijd wel heel erg lang begint te worden.
+* Uitvoeren van een in Python gecodeerde AC sweep procedure waarbij na zetten van een frequentie waarde op een functiegenerator, een oscilloscoop een aantal maal bevraagd voor specifieke meetwaarden. Juist dat laatste kost per meting een redelijk aantal seconden. Irritant, omdat in een loop de totaaltijd wel heel erg lang begint te worden.
 
-Bijvoorbaat zijn er wel een aantal dingen aan te passen en te verbeteren aan bovenstaande situatie:
-- Het updaten van de usbdriver in Windows. Standaard wordt iets als usb1.0 gebruikt, maar dit is nogal oud. Waarschijnlijk is een WinUSB driver veel beter en sneller.
-- Het beter configureren van NI-VISA
+## Aanpassingen NI-VISA
+Bijvoorbaat zijn er wel een aantal opties om te proberen dingen aan te passen om hierboven beschreven situatie te verbeteren:
+1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel. Enige optie: proberen!
 
+Hieronder worden de ervaringen met de opties qua aanpassingen beschreven
+Ad 1. Een klein onderzoekje op Internet gaf nog niet zo veel duidelijkheid of 
 # IVI foundation
 
 
