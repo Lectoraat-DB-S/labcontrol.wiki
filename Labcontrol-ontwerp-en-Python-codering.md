@@ -2,8 +2,8 @@
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol en over het besturen van apparatuur met Python.
 Een belangrijke keuze in het ontwikkelproces is die voor een USB verbinding i.p.v. via een netwerk communiceren. In een relatief grote organisatie als Windesheim levert connectie met een netwerk allerlei gedoe op. USB is vanuit gebruikersoogpunt als voor diegene die de computerservice wil aanbieden, veel minder lastig.
 
-# IVI foundation
-Zie https://www.ivifoundation.org/getting-started/
+# VISA
+Virtual instrument software architecture (VISA) is tijdens de ontwikkeling van labcontrol het fundamentele uitgangspunt. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) apparatuur producerende bedrijven. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 
 # NI-VISA over USB: langzaam
 NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
@@ -15,7 +15,10 @@ Bijvoorbaat zijn er wel een aantal dingen aan te passen en te verbeteren aan bov
 - Het updaten van de usbdriver in Windows. Standaard wordt iets als usb1.0 gebruikt, maar dit is nogal oud. Waarschijnlijk is een WinUSB driver veel beter en sneller.
 - Het beter configureren van NI-VISA
 
-## opties
+# IVI foundation
+
+
+## USBTMC
 https://github.com/python-ivi/python-usbtmc
 
 https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
