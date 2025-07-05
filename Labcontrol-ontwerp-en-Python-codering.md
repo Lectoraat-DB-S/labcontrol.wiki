@@ -1,6 +1,6 @@
 # Intro
 Deze pagina bevat aantekeningen over het ontwerp/structurering van code binnen Labcontrol en over het besturen van apparatuur met Python.
-Een belangrijke keuze in het ontwikkelproces is die voor een USB verbinding i.p.v. via een netwerk communiceren. In een relatief grote organisatie als Windesheim levert connectie met een netwerk allerlei gedoe op. USB is vanuit gebruikersoogpunt als voor diegene die de computerservice wil aanbieden, veel minder lastig.
+Een belangrijke keuze in het ontwikkelproces is die voor communicatie via een USB i.p.v. via een netwerk verbinding, omdat TCP/IP communicatie binnen Windesheim snel lastig wordt. USB was toendertijd de 'easy way out'.
 
 # VISA
 Virtual instrument software architecture (VISA) is tijdens de ontwikkeling van labcontrol het fundamentele uitgangspunt. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) apparatuur producerende bedrijven. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
