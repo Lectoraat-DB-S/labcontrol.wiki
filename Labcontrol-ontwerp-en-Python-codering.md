@@ -7,10 +7,10 @@ Virtual instrument software architecture (VISA) is tijdens de ontwikkeling van l
 Op IVI Foundation site zijn is veel documentatie te vinden, waaruit uit blijkt dat de grote T&M bedrijven veelal een eigen VISA drivers hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert.
 
 # NI-VISA over USB: langzaam
-Tot nu toe werd National Instruments implementatie van VISA als standaard driver voor labcontrol gebruikt, omdat alle bezochte websites dat  adviseerden. Doordat de implementatie van labcontrol nu zover is dat er complexere meetscripts gemaakt en getest kunnen worden is gebleken dat NI-VISA "out-of-the-box" is enorm traag. Met "out-of-the-box" wordt bedoeld:
+Tot nu toe werd National Instruments implementatie van VISA als de standaard driver voor labcontrol gebruikt, omdat alle bezochte websites dat  adviseerden. Doordat de implementatie van labcontrol nu zover is dat er complexere meetscripts gemaakt en getest kunnen worden, is gebleken dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
-* Op deze laptop een verse NI-VISA driver en Python (3.13.3) installatie gedraaid.
-* Uitvoeren van een in Python gecodeerde AC sweep procedure waarbij na zetten van een frequentie waarde op een functiegenerator, een oscilloscoop een aantal maal bevraagd voor specifieke meetwaarden. Juist dat laatste kost per meting een redelijk aantal seconden. Irritant, omdat in een loop de totaaltijd wel heel erg lang begint te worden.
+* Op deze laptop een verse NI-VISA driver en Python (3.13.3) is geïnstalleerd.
+* En vervolgens het uitvoeren van een AC sweep procedure in Python, waarbij na instellen van een frequentie op een functiegenerator, een oscilloscoop een aantal maal bevraagd werd voor specifieke meetwaarden. Juist dat laatste kostte per meting een redelijk aantal seconden. Irritant, omdat de uitvoering hiervan in een loop wel heel erg lang begint te worden en daarmee de bruikbaarheid van labcontrol min of meer onderuit haalt.
 
 ## Aanpassingen NI-VISA
 Bijvoorbaat zijn er wel een aantal opties om te proberen dingen aan te passen om hierboven beschreven situatie te verbeteren:
