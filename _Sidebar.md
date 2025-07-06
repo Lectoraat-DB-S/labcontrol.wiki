@@ -1,4 +1,4 @@
 # My menu
-[Home][home]
+Home[home]
 
 [home]: https://github.com/Lectoraat-DB-S/labcontrol/wiki
