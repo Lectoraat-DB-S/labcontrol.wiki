@@ -1,3 +1,4 @@
 # My menu
-[Home](https://github.com/Lectoraat-DB-S/labcontrol/wiki)
+
+[home](https://github.com/Lectoraat-DB-S/labcontrol/wiki)[Home](https://github.com/Lectoraat-DB-S/labcontrol/wiki)
 
