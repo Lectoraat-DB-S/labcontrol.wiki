@@ -6,5 +6,13 @@ De generator is benaderbaar via pyvisa-py, dus via resourcemanager("@py"). Dat w
 
 # Besturing via pyusb
 
-Dat is uiteindelijk gelukt. Hoewel ik de stappen niet in detail heb opgeschreven, is de belangrijkste stap waarna de generator wel benaderbaar was, het installeren van de "WinUSB" driver voor Windows met het tooltje Zadig. Daarnaast moet je ervoor zorgen dat je de Python runtime dwingt om libusb1 te gebruiken en de omgeving keihard naar de locatie van de .dll te wijzen. In Python code ziet dat er als volgt uit:
-`backend  =  usb.backend.libusb1.get_backend(find_library=lambda x: "C:\\pyenv\\labcontrol\\Scripts\\libusb-1.0.dll")` 
+Om pyusb te gebruiken moet de libusb.dll geladen worden. Dat ziet er in Python als volgt uit:
+
+`backend  =  usb.backend.libusb1.get_backend(find_library=lambda x: "C:\\pyenv\\labcontrol\\Scripts\\libusb-1.0.dll")`
+
+Naast bovenstaande code gelden er nog twee voorwaarden, afleidbaar uit de code:
+
+1. Je moet aan een libusb.dll bestand zien te komen, die bedoeld is voor Windows.
+2. Je moet Python vertellen waar deze dll te vinden is. 
+
+Uiteindelijk is het gelukt om de OWON via pyusb te benaderen. Een belangrijke stap is het installeren van de "WinUSB" driver voor Windows met het tooltje Zadig. Daarnaast moet je de juiste dll weer op een plek zetten, waar Python dat kan vinden.
