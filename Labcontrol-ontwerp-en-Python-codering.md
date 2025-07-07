@@ -26,7 +26,8 @@ Al zoekende ben ik gestuit op een USBTMC implementatie in Python:
 https://github.com/python-ivi/python-usbtmc
 Zoeken op python usbtmc via Google, levert een paar interessante opties op:
 
-https://pypi.org/project/python-usbtmc/
+https://pypi.org/project/python-usbtmc/ en
+
 https://pypi.org/project/universal_usbtmc/
 
 
