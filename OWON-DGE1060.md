@@ -15,4 +15,4 @@ Naast bovenstaande code gelden er nog twee voorwaarden, afleidbaar uit de code:
 1. Je moet aan een libusb.dll bestand zien te komen, die bedoeld is voor Windows.
 2. Je moet Python vertellen waar deze dll te vinden is. 
 
-Uiteindelijk is het gelukt om de OWON via pyusb te benaderen. Een belangrijke stap is het installeren van de "WinUSB" driver voor Windows met het tooltje Zadig. Daarnaast moet je de juiste dll weer op een plek zetten, waar Python dat kan vinden.
+Uiteindelijk is het gelukt om de OWON via pyusb te benaderen. Een belangrijke stap is het installeren van de "WinUSB" driver voor Windows met het tooltje Zadig. Het installeren van de WinUSB driver met Zadig was genoeg, de Python code heb ik daarvoor niet aangepast.
