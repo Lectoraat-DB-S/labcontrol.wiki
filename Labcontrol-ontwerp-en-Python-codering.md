@@ -21,7 +21,15 @@ Op het vlak van seriële communicatie met instrumenten kent VISA een aantal moge
 1. ASRL: een seriële RS232 achtige verbinding, al dan niet over een "USB virtual comport"
 2. USB INSTR: VISA's manier om de door IVI beheerde TMC standaard over USB aan te geven. Een ander woord hiervoor is de afko USBTMC.
 3. USB RAW: deze wordt gebruikt als het apparaat geen USBTMCimplementeert, maar wel kan communiceren over USB. Zie deze [link](https://documentation.help/NI-VISA/UsingNIVISAtoCommunicatewithYourUSBDevice.html) voor informatie.
+
+Al zoekende ben ik gestuit op een USBTMC implementatie in Python:
 https://github.com/python-ivi/python-usbtmc
+Zoeken op python usbtmc via Google, levert een paar interessante opties op:
+
+https://pypi.org/project/python-usbtmc/
+https://pypi.org/project/universal_usbtmc/
+
+
 
 https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
 
