@@ -16,12 +16,11 @@ Tot nu toe werd National Instruments implementatie van VISA als de standaard dri
 Bijvoorbaat zijn er wel een aantal opties om te proberen dingen aan te passen om hierboven beschreven situatie te verbeteren:
 1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel geven. Enige optie: proberen!
 
-Hieronder worden de ervaringen met de opties qua aanpassingen beschreven
-Ad 1. Een klein onderzoekje op Internet gaf nog niet zo veel duidelijkheid of 
-# IVI foundation
-
-
 ## USBTMC
+Op het vlak van seriële communicatie ken VISA een aantal mogelijkheden: 
+1. ASRL: een seriële RS232 achtige verbinding, al dan niet over "USB virtual comport"
+2. USB INSTR: VISA's manier om de door IVI beheerde TMC interfacing weer te geven. Instrumentatie
+
 https://github.com/python-ivi/python-usbtmc
 
 https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
