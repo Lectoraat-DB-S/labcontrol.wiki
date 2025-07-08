@@ -27,12 +27,12 @@ Op het vlak van seriële communicatie met instrumenten kent VISA een aantal moge
 3. USB RAW: deze wordt gebruikt wanneer een instrument geen USBTMC implementeert, maar wel kan communiceren over USB. Zie deze [link](https://documentation.help/NI-VISA/UsingNIVISAtoCommunicatewithYourUSBDevice.html) voor informatie.
 
 ## USB Test & Measurement Class
-De USBTMC is een protocol bedoeld om een gestandaardiseerde interface te bieden naar meetapparatuur via USB. Eén van de doelen is het bieden over GPIB achter protocolling over USB. Er blijken Python implementaties te zijn van USBTMC. Interessant, want naast het omzeilen van NI-VISA middels een driver van de fabrikant van het instrument, zou USBTMC een ander alternatief kunnen zijn. Hopelijk (veel) sneller, maar bij voldoende functionaliteit, scheelt het enorm veel bloatware op mijn laptop en die van de student.
+De USBTMC is een protocol bedoeld om een gestandaardiseerde interface te bieden naar meetapparatuur via USB. Eén van de doelen is het bieden over GPIB achtige protocolling over USB. Er blijken Python implementaties te zijn van USBTMC. Interessant, want naast het omzeilen van NI-VISA middels een driver van de fabrikant van het instrument, zou USBTMC een ander alternatief kunnen zijn. Hopelijk (veel) sneller, maar bij voldoende functionaliteit, scheelt het enorm veel bloatware op mijn laptop en die van de student.
 
 ### USBTMC en Python
-Een korte zoektocht over Internet leverde de volgende selectief van URLs op:
-https://github.com/python-ivi/python-usbtmc
+Een korte zoektocht over Internet leverde de volgende (niet uitputtende) selectie van URLs op:
 
+* https://github.com/python-ivi/python-usbtmc. Dit lijkt een serieus en stabiel stukje software te zijn. De 'Python USBTMC Readme' van deze github, zie [link](https://github.com/python-ivi/python-usbtmc?tab=readme-ov-file#python-usbtmc-readme) geeft als eerste een link naar een [wiki info pagina](https://alexforencich.com/wiki/en/python-usbtmc/start) over Python USBTMC. De readme bevat een ook een [paragraaf](https://github.com/python-ivi/python-usbtmc?tab=readme-ov-file#windows-setup) voor installatie op Windows. Voor installatie op Windows zijn twee zaken nodig: 1. [pyusb](http://sourceforge.net/projects/pyusb/) en 2. [libusb-win32](http://www.libusb.org/wiki/libusb-win32). De link naar libusb-win32 werkt niet. Op diverse fora staat genoemd dat deze verplaatst is naar [libusb.info](https://libusb.info/). De libusb site meldt ook dat de oude site (.org) uit de lucht is. Via de hierboven genoemde pyusb link kom je, net als via libusb.info, wel op de juiste sites voor libusb-win32, waaronder de [github site](https://github.com/mcuee/libusb-win32) van libusb-win32. Deze github noemt kort en duidelijk het doel van deze driver: 'libusb-win32 is a port of the libusb-0.1 API for Windows with some additional asynchronous transfer support. The library allows user space applications to access many USB device on Windows.' Overigens lijkt Microsoft zelf ook een driver te hebben in de vorm van WinUSB, zie ook elders op deze pagina.
 https://pypi.org/project/python-usbtmc/ en
 
 https://pypi.org/project/universal_usbtmc/
