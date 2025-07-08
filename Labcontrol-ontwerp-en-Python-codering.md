@@ -7,30 +7,35 @@ Virtual instrument software architecture (VISA) is tijdens de ontwikkeling van l
 Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de grote T&M bedrijven veelal een eigen VISA driver ter beschikking hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert. Helaas zijn die drivers vaak (alleen) beschikbaar op de NI site die niet echt uitblinkt in gebruiksvriendelijkheid, zeker niet in de sectie 'third party drivers'.
 
 # NI-VISA over USB: langzaam
-Tot nu toe werd National Instruments implementatie van VISA als de standaard driver voor labcontrol gebruikt, omdat alle bezochte websites dat  adviseerden. Doordat de implementatie van labcontrol nu zover is dat er complexere meetscripts gemaakt en getest kunnen worden, is gebleken dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
+Labcontrol ging uit van NI-VISA als de standaard driver 'for-all', omdat geraadpleegde websites dat adviseerden. Nu de implementatie van labcontrol wat verder gevorderd is blijkt dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
 * Op deze laptop een verse NI-VISA driver en Python (3.13.3) is geïnstalleerd.
 * En vervolgens het uitvoeren van een AC sweep procedure in Python, waarbij na instellen van een frequentie op een functiegenerator, een oscilloscoop een aantal maal bevraagd werd voor specifieke meetwaarden. Juist dat laatste kostte per meting een redelijk aantal seconden. Irritant, omdat de uitvoering hiervan in een loop wel heel erg lang begint te worden en daarmee de bruikbaarheid van labcontrol min of meer onderuit haalt.
 
 ## Aanpassingen NI-VISA
 Bijvoorbaat zijn er wel een aantal opties om te proberen dingen aan te passen om hierboven beschreven situatie te verbeteren:
-1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel geven. Enige optie: proberen!
+1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel geven. 
 
-## USBTMC
+Opties die geprobeerd zijn:
+- wel of geen read/write termination of andere termination proberen => geen effect
+- een kortere timeout =>dat lijkt iets effect te hebben, maarv vooral dat scripts voortijdig crashen wegens een timeout.
+
+## VISA, serieel en USB
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
 1. ASRL: een seriële RS232 achtige verbinding, al dan niet over een "USB virtual comport"
-2. USB INSTR: VISA's manier om de door IVI beheerde TMC standaard over USB aan te geven. Een ander woord hiervoor is de afko USBTMC.
+2. USB INSTR: VISA's manier om de door IVI beheerde TMC standaard over USB aan te geven. Deze standaard wordt ook wel USBTMC genoemd, wat de afkorting is voor USB Test & Measurement Class.
 3. USB RAW: deze wordt gebruikt als het apparaat geen USBTMCimplementeert, maar wel kan communiceren over USB. Zie deze [link](https://documentation.help/NI-VISA/UsingNIVISAtoCommunicatewithYourUSBDevice.html) voor informatie.
 
-Al zoekende ben ik gestuit op een USBTMC implementatie in Python:
+## USB Test & Measurement Class
+De USBTMC is een protocol bedoeld om een gestandaardiseerde interface te bieden naar meetapparatuur via USB. Eén van de doelen is het bieden over GPIB achter protocolling over USB. Er blijken Python implementaties te zijn van USBTMC. Interessant, want naast het omzeilen van NI-VISA middels een driver van de fabrikant van het instrument, zou USBTMC een ander alternatief kunnen zijn. Hopelijk (veel) sneller, maar bij voldoende functionaliteit, scheelt het enorm veel bloatware op mijn laptop en die van de student.
+
+### USBTMC en Python
+Een korte zoektocht over Internet leverde de volgende selectief van URLs op:
 https://github.com/python-ivi/python-usbtmc
-Zoeken op python usbtmc via Google, levert een paar interessante opties op:
 
 https://pypi.org/project/python-usbtmc/ en
 
 https://pypi.org/project/universal_usbtmc/
-
-
 
 https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
 
