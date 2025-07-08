@@ -10,13 +10,11 @@ Nu de implementatie van labcontrol wat verder gevorderd is blijkt dat NI-VISA "o
 * Op deze laptop een verse NI-VISA driver en Python (3.13.3) is geïnstalleerd.
 * En vervolgens het uitvoeren van een AC sweep procedure in Python, waarbij na instellen van een frequentie op een functiegenerator, een oscilloscoop een aantal maal bevraagd werd voor specifieke meetwaarden. Juist dat laatste kostte per meting een redelijk aantal seconden. Irritant, omdat de uitvoering hiervan in een loop wel heel erg lang begint te worden en daarmee de bruikbaarheid van labcontrol min of meer onderuit haalt.
 
-## Aanpassingen NI-VISA
-Bijvoorbaat zijn er wel een aantal opties om te proberen dingen aan te passen om hierboven beschreven situatie te verbeteren:
-1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel geven. 
+Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situatie te verbeteren:
 
-Opties die geprobeerd zijn:
-- wel of geen read/write termination of andere termination proberen => geen effect
-- een kortere timeout =>dat lijkt iets effect te hebben, maarv vooral dat scripts voortijdig crashen wegens een timeout.
+1. Het updaten van de usbdriver in Windows. Hier heb ik wat ervaring mee opgedaan tijdens het schrijven van de code voor OWON functiegenerator. Dit OWON apparaat lijkt de IVI standaard niet te volgen, omdat in apparaat beheer de OWON verschijnt als een USBTMC apparaat. Daarom wil de OWON SCPI via USB praten en dat blijk via de usb1.0 driver van Windows 11 niet te werken. Na onderzoek bleek usb1.0 de oudste variant te zijn met de minste mogelijkheden. Usb1.1 is moderner en ken een aantal implementaties waaronder WinUSB. Of Winusb ook zorgt voor een sneller VISA over USB verbinding is onbekend, althans ik kon dat niet op Internet vinden en ChatGPT gaf daarover ook geen uitsluitsel geven. 
+2. wel of geen read/write termination of andere termination proberen => geen effect
+3. een kortere timeout =>dat lijkt wel iets effect te hebben, maar het gegeven dat scripts voortijdig crashen wegens een timeout, is een te groot nadeel.
 
 ## VISA, serieel en USB
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
