@@ -53,6 +53,15 @@ https://github.com/MarkHedleyJones/pyLabInstruments
 
 https://www.eevblog.com/forum/testgear/download-speed-from-rigol-ds1054z-or-similar-oscilloscope-to-a-pc/25/
 
+## USB en Windows
+De documentatie van en over USBTMC en libusb laat zien dat de software oorspronkelijk voor Linux/Unix gebasseerde systemen is geschreven. Dus werkt het (sneller/beter/makkelijker) op Linux of MacOS, omdat e.e.a. al in het besturingssysteem zit. Voor Windows lijkt dat anders. Hoe precies is de vraag, want er zijn veel projectjes en andere URL's te vinden op Internet. Wat wel bekend is, dat Microsoft een eigen 'WinUSB' driver systeem heeft. zie hiervoor:
+1. https://en.wikipedia.org/wiki/WinUSB
+2. https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/winusb-installation
+3. https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/automatic-installation-of-winusb
+
+Voor het makkelijk installeren van WinUSB op een Windows systeem kan het tooltje 'Zadig' gebruikt worden, zie: https://zadig.akeo.ie
+. 
+
 # Klassendiagram BaseOscilloscope
 Labcontrol is ontstaan via het betere 'jatwerk'. Daarbij is er alleen gejat wat ook begrepen werd. Op een gegeven moment werd het teveel een 'zooitje', met name de implementatie van de TDS2002B en SDS12012XE oscilloscopen. Daarom is er een begin gemaakt met het structuren van de Python implementatie van de oscilloscoop. Omdat Labcontrol geschikt wordt gedacht voor gebruik buiten het E-lab alleen, is het belangrijk om de structurering zo algemeen mogelijk te houden. Daarom is de structureren op basis van de buitenkant, zoals bijvoorbeeld een TDS2002B:
 
