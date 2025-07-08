@@ -37,6 +37,16 @@ https://pypi.org/project/python-usbtmc/ en
 
 https://pypi.org/project/universal_usbtmc/
 
+https://sourceforge.net/p/pyusb/wiki/Home/
+
+https://sourceforge.net/projects/libusb-win32/ (maar dit is oud of zoiets, moet ik uitzoeken.)
+
+### libusb
+1. https://libusb.info/
+2. https://sourceforge.net/projects/libusb/
+3. github.com/libusb/libusb/wiki
+
+
 https://github.com/dqtick/TekTronix-TDS2024C-usbtmc-com_cntrl-
 
 https://github.com/MarkHedleyJones/pyLabInstruments
