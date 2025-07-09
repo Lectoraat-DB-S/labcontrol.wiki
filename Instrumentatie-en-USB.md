@@ -4,6 +4,9 @@ Ooit had elke fabrikant van test- en meetapparatuur zoals oscilliscopen en multi
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) apparatuur producerende bedrijven. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de grote T&M bedrijven veelal een eigen VISA driver ter beschikking hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert. Helaas zijn die drivers vaak (alleen) beschikbaar op de NI site die niet echt uitblinkt in gebruiksvriendelijkheid, zeker niet in de sectie 'third party drivers'.
 
+## TEKVISA
+Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
+
 # NI-VISA over USB: vreselijk langzaam
 Nu de implementatie van labcontrol wat verder gevorderd is blijkt dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
