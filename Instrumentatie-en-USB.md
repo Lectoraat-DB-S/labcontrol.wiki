@@ -16,8 +16,11 @@ Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situati
 2. wel of geen read/write termination of andere termination proberen => geen effect
 3. een kortere timeout =>dat lijkt wel iets effect te hebben, maar het gegeven dat scripts voortijdig crashen wegens een timeout, is een te groot nadeel.
 
-## TEKVISA
+## Nummer 2: TEKVISA
 Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
+
+## Nummer 3: Rohde & Schwartz
+https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
 
 ## Toch communicatie maar geen NI noch TEK?
 
