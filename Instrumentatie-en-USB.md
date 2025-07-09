@@ -22,6 +22,10 @@ Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://w
 ## Nummer 3: Rohde & Schwartz
 https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
 
+en 
+
+https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-148812.html
+
 ## Toch communicatie maar geen NI noch TEK?
 
 1. Zie https://robertgawron.blogspot.com/2018/09/collecting-and-processing-data-from.html Deze meneer heeft ook code geschreven zie: https://github.com/RobertGawron/IonizationChamber/tree/master
