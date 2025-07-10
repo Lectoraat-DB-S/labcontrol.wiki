@@ -51,6 +51,16 @@ Een zoektocht over Internet leverde uiteindelijk twee interessante links op:
 ### Python-USBTMC
 https://github.com/python-ivi/python-usbtmc. Dit lijkt een serieus en stabiel stukje software te zijn. De 'Python USBTMC Readme' van deze github, zie [link](https://github.com/python-ivi/python-usbtmc?tab=readme-ov-file#python-usbtmc-readme) geeft als eerste een link naar een [wiki info pagina](https://alexforencich.com/wiki/en/python-usbtmc/start) over Python USBTMC waarop weer een referentie staat naar de [pypi project pagina](https://pypi.org/project/python-usbtmc/). De readme bevat een ook een [paragraaf](https://github.com/python-ivi/python-usbtmc?tab=readme-ov-file#windows-setup) voor installatie op Windows. Voor installatie op Windows zijn twee zaken nodig: 1. [pyusb](http://sourceforge.net/projects/pyusb/) of de [pyusb wiki](https://sourceforge.net/p/pyusb/wiki/Home/) en 2. [libusb-win32](http://www.libusb.org/wiki/libusb-win32). De link naar libusb-win32 werkt niet. Op diverse fora staat genoemd dat deze verplaatst is naar [libusb.info](https://libusb.info/). Op deze site vind je een [link](https://github.com/libusb/libusb/wiki/Windows) naar het gebruik van libusb onder Windows, met heldere informatie. De libusb site meldt ook dat de oude site (.org) uit de lucht is. Via de hierboven genoemde pyusb link kom je, net als via libusb.info, wel op de juiste sites voor libusb-win32, waaronder de [github site](https://github.com/mcuee/libusb-win32) van libusb-win32. Deze github noemt kort en duidelijk het doel van deze driver: 'libusb-win32 is a port of the libusb-0.1 API for Windows with some additional asynchronous transfer support. The library allows user space applications to access many USB device on Windows.' Overigens lijkt Microsoft zelf ook een driver te hebben in de vorm van WinUSB, zie ook elders op deze pagina.
 
+Analyse van de Python usbtmc code zie [hier](https://github.com/python-ivi/python-usbtmc/blob/master/usbtmc/usbtmc.py), levert een aantal interessante observaties op:
+1. er zijn functies voor het zoeken van een instrument (`find_device()` en `list_resources()`)
+2. Blijkbaar wordt een geldig VISA instrument ID zoals:
+
+* USB::1234::5678::INSTR
+* USB::1234::5678::SERIAL::INSTR
+* USB0::0x1234::0x5678::INSTR
+* USB0::0x1234::0x5678::SERIAL::INSTR 
+gevormd door een aaneenschakeling van `("USB::%d::%d::INSTR" % (idVendor, idProduct))` en `("USB::%d::%d::%s::INSTR" % (idVendor, idProduct, iSerial))`
+
 ### Universal-usbtmc
 [universal_usbtmc](https://github.com/pklaus/universal_usbtmc) is grotendeels gebasseerd op python-usbtmc. Dit project zou het geklooi met alle verschillende opties rondom instrument control moeten oplossen. Dit project heeft net als voorgaande ook een [pypi project pagina](https://pypi.org/project/universal_usbtmc/)
 
