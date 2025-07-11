@@ -30,7 +30,9 @@ https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-14
 
 1. Zie https://robertgawron.blogspot.com/2018/09/collecting-and-processing-data-from.html Deze meneer heeft ook code geschreven zie: https://github.com/RobertGawron/IonizationChamber/tree/master
 
+## Andere interessante ontdekkingen
 
+https://pylablib.readthedocs.io/en/latest/index.html
 
 
 ## VISA, serieel en USB
