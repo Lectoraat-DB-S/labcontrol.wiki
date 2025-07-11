@@ -1,0 +1,15 @@
+Probleem: opvragen van 2 waveforms met Python en VISA (NI-VISA of TEKVISA) kost ca 3.87 seconden. De TDS2002C verstuurt 2500 samples per waveform.
+Dus bijna 4 seconden voor 5k 8bits samples is echt wel veel. 
+
+Onderzoek:
+1. Op https://forums.ni.com/t5/Instrument-Control-GPIB-Serial/Varying-Query-Time-for-TDS-2024-B/td-p/2135968 (uit 2012) staat dat er mogelijk een probleem is met de USB implementatie van de gebruikte TDS2024B scope. Er is navraag gedaan bij Tektronix maar geen duidelijk reactie. Er staat ook dat de CURVE? query 'synchronisatie problemen' veroorzaakt. Het is niet duidelijk wat of waar. 
+2. Op ander forum staat dat je de GPIB commando's *OPC en *RESET moet analyseren.
+
+Aanpak:
+1. Analyse met TekVisa tooling
+2. Siglent proberen
+
+Resulaten:
+1. TekVisa heeft een instrument manager en een call monitor. Via de instrument manager kun je berichten naar de TDS sturen. Conclusie: *IDN? en curve? query zijn met de Instrument Manager veel sneller dan met Python. Via de Call manager kun je zien welke berichen de Tektronix Instrument Manager naar de scoop stuurt. Misschien kan ik die berichten nog analyseren in hoop dat ik daarmee sneller kan communiceren.
+
+N.a.v. van de info uit de call manager heb ik in Python geprobeerd de queries te voorzien van '\n' en '\r\n'. Dat werkt absoluut niet: direct een timeout van de oscilloscoop.
