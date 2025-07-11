@@ -21,4 +21,9 @@ Als eerste *IDN?:
 Als tweede CURVE?
 <img width="1449" height="840" alt="afbeelding" src="https://github.com/user-attachments/assets/7e1f6ab7-3213-4574-8d7e-9e7f1d5c3d2d" />
  
+En bij bovenstaande curve query hieronder de output van de call monitor:L
+<img width="1332" height="459" alt="afbeelding" src="https://github.com/user-attachments/assets/b856d879-d3b2-4cec-b1cb-e5441d3e323c" />
+
+
+
 N.a.v. van de info uit de call manager heb ik in Python geprobeerd de queries te voorzien van '\n' en '\r\n'. Dat werkt absoluut niet: direct een timeout van de oscilloscoop.
