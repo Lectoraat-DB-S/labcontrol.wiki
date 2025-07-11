@@ -12,4 +12,13 @@ Aanpak:
 Resulaten:
 1. TekVisa heeft een instrument manager en een call monitor. Via de instrument manager kun je berichten naar de TDS sturen. Conclusie: *IDN? en curve? query zijn met de Instrument Manager veel sneller dan met Python. Via de Call manager kun je zien welke berichen de Tektronix Instrument Manager naar de scoop stuurt. Misschien kan ik die berichten nog analyseren in hoop dat ik daarmee sneller kan communiceren.
 
+
+## TekVisa metingen
+
+Als eerste *IDN?:
+<img width="1355" height="945" alt="afbeelding" src="https://github.com/user-attachments/assets/c563be61-8b5f-41de-a39e-f123e48b2007" />
+
+Als tweede CURVE?
+<img width="1449" height="840" alt="afbeelding" src="https://github.com/user-attachments/assets/7e1f6ab7-3213-4574-8d7e-9e7f1d5c3d2d" />
+ 
 N.a.v. van de info uit de call manager heb ik in Python geprobeerd de queries te voorzien van '\n' en '\r\n'. Dat werkt absoluut niet: direct een timeout van de oscilloscoop.
