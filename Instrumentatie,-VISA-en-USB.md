@@ -20,7 +20,7 @@ Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situati
 Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
 
 ## TekVISA Experimenten
-Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van een 'Waveform' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
+Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van twee 'Waveforms' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. dat is ruim 1.75 sec per waveform! De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
 
 ### TekVISA erop
 Aanpak:
@@ -69,6 +69,24 @@ mydev.read_termination = '\n'
 mydev.write_termination = '\n'
 ```
 Het volgende uitgevoerd:
+```
+mydev.encoding = 'latin_1'
+mydev.read_termination = None 
+mydev.write_termination = None 
+```
+Dat heeft al wat iets effect: een waveform query kost nu 1.5397040843963623 seconden, een kleine winst tegen de 1.75 seconden eerder.
+
+### Een zichtbare trace niet opnieuw zichtbaar maken
+Voor de zekerheid had ik bij het capturen van een kanaal de code opgenomen voor het zichtbaar maken van de trace op het scherm, omdat capturen van een niet zichtbare trace een foutmelding op levert. In de Tek Call monitor viel op dat de waveform preamble query in dat geval duidelijk langer duurder. Waarom? Geen idee, maar het was de reden om die ene regel code uit de capture methode te halen.
+
+Dat heeft een heel aardig effect: 1 waveform capture kost nu: 1.0539557933807373 sec
+
+
+### Capturing zonder query van de waveform preamble.
+Eveneens voor de zekerheid wordt bij elke query de preamble opgehaald, want dan heb je altijd de laatste configuratie uit de oscilloscoop. Maar die aanpak is wel duur met 0.8 sec volgens de call monitor. Niet bij elke capture hoeft de instelling van de scoop te zijn veranderd. Daarnaast zou je op basis van de meting vooraf een instelling van de scoop kunnen forceren. Waarom dan die instelling opvragen. Die weet je dan toch, het is alleen wat meer geklier in de code. Als test gooi ik het opvragen van de preamble uit de capture.
+
+Dit levert opnieuw een leuke versnelling op: 1 maal capture (zonder preamble) kost nu nog 0.21351289749145508 sec. Dat scheelt enorm.
+
 
 
 
