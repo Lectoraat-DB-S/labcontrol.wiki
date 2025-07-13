@@ -82,7 +82,12 @@ https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-14
 1. https://pylablib.readthedocs.io/en/latest/index.html
 2. https://github.com/pymeasure/pymeasure en ook: https://pymeasure-viks.readthedocs.io/_/downloads/en/stable/pdf/
 3. https://www.tek.com/en/documents/technical-brief/enhance-productivity-with-hsi
+4. leuk filmpje van Element14 https://www.youtube.com/watch?v=1HQxnz3P9P4
 
+#IVI
+
+
+https://www.keysight.com/us/en/assets/7018-07362/application-notes/5991-0603.pdf
 
 ## VISA, serieel en USB
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
