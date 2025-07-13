@@ -40,6 +40,23 @@ Via de systemtray open je de tooling van Tektronix:
 Via het knopje 'Talker/Listener' kom je in scherm waarmee je SCPI commando's naar apparaat van keuze kunt sturen, waarbij het scherm direct de belangrijkst communicatie info naar en van het apparaat weergeeft. Uitgebreidere info krijg je als je via de systemtray de 'Call Monitor' opstart:
 <img width="1484" height="436" alt="afbeelding" src="https://github.com/user-attachments/assets/c457acc8-34d1-4cf3-8848-ae1ed285f28e" />
 
+Dit geeft interessante informatie, want:
+1. Een waveformpreamble opvragen is inderdaad 'duur': de read duurt 1.38 seconden.
+2. Het schrijven naar de TDS2002C is snel: 0.2 à 0.3 ms, behalve dan het schrijven van het preamble commando (30 ms)
+3. Het lezen van de (binaire) waveform data gaat snel: 0.165 s
+Het lijkt erop dat TekVISA (en NI-VISA) qua tijd niet de grootste bottlenek is. Dat moet eerder of Python of PyVisa zijn. Gok is de laatste.
+
+Overigens is het interessant om de verschillen tussen de communicatie te zien vanuit PyVisa of vanuit Tek's Talker. Eerst die vanuit Tek:
+<img width="1127" height="345" alt="afbeelding" src="https://github.com/user-attachments/assets/43a99549-32b4-44f5-9b60-9e6ad07b30ef" />
+
+En hieronder die vanuit PyVisa:
+<img width="1431" height="258" alt="afbeelding" src="https://github.com/user-attachments/assets/abb25ca7-8f63-4ab7-ae14-40bf49d394c3" />
+
+<img width="1248" height="161" alt="afbeelding" src="https://github.com/user-attachments/assets/450c3fc2-c5e0-493f-80c6-2b784bea3442" />
+
+<img width="1479" height="311" alt="afbeelding" src="https://github.com/user-attachments/assets/18c6461c-f0bf-4fac-91c7-f55730b8204d" />
+
+
 
 
 
