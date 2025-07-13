@@ -49,6 +49,11 @@ Het lijkt erop dat TekVISA (en NI-VISA) qua tijd niet de grootste bottlenek is. 
 Overigens is het interessant om de verschillen tussen de communicatie te zien vanuit PyVisa of vanuit Tek's Talker. Eerst die vanuit Tek:
 <img width="1127" height="345" alt="afbeelding" src="https://github.com/user-attachments/assets/43a99549-32b4-44f5-9b60-9e6ad07b30ef" />
 
+hieronder de output bij query van een preamble:
+
+<img width="1901" height="70" alt="afbeelding" src="https://github.com/user-attachments/assets/f4b01b0f-18eb-4bf7-983b-4c44f83707dd" />
+
+
 En hieronder die vanuit PyVisa:
 <img width="1431" height="258" alt="afbeelding" src="https://github.com/user-attachments/assets/abb25ca7-8f63-4ab7-ae14-40bf49d394c3" />
 
