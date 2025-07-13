@@ -85,9 +85,10 @@ https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-14
 4. leuk filmpje van Element14 https://www.youtube.com/watch?v=1HQxnz3P9P4
 
 #IVI
-
-
 https://www.keysight.com/us/en/assets/7018-07362/application-notes/5991-0603.pdf
+
+#PyVisa en lowlevel
+https://sites.science.oregonstate.edu/~hetheriw/whiki/ph415_s15/tasks/dsp/files/pci6221/python/CallingVISADLL.py
 
 ## VISA, serieel en USB
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
