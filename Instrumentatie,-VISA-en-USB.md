@@ -19,8 +19,30 @@ Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situati
 ## Nummer 2: TEKVISA
 Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
 
-### Experimenten
-Om
+## TekVISA Experimenten
+Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van een 'Waveform' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
+
+### TekVISA erop
+Aanpak:
+* een herstelpunt onder Windows 11 gemaakt
+* NI-VISA eraf, TekVISA erop.
+* na opstarten, opnieuw uitvoeren van het AC sweep script
+
+Constatering: weinig verschil, misschien iets sneller, maar nog steeds zo'n 3.5 seconden. Dat is frustrerend. NI-VISA toch niet het probleem? TekVISA ook al even brak?
+
+### Waveformpreamble niet opvragen
+Dat scheelt: ca 1.8 seconden, bijna 2x zo snel. Vreemd. Zoveel data is een preamble ook niet. Kan ook betekenen dat er ergens bij een query telkens een wachttijd volgt. Gek.
+
+### Tektronix Instrument Manager gebruiken.
+Via de systemtray open je de tooling van Tektronix:
+<img width="803" height="612" alt="afbeelding" src="https://github.com/user-attachments/assets/23455fc7-d270-4049-b274-f17ffb80e1d0" />
+
+Via het knopje 'Talker/Listener' kom je in scherm waarmee je SCPI commando's naar apparaat van keuze kunt sturen, waarbij het scherm direct de belangrijkst communicatie info naar en van het apparaat weergeeft. Uitgebreidere info krijg je als je via de systemtray de 'Call Monitor' opstart:
+<img width="1484" height="436" alt="afbeelding" src="https://github.com/user-attachments/assets/c457acc8-34d1-4cf3-8848-ae1ed285f28e" />
+
+
+
+
 
 ## Nummer 3: Rohde & Schwartz
 https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
