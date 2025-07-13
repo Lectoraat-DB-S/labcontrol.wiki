@@ -61,6 +61,14 @@ En hieronder die vanuit PyVisa:
 
 <img width="1479" height="311" alt="afbeelding" src="https://github.com/user-attachments/assets/18c6461c-f0bf-4fac-91c7-f55730b8204d" />
 
+### Read termination uitzetten.
+Via deze [link](https://github.com/pyvisa/pyvisa/issues/741) de poging gedaan om de read termination uit te zetten.
+Tijdens het aanmaken van de TekScope object wordt i.p.v:
+```
+mydev.read_termination = '\n'
+mydev.write_termination = '\n'
+```
+Het volgende uitgevoerd:
 
 
 
@@ -90,7 +98,9 @@ https://www.keysight.com/us/en/assets/7018-07362/application-notes/5991-0603.pdf
 
 # PyVisa en lowlevel
 https://sites.science.oregonstate.edu/~hetheriw/whiki/ph415_s15/tasks/dsp/files/pci6221/python/CallingVISADLL.py
+
 https://github.com/pyvisa/pyvisa/issues/741
+
 https://towardsdatascience.com/run-your-python-code-up-to-80x-faster-using-the-cython-library/
 
 ## VISA, serieel en USB
