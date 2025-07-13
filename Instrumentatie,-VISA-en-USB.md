@@ -1,4 +1,4 @@
-Ooit had elke fabrikant van test- en meetapparatuur zoals oscilliscopen en multimeters  (kortweg 'instrumentatie', T&M of TMC), een eigen computer interface, waarvan HPIB of GPIB waarschijnlijk de oudste en de meeste bekende is. Er was niet echt een standaard manier voor communiceren met instrumentatie. Een aantal van die TMC bedrijven, zoals Agilent, Tektronix en National Instruments, hebben de koppen bij elkaar gestoken wat geleid heeft tot diverse standaarden en communicatieprotocollen. De IVI foundation beheert vandaag de dag de standaarden die de afgelopen decennia door de TMC wereld zijn bedacht en ontwikkeld, waarbij VISA de overkoepelende interface lijkt te zijn. Voor labcontrol is USB de voorkeurswijze van communiceren. Dat bleek een lastiger keuze dan oorspronkelijk verwacht.
+Voor labcontrol is USB de voorkeurswijze van communiceren. Dat bleek een lastiger keuze dan oorspronkelijk verwacht.
 
 # VISA
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) apparatuur producerende bedrijven. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
@@ -18,6 +18,9 @@ Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situati
 
 ## Nummer 2: TEKVISA
 Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
+
+### Experimenten
+Om
 
 ## Nummer 3: Rohde & Schwartz
 https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
