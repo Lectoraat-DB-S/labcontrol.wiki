@@ -68,6 +68,7 @@ En hieronder die vanuit PyVisa:
 
 ## Nummer 3: Rohde & Schwartz
 https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
+https://www.rohde-schwarz.com/au/driver-pages/remote-control/why-visa_231254.html
 
 en 
 
@@ -89,6 +90,8 @@ https://www.keysight.com/us/en/assets/7018-07362/application-notes/5991-0603.pdf
 
 #PyVisa en lowlevel
 https://sites.science.oregonstate.edu/~hetheriw/whiki/ph415_s15/tasks/dsp/files/pci6221/python/CallingVISADLL.py
+https://github.com/pyvisa/pyvisa/issues/741
+https://towardsdatascience.com/run-your-python-code-up-to-80x-faster-using-the-cython-library/
 
 ## VISA, serieel en USB
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
