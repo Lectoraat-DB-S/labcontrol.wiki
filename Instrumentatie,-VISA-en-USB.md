@@ -87,8 +87,19 @@ Eveneens voor de zekerheid wordt bij elke query de preamble opgehaald, want dan 
 
 Dit levert opnieuw een leuke versnelling op: 1 maal capture (zonder preamble) kost nu nog 0.21351289749145508 sec. Dat scheelt enorm.
 
+## Wel of niet expect_termination=False in read_binary_values
+Met de toevoeging wordt de instructie om een waveform van de TdS op te vragen:
 
+`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', expect_termination=False, container=np.array)`
+Dat heeft als resultaat:
+`1 maal een capture kost: 0.22129535675048828`
 
+En die waarde blijft aardig stabiel. Zonder de toevoeging, dus met instructie:
+`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', container=np.array)`
+Kost het:
+1 maal een capture kost: 0.21689510345458984
+
+Dat maakt dus nauwelijks verschil. Logisch, want end-termination check was al uitgezet.
 
 
 
