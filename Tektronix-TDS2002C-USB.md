@@ -5,6 +5,7 @@ Onderzoek:
 1. Op https://forums.ni.com/t5/Instrument-Control-GPIB-Serial/Varying-Query-Time-for-TDS-2024-B/td-p/2135968 (uit 2012) staat dat er mogelijk een probleem is met de USB implementatie van de gebruikte TDS2024B scope. Er is navraag gedaan bij Tektronix maar geen duidelijk reactie. Er staat ook dat de CURVE? query 'synchronisatie problemen' veroorzaakt. Het is niet duidelijk wat of waar. 
 2. Op ander forum staat dat je de GPIB commando's *OPC en *RESET moet analyseren.
 3. Op https://github.com/crasic/Bud_GPIB/blob/master/drivers/TDS_540.py staat een GPIB implementatie voor de TDS540, een iets hogere model scoop dan een TDS2002C. Het interessante van deze implementatie is het gebruik van read_raw i.p.v. read_binary_values of zoiets.
+4. op https://github.com/tektronix/Programmatic-Control-Examples/blob/master/Examples/Oscilloscopes/BenchScopes/src/SimplePlotExample/tbs_simple_plot.py staat een voorbeeld via serieel, met allerlei reset commando's ertussen en error checking
 
 Aanpak:
 1. Analyse met TekVisa tooling
