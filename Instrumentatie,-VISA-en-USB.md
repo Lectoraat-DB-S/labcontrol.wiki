@@ -173,3 +173,6 @@ De documentatie van en over USBTMC en libusb laat zien dat de software oorspronk
 
 Voor het makkelijk installeren van WinUSB op een Windows systeem kan het tooltje 'Zadig' gebruikt worden, zie: https://zadig.akeo.ie
 . 
+# SCPI stuff
+
+https://github.com/j123b567/scpi-parser
