@@ -102,6 +102,11 @@ Kost het:
 Dat maakt dus nauwelijks verschil. Logisch, want end-termination check was al uitgezet.
 
 
+## Mogelijke Opties om te proberen.
+Zie de TDS programmer manual: Header en Verbose. beide kunnen uit. Header OFF: dan krijg je alleen de data, dus moet iets sneller zijn. Verbose OFF: dan retourneert de scope alleen korte namen. Zal ook iets sneller zijn....
+
+
+
 
 ## Nummer 3: Rohde & Schwartz
 https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
