@@ -27,3 +27,6 @@ En bij bovenstaande curve query hieronder de output van de call monitor:L
 
 
 N.a.v. van de info uit de call manager heb ik in Python geprobeerd de queries te voorzien van '\n' en '\r\n'. Dat werkt absoluut niet: direct een timeout van de oscilloscoop.
+
+# TDS2002C hack
+het lijkt alsof het mogelijk is de 2002C te upgraden, zie https://www.eevblog.com/forum/testgear/tds-1000-2000-3000-bw-hack/
