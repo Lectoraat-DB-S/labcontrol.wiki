@@ -104,6 +104,13 @@ Dat maakt dus nauwelijks verschil. Logisch, want end-termination check was al ui
 
 ## Mogelijke Opties om te proberen.
 Zie de TDS programmer manual: Header en Verbose. beide kunnen uit. Header OFF: dan krijg je alleen de data, dus moet iets sneller zijn. Verbose OFF: dan retourneert de scope alleen korte namen. Zal ook iets sneller zijn....
+Na testen blijkt dat de Header al uit stond bij deze TDS. Verbose on/off, maakt niet uit.
+
+## Toch even de siglent SDS1202x-e proberen
+
+Dat gaat een stuk sneller:
+1 maal een capture kost: 0.016802549362182617 sec, waarbij de geheugeh diepte op 7K was ingesteld. Echt veel sneller dan de TDS!
+
 
 
 
