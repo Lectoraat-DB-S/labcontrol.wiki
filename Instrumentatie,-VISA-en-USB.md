@@ -1,7 +1,7 @@
 Voor het schrijven van de code van Labcontrol zijn een aantal keuzes gemaakt:
 1. Windows 11. Niet echt een keuze. Alle Windesheim medewerkers hebben een laptop met daarop (native) Windows. Punt. Studenten hebben, op enkele uitzonderingen na, allemaal een laptop met daarop een Windows Vista, 10 of 11 draaien. Dus was en is Windows het allereerste uitgangspunt.
 2. USB. Niet elk meetapparaat heeft een netwerkaansluiting, maar wel altijd een USB aansluiting. Bijkomend voordeel: een USB device hoeft doorgaans niet geconfigureerd te worden, een netwerk device wel (subnet etc). 
-3. NI-VISA. De VISA implementatie van National Instruments (NI) was oorspronkelijk de eerste keuze, omdat NI mij al bekend was vanwege LABVIEW.
+3. NI-VISA. De VISA implementatie van National Instruments (NI) was oorspronkelijk de eerste keuze, omdat NI al bekend was vanwege eerdere ervaringen met LABVIEW.
 
 # VISA
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) producenten. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
@@ -10,11 +10,15 @@ Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de gro
 # 
 
 # NI-VISA: bloatware en langzaam
-Nu de implementatie van labcontrol wat verder gevorderd is blijkt dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
-* Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
+Tijdens de uitvoering van een Python meetscript (AC sweep), leek het erop dat NI-VISA enorm traag is. De test werd uitgevoerd onder de volgende condities:
+* Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop ruim geheugen en processorkracht heeft en daarom niet de bottleneck kon zijn geweest.
 * Een verse installatie van de NI-VISA suite en Python (3.13.3).
 
-Bij de eerste uitvoering van een AC sweep procedure met Python, bleek ineens dat het opvragen van een enkele waveform van een Tektronix TDS2002C oscilloscoop een aantal seconden kostte. Een hele teleurstelling: uitvoering van fijnmazige  AC sweep zou zo uren gaan duren en daarmee de bruikbaarheid van labcontrol  onderuithalend. 
+Het ging hier om de uitvoering van AC sweep procedure in Python. Tijdens de uitvoering bleek ineens dat het opvragen van een enkele waveform van een Tektronix TDS2002C oscilloscoop een aantal seconden kostte. Een hele teleurstelling: uitvoering van fijnmazige  AC sweep zou zo uren gaan duren en daarmee de bruikbaarheid van labcontrol  onderuithalend. Dit vroeg een nader onderzoek, waarbij ik de volgende vragen en uitgangspunten al had: 
+
+1. Is er een andere, compactere implementatie van VISA? Met andere woorden: kan ik van NI-VISA af? NI installeert  onzinnige tools op de compunter met een footprint van vele vele bytes. Het installatieproces is vervelend en lijkt de opgegeven voorkeuren vierkant te negeren. Eerlijk gezegd was de irritatie de oorzaak om NI als eerste op mijn verdachtenlijstje te zetten.
+2. Hoe Kan ik de communicatie tussen apparaat en computer analyseren
+
 
 Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situatie te verbeteren:
 
