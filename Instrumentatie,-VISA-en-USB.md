@@ -9,11 +9,12 @@ Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de gro
 
 # 
 
-# De eerste keuze NI-VISA: bloatware en vreselijk langzaam
+# NI-VISA: bloatware en langzaam
 Nu de implementatie van labcontrol wat verder gevorderd is blijkt dat NI-VISA "out-of-the-box" enorm traag is. Met "out-of-the-box" wordt bedoeld:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop qua geheugen en processorkracht zeker niet de bottleneck kan zijn.
-* Op deze laptop een verse NI-VISA driver en Python (3.13.3) is geïnstalleerd.
-* En vervolgens het uitvoeren van een AC sweep procedure in Python, waarbij na instellen van een frequentie op een functiegenerator, een oscilloscoop een aantal maal bevraagd werd voor specifieke meetwaarden. Juist dat laatste kostte per meting een redelijk aantal seconden. Irritant, omdat de uitvoering hiervan in een loop wel heel erg lang begint te worden en daarmee de bruikbaarheid van labcontrol min of meer onderuit haalt.
+* Een verse installatie van de NI-VISA suite en Python (3.13.3).
+
+Bij de eerste uitvoering van een AC sweep procedure met Python, bleek ineens dat het opvragen van een enkele waveform van een Tektronix TDS2002C oscilloscoop een aantal seconden kostte. Een hele teleurstelling: uitvoering van fijnmazige  AC sweep zou zo uren gaan duren en daarmee de bruikbaarheid van labcontrol  onderuithalend. 
 
 Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situatie te verbeteren:
 
