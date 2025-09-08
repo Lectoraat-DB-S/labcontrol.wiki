@@ -15,6 +15,21 @@ In onderstaande tekening is een schematische weergave van een werkbank in het El
 
 ![afbeelding](https://github.com/user-attachments/assets/14b6918b-01e9-44c5-b921-7e2a2d21313c)
 
+# Installeren Labcontrol.
+Je kunt op twee manieren aan de slag met Labcontrol: als gebruiker of als ontwikkelaar. Deze paragraaf gaat uit van een gebruiker: een student die labcontrol gaag wil gebruiken voor de controle van zijn of haal labwerk, niet om andere, betere of nieuwere functionaliteit toe te voegen. Diegenen die de code wel willen aanpassen doen er verstandig aan om een IDE met Python ondersteuning op hun computer te zetten en `pyenv` te kiezen als Python omgeving. Zie verder deze link (TBD!!).
+
+Voor minimaal gebruik wordt geadviseerd de volgende software te installeren: a) Winpython, b) De VISA omgeving van Rohde & Schwartz en c) de Labcontrol besturingspackages en Jupyter Notebook scripts.
+
+## WinPython
+
+Ga naar https://winpython.github.io/ en klik op de Sourceforge download links, die aan het begin van de pagina staat. Het advies is om op Sourceforge voor een 3.12 versie te kiezen, bijvoorbeeld, .  download een Winpython naar keuze. Advies is om een 3.12 versie van Python te kiezen, bijvoorbeeld 3.12.4.1.
+Het gedownloade bestand moet worden uitgepakt, dubbelklik daarvoor op het bestand. Tijdens het uitpakken wordt een map `WPy64-xxxx` aangemaakt, waarbij xxxx het versienummer is. Wacht totdat het uitpakken voltooid. Verplaats de map naar de map c:\ op jouw harddisk. Mogelijk vraagt Windows jouw toestemming.
+
+## VISA
+
+## Labcontrol scripts en notebooks
+
+
 # Waarom Labcontrol?
 De reden voor de ontwikkeling van Labcontrol komt uit de dagelijkse onderwijspraktijk: het steeds vaker mislukken van practica. De student kan de koppeling theorie-praktijk niet leggen. Waarom? Omdat de grafiek, die de student had moeten helpen de link te leggen, fout is. De student verlaat daardoor steeds vaker het lab in totale verwarring en frustratie. Fouten ontstaan, steeds meer en steeds makkelijker, tijdens de weg ernaartoe. Waarom is de hamvraag, maar om aantal 'educated guesses' te noemen:
 1. Studenten hebben meer en meer moeite met het kritisch en nauwgezet lezen van teksten en vooral met het lezen van instructies.
