@@ -5,9 +5,9 @@ In deze wiki is alle documentatie te vinden over Labcontrol en de de ontwikkelin
 Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je testen, analyseren of karakteriseren van systemen en elektronische schakelingen kunt automatiseren. Labcontrol biedt een standaard interface tot elk meetapparaat die op jouw werkbank in het lab staat. Met Labcontrol kun je vanaf de computer bewerkelijke, langdurige, saaie en foutgevoelige meetprocedures automatiseren. Dat scheelt tijd en frustraties.
 
 # Ik wil ook Labcontrol
-Dat kan. Ben je van plan om Labcontrol puur als assistent gebruiken, klik dan hier (TODO). Wil je daarentegen zelf functionaliteit of andere apparaten toevoegen, klik dan hier (TODO).
+Dat kan. Ben je van plan om Labcontrol puur als assistent gebruiken, klik dan hier (TODO) of wil je zelf functionaliteit of andere apparatuur toevoegen, klik dan hier (TODO).
  
-# Wat doet Labcontrol
+# Wat doet Labcontrol?
 In onderstaande tekening is een schematische weergave van een werkbank in het Elektronica laboratorium op Hogeschool Windesheim te Zwolle:
 * Een functiegenerator,
 * Een labvoeding,
