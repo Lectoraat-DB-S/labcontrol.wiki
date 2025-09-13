@@ -8,7 +8,7 @@ Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je 
 Dat kan. Ben je van plan om Labcontrol puur als assistent gebruiken, klik dan hier (TODO) of wil je zelf functionaliteit of andere apparatuur toevoegen, klik dan hier (TODO).
  
 # Wat doet Labcontrol?
-Om uit te leggen wat het nut kan zijn van Labcontrol: zie onderstaande afbeelding. Daar zie een schematische weergave van een (bescheiden) werkbank in een elektronica lab op een school of in een bedrijf:
+Om uit te leggen wat het nut kan zijn van Labcontrol: zie onderstaande afbeelding. Daarop staat een schematische weergave van een (bescheiden) werkbank in een elektronica lab op school of in een bedrijf:
 
 ![afbeelding](https://github.com/user-attachments/assets/14b6918b-01e9-44c5-b921-7e2a2d21313c)
 
@@ -18,8 +18,8 @@ Bovenin zie je van links naar rechts de volgende apparaten:
 * Digitale multimeter en een
 * Een oscilloscoop.
 
-In het midden zie de schakeling die getest moet worden: de Device Under Test (DUT). 
-# Installeren Labcontrol.
+In het midden zie een schakeling die getest moet worden: de Device Under Test (DUT). Handmatige bediening van de apparatuur is daar de standaard manier voor. Maar het succes van deze werkwijze hangt van de inhoudelijke kennis, geduld en vasthoudendheid van diegene die de test op dat moment uitvoert. Want het keer op keer instellen van de generator, het herhaardelijk aflezen van waarden van displays en het eindeloos noteren daarvan, kan taai, saai en foutgevoeldig zijn. En bij fouten mag alles weer helemaal opnieuw. Dan kan je beter Labcontrol gebruiken, het elke keer op nieuw instellen van een generator doet labcontrol voor jou. Evenals het aflezen van de waarden en wegschrijven van jouw waardevolle meetdata in een bestand. Labcontrol biedt zelfs mogelijkheden om de data makkelijker te verwerken, zoals plotting, curvefitting en het matchen van jouw wiskundig model aan de weerbarstige werkelijkheid.
+# Installeren Labcontrol. 
 Je kunt op twee manieren aan de slag met Labcontrol: als gebruiker of als ontwikkelaar. Deze paragraaf gaat uit van een gebruiker: een student die labcontrol gaag wil gebruiken voor de controle van zijn of haal labwerk, niet om andere, betere of nieuwere functionaliteit toe te voegen. Diegenen die de code wel willen aanpassen doen er verstandig aan om een IDE met Python ondersteuning op hun computer te zetten en `pyenv` te kiezen als Python omgeving. Zie verder deze link (TBD!!).
 
 Voor minimaal gebruik wordt geadviseerd de volgende software te installeren: a) Winpython, b) De VISA omgeving van Rohde & Schwartz en c) de Labcontrol besturingspackages en Jupyter Notebook scripts.
