@@ -7,7 +7,7 @@ Deze handleiding gaat uit van iemand die labcontrol 'out of the box' wil gaan ge
 Voor dit type gebruik is een 'minimale installatie' op Windows voldoende.
 
 # Minimale installatie van Labcontrol 
-Installeer de onderstaande pakketten altijd a) op lokale schijfruimte (in de cloud) en b) in een map met een **korte naam zonder spaties **of andere rare tekens: 
+Installeer de onderstaande pakketten altijd a) op lokale schijfruimte (in de cloud) en b) in een map met een **korte naam zonder spaties** of andere rare tekens: 
 1. Winpython (link TBD)
 2. Een VISA omgeving, bij voorkeur de VISA implementatie van Rohde & Schwartz (link tbd) en 
 3. De Labcontrol Python besturingspackages en aanvullende Jupyter Notebook scripts (link tbd).
