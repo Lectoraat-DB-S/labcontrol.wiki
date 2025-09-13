@@ -8,7 +8,7 @@ Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je 
 Dat kan. Ben je van plan om Labcontrol puur als assistent gebruiken, klik dan hier (TODO) of wil je zelf functionaliteit of andere apparatuur toevoegen, klik dan hier (TODO).
  
 # Wat doet Labcontrol?
-In onderstaande tekening is een schematische weergave van een werkbank in het Elektronica laboratorium op Hogeschool Windesheim te Zwolle:
+Om uit te leggen wat het nut kan zijn van Labcontrol: zie onderstaande afbeelding. Daar zie een schematische weergave van een (bescheiden) werkbank in een elektronica lab op een school of in een bedrijf:
 * Een functiegenerator,
 * Een labvoeding,
 * Een oscilloscoop en een
