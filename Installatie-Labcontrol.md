@@ -1,6 +1,6 @@
 Deze handleiding gaat uit van iemand die labcontrol 'out of the box' wil gaan gebruiken. Hiermee wordt bedoeld dat de gebruiker:
 
-1. Weinig of geen ervaring heeft met programmeren in het algemeen, dus relatief onbekend met Python.
+1. Weinig of geen ervaring heeft met programmeren in het algemeen, dus relatief onbekend is met Python.
 2. Geen functionaliteit aan de code wil gaan toevoegen.
 3. Geen nieuwe apparatuur wel toevoegen in Labcontrol.
 4. Liefst de in Labcontrol aanwezige meetrecepten één op één gebruikt zonder ze aan te willen passen.
