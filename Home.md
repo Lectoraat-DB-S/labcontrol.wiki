@@ -15,7 +15,7 @@ Het nut van Labcontrol valt eenvoudig uit te leggen aan de hand van onderstaande
 Bovenin zie je, van links naar rechts, de volgende apparaten:
 * Een functiegenerator,
 * Een labvoeding,
-* Digitale multimeter en een
+* Digitale multimeter en
 * Een oscilloscoop.
 
 In het midden zie een schakeling die getest moet worden: de Device Under Test (DUT). Handmatige bediening van de apparatuur is daar de standaard manier voor. Maar het succes van deze werkwijze hangt van de inhoudelijke kennis, geduld en vasthoudendheid van diegene die de test op dat moment uitvoert. Want het keer op keer instellen van de generator, het herhaardelijk aflezen van waarden van displays en het eindeloos noteren daarvan, kan taai, saai en foutgevoeldig zijn. En bij fouten mag alles weer helemaal opnieuw. Dan kan je beter Labcontrol gebruiken, het elke keer op nieuw instellen van een generator doet labcontrol voor jou. Evenals het aflezen van de waarden en wegschrijven van jouw waardevolle meetdata in een bestand. Labcontrol biedt zelfs mogelijkheden om de data makkelijker te verwerken, zoals plotting, curvefitting en het matchen van jouw wiskundig model aan de weerbarstige werkelijkheid.
