@@ -7,6 +7,7 @@
   * [Hantek 6022BL](./Hantek-6022BL)
   * [Installatie Labcontrol](./Installatie-Labcontrol)
     * [Handleiding student Elektrotechniek](./Installatie-Labcontrol--Handleiding-student-Elektrotechniek)
+    * [Windows blokkering opheffen](./Installatie-Labcontrol--Windows-blokkering-opheffen)
   * [Instrumentatie, VISA en USB](./Instrumentatie,-VISA-en-USB)
   * [Interessante dingen](./Interessante-dingen)
   * [Labcontrol Dashboard](./Labcontrol-Dashboard)
