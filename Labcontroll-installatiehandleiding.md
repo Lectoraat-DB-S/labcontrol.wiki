@@ -11,7 +11,19 @@ Installeer de onderstaande pakketten altijd a) op lokale schijfruimte (in de clo
 1. Winpython (link TBD)
 2. Een VISA omgeving, bij voorkeur de VISA implementatie van Rohde & Schwartz (link tbd) en 
 3. De Labcontrol Python besturingspackages en aanvullende Jupyter Notebook scripts (link tbd).
-Voor diegenen die dat wensen volgt hieronder uitleg van deze 3 pakketten.
+
+Een toelichting van deze 3 pakketten volgt hieronder.
+
+## Winpython
+
+bla bla
+
+## VISA
+
+meer bla.
+
+## Labcontrol scripts
+beetje bla
 
 
 # Installatiehandleiding labcontrol:
