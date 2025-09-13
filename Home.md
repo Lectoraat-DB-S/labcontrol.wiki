@@ -15,8 +15,10 @@ Om uit te leggen wat het nut kan zijn van Labcontrol: zie onderstaande afbeeldin
 Bovenin zie je van links naar rechts de volgende apparaten:
 * Een functiegenerator,
 * Een labvoeding,
-* Een oscilloscoop en een
-* Digitale multimeter.
+* Digitale multimeter en een
+* Een oscilloscoop.
+
+In het midden zie de schakeling die getest moet worden: de Device Under Test (DUT). 
 # Installeren Labcontrol.
 Je kunt op twee manieren aan de slag met Labcontrol: als gebruiker of als ontwikkelaar. Deze paragraaf gaat uit van een gebruiker: een student die labcontrol gaag wil gebruiken voor de controle van zijn of haal labwerk, niet om andere, betere of nieuwere functionaliteit toe te voegen. Diegenen die de code wel willen aanpassen doen er verstandig aan om een IDE met Python ondersteuning op hun computer te zetten en `pyenv` te kiezen als Python omgeving. Zie verder deze link (TBD!!).
 
