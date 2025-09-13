@@ -1,3 +1,17 @@
+Deze handleiding gaat uit van iemand die labcontrol 'out of the box' wil gaan gebruiken. Hiermee wordt bedoeld dat de gebruiker:
+
+1. Weinig of geen ervaring heeft met programmeren in het algemeen, dus relatief onbekend met Python.
+2. Geen functionaliteit aan de code wil gaan toevoegen.
+3. Geen nieuwe apparatuur wel toevoegen in Labcontrol.
+4. Liefst de in Labcontrol aanwezige meetrecepten één op één gebruikt zonder ze aan te willen passen.
+Voor dit type gebruik is een 'minimale installatie' op Windows voldoende.
+
+# Minimale installatie van Labcontrol 
+Geadviseerd wordt de volgende software te installeren: 
+1. Winpython,
+2. Een VISA omgeving, bij voorkeur de VISA implementatie van Rohde & Schwartz en 
+3. De Labcontrol Python besturingspackages en aanvullende Jupyter Notebook scripts.
+
 # Installatiehandleiding labcontrol:
 1. Je krijgt van de practicumbegeleiding een downloadlink naar het bestand labcontrol.exe.
 2. Download het bestand labcontrol.exe naar jouw computer.
