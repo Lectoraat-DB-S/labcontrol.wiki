@@ -6,7 +6,7 @@
   * [Feedback Control Systems met Python](./Feedback-Control-Systems-met-Python)
   * [Hantek 6022BL](./Hantek-6022BL)
   * [Installatie Labcontrol](./Installatie-Labcontrol)
-  * [Installatie Labcontrol~Handleiding student Elektrotechniek](./Installatie-Labcontrol~Handleiding-student-Elektrotechniek)
+    * [Handleiding student Elektrotechniek](./Installatie-Labcontrol--Handleiding-student-Elektrotechniek)
   * [Instrumentatie, VISA en USB](./Instrumentatie,-VISA-en-USB)
   * [Interessante dingen](./Interessante-dingen)
   * [Labcontrol Dashboard](./Labcontrol-Dashboard)
