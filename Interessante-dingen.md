@@ -5,5 +5,6 @@ Het credo: alles wat ik bedenk, zal vast al bestaan. Dat klopt zeker voor labcon
 2. https://core-electronics.com.au/guides/automating-test-equipment-with-python/
 3. https://github.com/psychogenic/psytestbench
 4. Een Youtube video van Element14 over python en VISA: https://www.youtube.com/watch?v=1HQxnz3P9P4
+5. https://github.com/lxi-tools/lxi-tools
 
 Windows driver en hardware ontwikkeling: https://learn.microsoft.com/en-us/windows-hardware/drivers/
