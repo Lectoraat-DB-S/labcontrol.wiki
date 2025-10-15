@@ -6,6 +6,12 @@ Deze handleiding gaat uit van iemand die labcontrol 'out of the box' wil gaan ge
 4. Liefst de in Labcontrol aanwezige meetrecepten één op één gebruikt zonder ze aan te willen passen.
 Voor dit type gebruik is een 'minimale installatie' op Windows voldoende.
 
+# Ontwikkeling van een installatie script
+
+Zie https://lazyadmin.nl/powershell/download-file-powershell/ Downloaden met powershell
+uitvoeren file met powershell: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/start-process?view=powershell-7.5
+
+
 # Minimale installatie van Labcontrol 
 Installeer de onderstaande pakketten altijd a) op lokale schijfruimte (in de cloud) en b) in een map met een **korte naam zonder spaties** of andere rare tekens: 
 1. Winpython (link TBD)
