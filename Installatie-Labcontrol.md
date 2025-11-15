@@ -20,9 +20,18 @@ https://learn.microsoft.com/en-us/answers/questions/1334905/c-process-how-to-exe
 
 https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installer-73aa59941feb
 
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_powershell_exe?view=powershell-5.1
+
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-expression?view=powershell-7.5
+
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables?view=powershell-7.5
+
+
 Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
 En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
 
+Nog wat CS spul:
+https://learn.microsoft.com/en-us/dotnet/standard/io/how-to-write-text-to-a-file
 
 
 # Minimale installatie van Labcontrol 
