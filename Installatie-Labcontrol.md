@@ -8,8 +8,21 @@ Voor dit type gebruik is een 'minimale installatie' op Windows voldoende.
 
 # Ontwikkeling van een installatie script
 
+Ruim twee jaar ontwikkelen van Labcontrol heeft een interessant inzicht opgeleverd: het lastigste deel van de ontwikkeling is de vraag: hoe komt labcontrol op een student laptop. Nooit gedacht dat dit zo lastig is, maar dat is het wel. De eerste poging was een geschreven stap voor stap installatiehandleiding. Maar dat werkt niet. Er zijn te veel stappen nodig en het is moeilijk om de handleiding zo te schrijven dat studenten exact, letterlijk en zonder eigen interpretaties, de handleiding precies uitvoeren. Daarom begonnen met het maken van een installer. Inno Setup kan veel, maar is lastig. Batch van dos is toch wel te oud aan het worden en integreert niet meer lekker met Windows 10 of 11. Daarom gekozen voor de optie Powershell.
+## interessante linkjes
 Zie https://lazyadmin.nl/powershell/download-file-powershell/ Downloaden met powershell
 uitvoeren file met powershell: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/start-process?view=powershell-7.5
+https://medium.com/@tomas.madajevas/retrieving-executables-output-in-powershell-68e91bdee721
+
+https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.standardoutput?view=net-9.0
+
+https://learn.microsoft.com/en-us/answers/questions/1334905/c-process-how-to-execute-powershell-command-with-a
+
+https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installer-73aa59941feb
+
+Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
+En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
+
 
 
 # Minimale installatie van Labcontrol 
