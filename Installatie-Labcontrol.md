@@ -26,6 +26,9 @@ https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility
 
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables?view=powershell-7.5
 
+In onderstaande link staat iets te lezen over een socket verbinding vanuit Powershell
+https://jen-hsuan-hsieh.gitbook.io/powershell-programming-and-relative-experience/chapter6-socket-programming
+
 
 Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
 En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
