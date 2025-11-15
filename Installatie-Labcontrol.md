@@ -31,6 +31,7 @@ https://jen-hsuan-hsieh.gitbook.io/powershell-programming-and-relative-experienc
 Nog eentje hierover, die meldt dat redirecting vanuit powershell naar iets anders dan een file, een pain in the ass is.
 https://sushihangover.blogspot.com/2012/01/powershell-piping-standard-output-to.html
 En ene meneer Gruber heeft er ook iets over geschreven: https://jackgruber.github.io/2018-05-11-ps-get-process-output/
+En nog een kort artikel over sockets en powershell: https://rmauro.dev/socket-client-over-powershell/
 
 
 Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
