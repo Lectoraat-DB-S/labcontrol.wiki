@@ -34,6 +34,7 @@ En ene meneer Gruber heeft er ook iets over geschreven: https://jackgruber.githu
 En nog een kort artikel over sockets en powershell: https://rmauro.dev/socket-client-over-powershell/
 
 Over downloaden van bestanden van een sharepoint: https://learn.microsoft.com/en-us/answers/questions/788342/powershell-script-to-download-specific-folders-fro
+En hier nog een sharepoint downloader: https://github.com/tuxramos/PowerShell/blob/main/downloadSharepointFolder.ps1
 
 
 Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
