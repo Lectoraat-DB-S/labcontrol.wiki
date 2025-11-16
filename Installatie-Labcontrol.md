@@ -47,6 +47,9 @@ https://learn.microsoft.com/en-us/dotnet/standard/io/how-to-write-text-to-a-file
 ## redirecting in Powershell
 Redirecting in powershell is niet moeilijk, maar het is wel een beetje gezeik om zowel output naar de stdout te hebben én tegelijkertijd die output te dumpen in een file. Waarschijnlijk moet je een functie maken die iets dumpt in een file.
 
+## more advanced powershell shit
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_automatic_variables?view=powershell-7.5
+
 
 # Minimale installatie van Labcontrol 
 Installeer de onderstaande pakketten altijd a) op lokale schijfruimte (in de cloud) en b) in een map met een **korte naam zonder spaties** of andere rare tekens: 
