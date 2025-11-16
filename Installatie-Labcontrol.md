@@ -33,6 +33,8 @@ https://sushihangover.blogspot.com/2012/01/powershell-piping-standard-output-to.
 En ene meneer Gruber heeft er ook iets over geschreven: https://jackgruber.github.io/2018-05-11-ps-get-process-output/
 En nog een kort artikel over sockets en powershell: https://rmauro.dev/socket-client-over-powershell/
 
+Over downloaden van bestanden van een sharepoint: https://learn.microsoft.com/en-us/answers/questions/788342/powershell-script-to-download-specific-folders-fro
+
 
 Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
 En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
