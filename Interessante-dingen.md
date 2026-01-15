@@ -8,3 +8,5 @@ Het credo: alles wat ik bedenk, zal vast al bestaan. Dat klopt zeker voor labcon
 5. https://github.com/lxi-tools/lxi-tools
 
 Windows driver en hardware ontwikkeling: https://learn.microsoft.com/en-us/windows-hardware/drivers/
+
+opensource ethernet tool: https://github.com/lxi-tools/lxi-tools/blob/master/README.md
