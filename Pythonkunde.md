@@ -131,7 +131,7 @@ method2 BaseScope
 Vanaf eerste moment dat ik het tegenkwam, vond ik het een mooi en interessant platform. Absoluut geen eendagsvlieg, want bestaat al > 10 jaar. Zie [hier](https://quantumzeitgeist.com/jupyter-notebooks-2/) om meer te weten van de herkomst van Jupyter. Hoewel ik wist dat het bestond en er erg goed uitzag, heb ik het lang links laten liggen vanwege onhandigheid met Python. Via Douwe en Leo vd P gezien wat het zou kunnen en vanwege de goede ervaringen van het documenteren in Markup op Github, er toch zelf mee aan de slag gegaan. Hoewel dat zeker niet het plan was, zie Jupyter nu als het raamwerk waarvan ik denk dat het de beste manier is om Labcontrol te draaien, in tegenstelling tot handmatige uitvoering of executie binnen een IDE, zoals Visual Studio (Code).
 
 # Notebook gaat Lab worden.
-Jupyter's website vermeld duidelijk dat JupyterLab de toekomst. Moet ik maar eens proberen. 
+Jupyter's website vermeld duidelijk dat JupyterLab de toekomst is
 
 # Jupyter voorbeelden
 Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die mooie voorbeelden op. De lijst zal over de tijd heen vast wel groeien. Sommige mensen zijn bijzonder slim en hebben te veel tijd, of zoiets.
