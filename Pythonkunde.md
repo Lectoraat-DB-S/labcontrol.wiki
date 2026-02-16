@@ -7,6 +7,10 @@ https://stackoverflow.com/questions/28130722/python-bytes-concatenation
 
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
+# Python dicts en lists
+https://builtin.com/software-engineering-perspectives/convert-list-to-dictionary-python
+
+
 # Python i.c.m. Windows 11 
 Soms kijk je bij problemen niet tegen een Python eigenschap aan, maar een Windows beheer dingetje. 
 1. Voor het makkelijk beheren van verschillen Python versies naast elkaar, installeer pyenv voor Windows. Voor informatie hierover klik [hier](https://github.com/pyenv-win/pyenv-win)
