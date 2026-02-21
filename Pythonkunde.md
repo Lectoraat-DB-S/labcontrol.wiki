@@ -8,7 +8,7 @@ https://stackoverflow.com/questions/28130722/python-bytes-concatenation
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
 # Python dicts en lists
-Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameter controleer op correcte type en range en zorg draagt voor de vertaling naar correct SCPI. Dat heeft wat nadelen:
+Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
 1. Lange bestanden met enorme berg aan Python code.
 2. Veel dezelfde soort code per functie, zowel qua structuur als functionaliteit.
 3. Veel overlappende gelijksoortige code over de verschillende instrumentdrivers heen, waarbij uiteindelijk alleen het SCPI commando voor het instrument verschilt, indien het instrument die functionaliteit kan bieden.
