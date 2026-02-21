@@ -8,6 +8,23 @@ https://stackoverflow.com/questions/28130722/python-bytes-concatenation
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
 # Python dicts en lists
+Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameter controleer op correcte type en range en zorg draagt voor de vertaling naar correct SCPI. Dat heeft wat nadelen:
+1. Lange bestanden met enorme berg aan Python code.
+2. Veel dezelfde soort code per functie, zowel qua structuur als functionaliteit.
+3. Veel overlappende gelijksoortige code over de verschillende instrumentdrivers heen, waarbij uiteindelijk alleen het SCPI commando voor het instrument verschilt, indien het instrument die functionaliteit kan bieden.
+
+Dat geeft de indruk dat de huidige codebase waarschijnlijk onnodig lomp groot is en dat de ontwikkeling ervan onnodig foutgevoelig is. Maar het geeft ook redenen dat het met gelaagdheid van de code niet goed zit: als feitelijk alleen de SCPI commandostring per vergelijkbare functie van verschillende typen oscilloscopen verschilt, een detail dus, zou je dat moeten kunnen scheiden van de "range checking" die in bijna elke functie zit die labcontrol rijk is.
+
+Een mogelijke oplossing is het gebruik van het dictionary type en al dan niet in combinatie met het list type.
+Dit is een denkwijze die met vallen en opstaan in de SDS2000 series oscilliscopen van Sigent wordt geïmplementeerd. Die denkwijze is gebaseerd op:
+1. Scheiden correcte SCPI schrijfwijze van de implementatie. Daarvoor wordt een dictionary met meerdere niveaus gebruikt, waarvan de 'keys' de logische besturing volgt zoals de fabrikant in het apparaat heeft ontworpen en waarbij het laatste (value) element altijd het correcte SCPI commando is dat naar het instrument kan worden verstuurd. Hierbij is er voor gekozen dat de eventuele parameters alsnog kunnen worden ingevuld. Daarom is het uiteindelijke SCPI commando in de dictionary niet een 'str' type, maar is dat gecodeerd als een zgn. lambda functie.
+2. Eventuele parameters die kunnen worden ingevuld in de SCPI-command-lambda functie, zijn eveneens in een dictionary gezet met dezelfde structuur als de SCPI dict, hierboven beschreven. Maar in dit geval is het laatste (value) element niet een lambda functie, maar een list, dat de geldige waarden en SCPI schrijfwijze bevalt.
+3. Een tweetal standaard klassen SCPIcommand en SCPIParam waarmee er gezocht kan worden in de dictionaries waarmee de correcte lambda functie en bijbehorende parameter lijsten gevonden kunnen worden alsmede de constructie en teruggeven van de gewenste SCPI commando's, het uiteindelijke doel van deze operatie.
+
+Om een lambda of parameterlijst op te kunnen zoeken is gekozen voor een zogenaamde 'dict-index'. Dat is een lijst (array), waarvan de elementen de sleutels (keys) in de SCPI en PARAM dictionaries zijn, zodat het gewenste 'value item' gevonden kan worden: een SCPI lambda functie of een parameterlijst.
+
+
+
 https://builtin.com/software-engineering-perspectives/convert-list-to-dictionary-python
 
 
