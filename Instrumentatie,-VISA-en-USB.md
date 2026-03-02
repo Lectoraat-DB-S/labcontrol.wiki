@@ -11,6 +11,9 @@ Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de gro
 
 https://documentation.help/VISA.NET/
 
+Hele interessante website over instrument control icm Python:
+https://sweep-me.net/python_projects
+
 # NI-VISA: bloatware en langzaam
 Tijdens de uitvoering van een Python meetscript (AC sweep), leek het erop dat NI-VISA enorm traag is. De test werd uitgevoerd onder de volgende condities:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop ruim geheugen en processorkracht heeft en daarom niet de bottleneck kon zijn geweest.
