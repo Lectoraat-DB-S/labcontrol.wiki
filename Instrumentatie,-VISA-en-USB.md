@@ -7,7 +7,9 @@ Voor het schrijven van de code van Labcontrol zijn een aantal keuzes gemaakt:
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) producenten. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de grote T&M bedrijven veelal een eigen VISA driver ter beschikking hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert. Helaas zijn die drivers vaak (alleen) beschikbaar op de NI site die niet echt uitblinkt in gebruiksvriendelijkheid, zeker niet in de sectie 'third party drivers'.
 
-# 
+# VISA Links
+
+https://documentation.help/VISA.NET/
 
 # NI-VISA: bloatware en langzaam
 Tijdens de uitvoering van een Python meetscript (AC sweep), leek het erop dat NI-VISA enorm traag is. De test werd uitgevoerd onder de volgende condities:
