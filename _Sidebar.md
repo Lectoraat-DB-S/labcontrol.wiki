@@ -1,5 +1,4 @@
   * [Home](./Home)
-    * [een onzin pagina](./Home--een-onzin-pagina)
   * [API doc](./API-doc)
   * [Aanleiding Labcontrol](./Aanleiding-Labcontrol)
   * [Automatisch Testen](./Automatisch-Testen)
