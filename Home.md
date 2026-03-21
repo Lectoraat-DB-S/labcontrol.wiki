@@ -14,14 +14,11 @@ Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/insta
 
 <img width="265" height="224" alt="afbeelding" src="https://github.com/user-attachments/assets/42809e25-b0b7-4f05-bf19-7f0273642d1e" />
 
-3.Omdat install.bat een zogenaamd DOS batch is, verschijnt onderstaand tekstvenster zoals hieronder staat weergegeven:
+3.Er verschijnt een tekstvenster zoals hieronder staat weergegeven. De installatie start, nadat er op een toets is gedrukt.
 
 <img width="1474" height="397" alt="afbeelding" src="https://github.com/user-attachments/assets/a663a112-084e-44b9-b14d-9b6519ada066" />
 
-
-
-
-De installer wordt gestart, zie onderstaande afbeelding
+4. Volg de instructies van de installer.
  
 # Wat kan Labcontrol voor mij doen?
 In onderstaande afbeelding staat een (bescheiden) werkbank in een elektronica lab op school of in een bedrijf afgebeeld.
