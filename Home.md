@@ -7,6 +7,9 @@ Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je 
 # Ik wil ook Labcontrol
 Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/installer/batch/install.bat) staat een een DOS batch (*.bat) bestand die de software download en installeert. Als je op de link klikt, krijg je de code van de installer op beeld:
 
+<img width="945" height="409" alt="afbeelding" src="https://github.com/user-attachments/assets/dcc70e73-6aec-448b-9358-b576f509f7ee" />
+
+
 <img width="1914" height="550" alt="afbeelding" src="https://github.com/user-attachments/assets/78f95bb7-6f46-48c1-bad5-fc2131ccbc5f" />
 
  
