@@ -16,7 +16,7 @@ Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/insta
 
 3.Er verschijnt een tekstvenster zoals hieronder staat weergegeven. De installatie start, nadat er op een toets is gedrukt.
 
-<img width="1474" height="397" alt="afbeelding" src="https://github.com/user-attachments/assets/a663a112-084e-44b9-b14d-9b6519ada066" />
+<img width="1200" height="200" alt="afbeelding" src="https://github.com/user-attachments/assets/a663a112-084e-44b9-b14d-9b6519ada066" />
 
 4. Volg de instructies van de installer.
  
