@@ -10,8 +10,8 @@ Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/insta
 <img width="945" height="409" alt="afbeelding" src="https://github.com/user-attachments/assets/dcc70e73-6aec-448b-9358-b576f509f7ee" />
 
 1. Download 'install.bat' door op het download icoon rechtsboven te klikken.
-2. Dubbelklik het gedownloade bestand. Mogelijk krijg je eerst een waarschuwing (zie onderstaande afbeelding). Klik op 'Ja'.
-<img width="529" height="448" alt="afbeelding" src="https://github.com/user-attachments/assets/42809e25-b0b7-4f05-bf19-7f0273642d1e" />
+2. Dubbelklik het gedownloade bestand. Mogelijk krijg je eerst een waarschuwing (zie onderstaande afbeelding). Klik op 'Uitvoeren'.
+<img width="265" height="224" alt="afbeelding" src="https://github.com/user-attachments/assets/42809e25-b0b7-4f05-bf19-7f0273642d1e" />
 
 3.Omdat install.bat een zogenaamd DOS batch is, verschijnt onderstaand tekstvenster zoals hieronder staat weergegeven:
 
