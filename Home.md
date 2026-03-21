@@ -5,12 +5,13 @@ In deze wiki is alle documentatie te vinden over Labcontrol en de de ontwikkelin
 Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je systemen kunt testen, analyseren en karakteriseren. Langdurige meetsessies  en eindeloze handmatige handelingen behoren tot het verleden. Labcontrol biedt elke gebruiker automatisch meten volgens voorgedefinieerd recept. Via een gestandaardiseerde software interface voor elk meetapparaat kun jij, vanachter een computerscherm, eenvoudig het lab op afstand besturen. 
 
 # Ik wil ook Labcontrol
-Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/installer/batch/install.bat) staat een een DOS batch (*.bat) bestand die de software download en installeert. Als je op de link klikt, krijg je de code van de installer op beeld, zoals hieronder staat weergegeven:
+Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/installer/batch/install.bat) vind install.bat Dat is een (DOS) batch bestand die de software download en installeert. Als je op de link klikt, verschijnt in jouw browserscherm de code van de installer op beeld, onderstaande afbeelding:
 
 <img width="945" height="409" alt="afbeelding" src="https://github.com/user-attachments/assets/dcc70e73-6aec-448b-9358-b576f509f7ee" />
 
 1. Download 'install.bat' door op het download icoon rechtsboven te klikken.
 2. Dubbelklik het gedownloade bestand. Mogelijk krijg je eerst een waarschuwing (zie onderstaande afbeelding). Klik op 'Uitvoeren'.
+
 <img width="265" height="224" alt="afbeelding" src="https://github.com/user-attachments/assets/42809e25-b0b7-4f05-bf19-7f0273642d1e" />
 
 3.Omdat install.bat een zogenaamd DOS batch is, verschijnt onderstaand tekstvenster zoals hieronder staat weergegeven:
