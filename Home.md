@@ -2,7 +2,7 @@ Welkom op de wiki van labcontrol!
 In deze wiki is alle documentatie te vinden over Labcontrol en de de ontwikkeling ervan.
 
 # Wat is Labcontrol?
-Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je systemen kunt testen, analyseren en karakteriseren. Saaie en langdurige meetsessies, waarbij je eindeloos dezelfde handelingen moet herhalen, behoren tot het verleden. Labcontrol biedt gestandaardiseerde software interfaces aan voor elk meetapparaat. Hierdoor kan je, vanachter jouw computerscherm, eenvoudig het lab van afstand besturen. 
+Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je systemen kunt testen, analyseren en karakteriseren. Langdurige meetsessies, en eindeloze handmatige handelingen zijn verleden tijd. Labcontrol biedt de gebruiker automatisch metingen volgens recept. Middels een gestandaardiseerde software interfaces voor elk meetapparaat kun jij, vanachter een computerscherm, eenvoudig het lab op afstand besturen. 
 
 # Ik wil ook Labcontrol
 Dat kan. Ben je van plan om Labcontrol puur als assistent gebruiken, klik dan hier (TODO) of wil je zelf functionaliteit of andere apparatuur toevoegen, klik dan hier (TODO).
