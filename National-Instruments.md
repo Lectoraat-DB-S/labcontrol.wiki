@@ -1,9 +1,6 @@
 # Windows beheer zaken
 Windows 11 levert een aantal tooltjes mee voor beheer. Eén van die tooltjes is `DISM`. Met `DISM` kun je drivers voor Windows die een .inf bestand hebben, installeren. Deze (command line) tool kan ook informatie opvragen over een driver, zodat je kan achterhalen of de betreffende driver geïnstalleerd is. `DISM` is mogelijk een optie voor het automatiseren van de installatie van drivers voor Hantek6022. Een tool waarmee je ook drivers op Windows kan installeren heet `PnPUtil`
 
-# Visual Studio Code (VSC) en Python.
-VSC is een populaire IDE voor allerlei talen waaronder Python. Werkt meestal goed genoeg, maar door een verandering, bijvoorbeeld door een Windows update, andere versie Python of willekeurige andere tooling. 
-
 # Command-line control installer
 Doel: stil installeren van de NI-VISA, zodat iemand die met labcontrol wil (of moet) werken, niets hoeft te doen tijdens het installeren van de driver. Dus heb je ook niet een hangende installer, omdat je ergens op 'ja' had moeten klikken. 
 
