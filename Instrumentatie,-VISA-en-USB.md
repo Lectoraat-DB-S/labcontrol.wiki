@@ -60,24 +60,24 @@ https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-14
 # IVI
 https://www.keysight.com/us/en/assets/7018-07362/application-notes/5991-0603.pdf
 
-# PyVisa en lowlevel
+## PyVisa en lowlevel
 https://sites.science.oregonstate.edu/~hetheriw/whiki/ph415_s15/tasks/dsp/files/pci6221/python/CallingVISADLL.py
 
 https://github.com/pyvisa/pyvisa/issues/741
 
 https://towardsdatascience.com/run-your-python-code-up-to-80x-faster-using-the-cython-library/
 
-## VISA, serieel en USB
+# USB & seriële VISA
 Op het vlak van seriële communicatie met instrumenten kent VISA een aantal mogelijkheden: 
 1. ASRL: een seriële RS232 achtige verbinding, al dan niet over een "USB virtual comport"
 2. USB INSTR: VISA's manier om de door IVI beheerde TMC standaard over USB aan te geven. Deze standaard wordt ook wel USBTMC genoemd, wat de afkorting is voor USB Test & Measurement Class.
 3. USB RAW: deze wordt gebruikt wanneer een instrument geen USBTMC implementeert, maar wel kan communiceren over USB. Zie deze [link](https://documentation.help/NI-VISA/UsingNIVISAtoCommunicatewithYourUSBDevice.html) voor informatie.
 
-## USB Test & Measurement Class
-De USBTMC is een protocol bedoeld om een gestandaardiseerde interface te bieden naar meetapparatuur via USB. Eén van de doelen is het bieden over GPIB achtige protocolling over USB. Er blijken Python implementaties te zijn van USBTMC. Interessant, want naast het omzeilen van NI-VISA middels een driver van de fabrikant van het instrument, zou USBTMC een ander alternatief kunnen zijn. Hopelijk (veel) sneller, maar bij gelijke functionaliteit, scheelt het op zijn minst enorm veel bloatware op een (Windows) PC.
+## USBTMC 
+De USB-TMC (Test & Measurement Class) is een protocol bedoeld om een gestandaardiseerde interface te bieden naar meetapparatuur via USB. Eén van de doelen is het bieden over GPIB achtige protocolling over USB. Er blijken Python implementaties te zijn van USBTMC. Interessant, want naast het omzeilen van NI-VISA middels een driver van de fabrikant van het instrument, zou USBTMC een ander alternatief kunnen zijn. Hopelijk (veel) sneller, maar bij gelijke functionaliteit, scheelt het op zijn minst enorm veel bloatware die NI op een (Windows) PC drukt.
 
-## USBTMC en Python
-Een zoektocht over Internet leverde uiteindelijk twee interessante links op:
+## USBTMC & Python
+Omdat Labcontrol in Python is geschreven, ligt het voor de hand een klein zoektocht naar 'native Python USBTMC implementatie' op het Internet te doen. Dit leverde twee interessante links op:
 
 1. [python-usbtmc](https://github.com/python-ivi/python-usbtmc)
 2. [universal_usbtmc](https://github.com/pklaus/universal_usbtmc)
@@ -99,7 +99,7 @@ gevormd door een aaneenschakeling van `("USB::%d::%d::INSTR" % (idVendor, idProd
 [universal_usbtmc](https://github.com/pklaus/universal_usbtmc) is grotendeels gebasseerd op python-usbtmc. Dit project zou het geklooi met alle verschillende opties rondom instrument control moeten oplossen. Dit project heeft net als voorgaande ook een [pypi project pagina](https://pypi.org/project/universal_usbtmc/)
 
 
-### libusb
+## USB RAW: libusb
 1. https://libusb.info/
 2. https://sourceforge.net/projects/libusb/
 3. github.com/libusb/libusb/wiki
