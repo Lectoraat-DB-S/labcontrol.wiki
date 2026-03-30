@@ -27,6 +27,13 @@ Om een lambda of parameterlijst op te kunnen zoeken is gekozen voor een zogenaam
 
 https://builtin.com/software-engineering-perspectives/convert-list-to-dictionary-python
 
+# Python en feedback control systems
+Labcontrol bevat code om uit meetdata de overdrachtsfunctie te schatten. Die status van die code is "nogal houtje touwtje". Maar zodra dit stabiel in labcontrol verwerkt is, zou je meer het die gefitte overdracht kunnen, zoals het opnemen van meetapparatuur om "hardware & software in the loop" te kunnen doen (HIL/SIL). Via Martin heb ik wat tips gekregen over bronnen die gaan over de combi Python en Regeltechniek
+https://python-control.readthedocs.io/en/0.10.1/intro.html
+
+Op zoek naar iets en dit gevonden:
+https://github.com/LabPy/lantz/tree/master
+https://lantz.readthedocs.io/en/0.3/tutorial/building.html
 
 # Python i.c.m. Windows 11 
 Soms kijk je bij problemen niet tegen een Python eigenschap aan, maar een Windows beheer dingetje. 
