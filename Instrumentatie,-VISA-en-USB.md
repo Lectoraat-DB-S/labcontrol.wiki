@@ -296,7 +296,7 @@ Naast bovenstaande code gelden er nog twee voorwaarden, afleidbaar uit de code:
 
 Uiteindelijk is het gelukt om de OWON via pyusb te benaderen. Een belangrijke stap is het installeren van de "WinUSB" driver voor Windows met het tooltje Zadig. Het installeren van de WinUSB driver met Zadig was genoeg, de Python code heb ik daarvoor niet aangepast.
 
-# HANTEK
+# HANTEK 6022BL
 
 Hantek biedt een aantal low cost USB oscilloscopen aan. De 6022BL is daar één van en kost bij AliExpress ca 70 euro (maart 2025). Voor die 70 euro heb je een leuke hobby oscilloscoop met 2 kanalen met 20 Mhz bandbreedte (zo men beweert) en een logic analyzer van 16 kanalen. Leuk dingetje voor een leuke prijs. Maar voor die conclusie moet je niet de standaard drivers en Windows applicatie van Hantek zelf gebruiken, dat is niet veel. In de eerste plaats omdat je direct zit dat de nullijn van het scoopje wel heel onrustig is, maar ook omdat de Hantek applicatie er echt niet uitziet en gewoon niet lekker in het gebruik is.
  
