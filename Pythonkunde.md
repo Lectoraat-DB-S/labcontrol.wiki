@@ -4,7 +4,6 @@ Al programmerende leer je meer van de mogelijkheden van een taal, of anders geze
 
 https://stackoverflow.com/questions/28130722/python-bytes-concatenation
 
-
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
 # Python dicts en lists
@@ -151,17 +150,26 @@ method1 BaseScope
 method2 BaseScope
 ```
 
-## Jupyter
+# Jupyter
 
 [Jupyter Notebook](https://jupyter.org/). In eigen woorden: een webbased opensource Word met ingebouwde opensource MATLAB. Anders geformuleerd: een beperkte online tekstverwerker (Markup) met krachtige gereedstaande symbolische calculator. 
 
 ## Waarom?
 Vanaf eerste moment dat ik het tegenkwam, vond ik het een mooi en interessant platform. Absoluut geen eendagsvlieg, want bestaat al > 10 jaar. Zie [hier](https://quantumzeitgeist.com/jupyter-notebooks-2/) om meer te weten van de herkomst van Jupyter. Hoewel ik wist dat het bestond en er erg goed uitzag, heb ik het lang links laten liggen vanwege onhandigheid met Python. Via Douwe en Leo vd P gezien wat het zou kunnen en vanwege de goede ervaringen van het documenteren in Markup op Github, er toch zelf mee aan de slag gegaan. Hoewel dat zeker niet het plan was, zie Jupyter nu als het raamwerk waarvan ik denk dat het de beste manier is om Labcontrol te draaien, in tegenstelling tot handmatige uitvoering of executie binnen een IDE, zoals Visual Studio (Code).
 
-# Notebook gaat Lab worden.
+## Jupyter en Matplotlib
+Standaard plotten in Jupyter geeft alleen de plot zelf. Geen mogelijkheid tot in- of uitzoomen. Dat kan je aanpassen, waarbij de opmerking is dat er verschillende manier op Internet rondgaan. Niet alles werkt bij een recente versie van Jupyter Notebook. De aanpak is:
+1. import matplotlib in een codeblok.
+2. Voeg de volgende instructie tot: '%matplotlib widget'
+3. Maak de plot via het plot commando in jouw code blok.
+
+Zie ook volgende link uit 2018 (vandaar dat die ook niet helemaal up to date is):
+https://medium.com/@Med1um1/using-matplotlib-in-jupyter-notebooks-comparing-methods-and-some-tips-python-c38e85b40ba1
+
+## Notebook gaat Lab worden.
 Jupyter's website vermeld duidelijk dat JupyterLab de toekomst is
 
-# Jupyter voorbeelden
+## Jupyter voorbeelden
 Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die mooie voorbeelden op. De lijst zal over de tijd heen vast wel groeien. Sommige mensen zijn bijzonder slim en hebben te veel tijd, of zoiets.
 
 1. [Dynamics and Control](https://dynamics-and-control.readthedocs.io/en/latest/0_Getting_Started/Notebook%20introduction.html)
