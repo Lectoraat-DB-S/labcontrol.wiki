@@ -46,102 +46,6 @@ https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-14
 
 
 
-# Tektronix TDS2002C Experimenten
-Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van twee 'Waveforms' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. dat is ruim 1.75 sec per waveform! De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
-
-## Een TDS2002C i.c.m. een laptop met TekVISA erop
-Aanpak:
-* een herstelpunt onder Windows 11 gemaakt
-* NI-VISA eraf, TekVISA erop.
-* na opstarten, opnieuw uitvoeren van het AC sweep script
-
-Constatering: weinig verschil, misschien iets sneller, maar nog steeds zo'n 3.5 seconden. Dat is frustrerend. NI-VISA toch niet het probleem? TekVISA ook al even brak?
-
-### Waveformpreamble niet opvragen
-Dat scheelt: ca 1.8 seconden, bijna 2x zo snel. Vreemd. Zoveel data is een preamble ook niet. Kan ook betekenen dat er ergens bij een query telkens een wachttijd volgt. Gek.
-
-### Tektronix Instrument Manager gebruiken.
-Via de systemtray open je de tooling van Tektronix:
-<img width="803" height="612" alt="afbeelding" src="https://github.com/user-attachments/assets/23455fc7-d270-4049-b274-f17ffb80e1d0" />
-
-Via het knopje 'Talker/Listener' kom je in scherm waarmee je SCPI commando's naar apparaat van keuze kunt sturen, waarbij het scherm direct de belangrijkst communicatie info naar en van het apparaat weergeeft. Uitgebreidere info krijg je als je via de systemtray de 'Call Monitor' opstart:
-<img width="1484" height="436" alt="afbeelding" src="https://github.com/user-attachments/assets/c457acc8-34d1-4cf3-8848-ae1ed285f28e" />
-
-Dit geeft interessante informatie, want:
-1. Een waveformpreamble opvragen is inderdaad 'duur': de read duurt 1.38 seconden.
-2. Het schrijven naar de TDS2002C is snel: 0.2 à 0.3 ms, behalve dan het schrijven van het preamble commando (30 ms)
-3. Het lezen van de (binaire) waveform data gaat snel: 0.165 s
-Het lijkt erop dat TekVISA (en NI-VISA) qua tijd niet de grootste bottlenek is. Dat moet eerder of Python of PyVisa zijn. Gok is de laatste.
-
-Overigens is het interessant om de verschillen tussen de communicatie te zien vanuit PyVisa of vanuit Tek's Talker. Eerst die vanuit Tek:
-<img width="1127" height="345" alt="afbeelding" src="https://github.com/user-attachments/assets/43a99549-32b4-44f5-9b60-9e6ad07b30ef" />
-
-hieronder de output bij query van een preamble:
-
-<img width="1901" height="70" alt="afbeelding" src="https://github.com/user-attachments/assets/f4b01b0f-18eb-4bf7-983b-4c44f83707dd" />
-
-
-En hieronder die vanuit PyVisa:
-<img width="1431" height="258" alt="afbeelding" src="https://github.com/user-attachments/assets/abb25ca7-8f63-4ab7-ae14-40bf49d394c3" />
-
-<img width="1248" height="161" alt="afbeelding" src="https://github.com/user-attachments/assets/450c3fc2-c5e0-493f-80c6-2b784bea3442" />
-
-<img width="1479" height="311" alt="afbeelding" src="https://github.com/user-attachments/assets/18c6461c-f0bf-4fac-91c7-f55730b8204d" />
-
-### Read termination uitzetten.
-Via deze [link](https://github.com/pyvisa/pyvisa/issues/741) de poging gedaan om de read termination uit te zetten.
-Tijdens het aanmaken van de TekScope object wordt i.p.v:
-```
-mydev.read_termination = '\n'
-mydev.write_termination = '\n'
-```
-Het volgende uitgevoerd:
-```
-mydev.encoding = 'latin_1'
-mydev.read_termination = None 
-mydev.write_termination = None 
-```
-Dat heeft al wat iets effect: een waveform query kost nu 1.5397040843963623 seconden, een kleine winst tegen de 1.75 seconden eerder.
-
-### Een zichtbare trace niet opnieuw zichtbaar maken
-Voor de zekerheid had ik bij het capturen van een kanaal de code opgenomen voor het zichtbaar maken van de trace op het scherm, omdat capturen van een niet zichtbare trace een foutmelding op levert. In de Tek Call monitor viel op dat de waveform preamble query in dat geval duidelijk langer duurder. Waarom? Geen idee, maar het was de reden om die ene regel code uit de capture methode te halen.
-
-Dat heeft een heel aardig effect: 1 waveform capture kost nu: 1.0539557933807373 sec
-
-
-### Capturing zonder query van de waveform preamble.
-Eveneens voor de zekerheid wordt bij elke query de preamble opgehaald, want dan heb je altijd de laatste configuratie uit de oscilloscoop. Maar die aanpak is wel duur met 0.8 sec volgens de call monitor. Niet bij elke capture hoeft de instelling van de scoop te zijn veranderd. Daarnaast zou je op basis van de meting vooraf een instelling van de scoop kunnen forceren. Waarom dan die instelling opvragen. Die weet je dan toch, het is alleen wat meer geklier in de code. Als test gooi ik het opvragen van de preamble uit de capture.
-
-Dit levert opnieuw een leuke versnelling op: 1 maal capture (zonder preamble) kost nu nog 0.21351289749145508 sec. Dat scheelt enorm.
-
-## Wel of niet expect_termination=False in read_binary_values
-Met de toevoeging wordt de instructie om een waveform van de TdS op te vragen:
-
-`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', expect_termination=False, container=np.array)`
-Dat heeft als resultaat:
-`1 maal een capture kost: 0.22129535675048828`
-
-En die waarde blijft aardig stabiel. Zonder de toevoeging, dus met instructie:
-`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', container=np.array)`
-Kost het:
-1 maal een capture kost: 0.21689510345458984
-
-Dat maakt dus nauwelijks verschil. Logisch, want end-termination check was al uitgezet.
-
-
-## Mogelijke Opties om te proberen.
-Zie de TDS programmer manual: Header en Verbose. beide kunnen uit. Header OFF: dan krijg je alleen de data, dus moet iets sneller zijn. Verbose OFF: dan retourneert de scope alleen korte namen. Zal ook iets sneller zijn....
-Na testen blijkt dat de Header al uit stond bij deze TDS. Verbose on/off, maakt niet uit.
-
-## Toch even de siglent SDS1202x-e proberen
-
-Dat gaat een stuk sneller:
-1 maal een capture kost: 0.016802549362182617 sec, waarbij de geheugeh diepte op 7K was ingesteld. Echt veel sneller dan de TDS!
-
-
-
-
-
 ## Toch communicatie maar geen NI noch TEK?
 
 1. Zie https://robertgawron.blogspot.com/2018/09/collecting-and-processing-data-from.html Deze meneer heeft ook code geschreven zie: https://github.com/RobertGawron/IonizationChamber/tree/master
@@ -239,7 +143,9 @@ Uiteindelijk is het gelukt om de OWON via pyusb te benaderen. Een belangrijke st
 
 https://github.com/j123b567/scpi-parser
 
-# Communicatie TDS2002C USB gaat wel heel langzaam
+# INSTRUMENTATIE
+## TDS2002C
+### Communicatie TDS2002C USB gaat wel heel langzaam
 Probleem: opvragen van 2 waveforms met Python en VISA (NI-VISA of TEKVISA) kost ca 3.87 seconden. De TDS2002C verstuurt 2500 samples per waveform.
 Dus bijna 4 seconden voor 5k 8bits samples is echt wel veel. 
 
@@ -268,14 +174,106 @@ Als tweede CURVE?
 En bij bovenstaande curve query hieronder de output van de call monitor:L
 <img width="1332" height="459" alt="afbeelding" src="https://github.com/user-attachments/assets/b856d879-d3b2-4cec-b1cb-e5441d3e323c" />
 
-
-
 N.a.v. van de info uit de call manager heb ik in Python geprobeerd de queries te voorzien van '\n' en '\r\n'. Dat werkt absoluut niet: direct een timeout van de oscilloscoop.
+
+### Nader onderzoek naar oorzaken trage communicatie USB TDS2002C
+# Tektronix TDS2002C Experimenten
+Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van twee 'Waveforms' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. dat is ruim 1.75 sec per waveform! De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
+
+## Een TDS2002C i.c.m. een laptop met TekVISA erop
+Aanpak:
+* een herstelpunt onder Windows 11 gemaakt
+* NI-VISA eraf, TekVISA erop.
+* na opstarten, opnieuw uitvoeren van het AC sweep script
+
+Constatering: weinig verschil, misschien iets sneller, maar nog steeds zo'n 3.5 seconden. Dat is frustrerend. NI-VISA toch niet het probleem? TekVISA ook al even brak?
+
+### Waveformpreamble niet opvragen
+Dat scheelt: ca 1.8 seconden, bijna 2x zo snel. Vreemd. Zoveel data is een preamble ook niet. Kan ook betekenen dat er ergens bij een query telkens een wachttijd volgt. Gek.
+
+### Tektronix Instrument Manager gebruiken.
+Via de systemtray open je de tooling van Tektronix:
+<img width="803" height="612" alt="afbeelding" src="https://github.com/user-attachments/assets/23455fc7-d270-4049-b274-f17ffb80e1d0" />
+
+Via het knopje 'Talker/Listener' kom je in scherm waarmee je SCPI commando's naar apparaat van keuze kunt sturen, waarbij het scherm direct de belangrijkst communicatie info naar en van het apparaat weergeeft. Uitgebreidere info krijg je als je via de systemtray de 'Call Monitor' opstart:
+<img width="1484" height="436" alt="afbeelding" src="https://github.com/user-attachments/assets/c457acc8-34d1-4cf3-8848-ae1ed285f28e" />
+
+Dit geeft interessante informatie, want:
+1. Een waveformpreamble opvragen is inderdaad 'duur': de read duurt 1.38 seconden.
+2. Het schrijven naar de TDS2002C is snel: 0.2 à 0.3 ms, behalve dan het schrijven van het preamble commando (30 ms)
+3. Het lezen van de (binaire) waveform data gaat snel: 0.165 s
+Het lijkt erop dat TekVISA (en NI-VISA) qua tijd niet de grootste bottlenek is. Dat moet eerder of Python of PyVisa zijn. Gok is de laatste.
+
+Overigens is het interessant om de verschillen tussen de communicatie te zien vanuit PyVisa of vanuit Tek's Talker. Eerst die vanuit Tek:
+<img width="1127" height="345" alt="afbeelding" src="https://github.com/user-attachments/assets/43a99549-32b4-44f5-9b60-9e6ad07b30ef" />
+
+hieronder de output bij query van een preamble:
+
+<img width="1901" height="70" alt="afbeelding" src="https://github.com/user-attachments/assets/f4b01b0f-18eb-4bf7-983b-4c44f83707dd" />
+
+
+En hieronder die vanuit PyVisa:
+<img width="1431" height="258" alt="afbeelding" src="https://github.com/user-attachments/assets/abb25ca7-8f63-4ab7-ae14-40bf49d394c3" />
+
+<img width="1248" height="161" alt="afbeelding" src="https://github.com/user-attachments/assets/450c3fc2-c5e0-493f-80c6-2b784bea3442" />
+
+<img width="1479" height="311" alt="afbeelding" src="https://github.com/user-attachments/assets/18c6461c-f0bf-4fac-91c7-f55730b8204d" />
+
+### Read termination uitzetten.
+Via deze [link](https://github.com/pyvisa/pyvisa/issues/741) de poging gedaan om de read termination uit te zetten.
+Tijdens het aanmaken van de TekScope object wordt i.p.v:
+```
+mydev.read_termination = '\n'
+mydev.write_termination = '\n'
+```
+Het volgende uitgevoerd:
+```
+mydev.encoding = 'latin_1'
+mydev.read_termination = None 
+mydev.write_termination = None 
+```
+Dat heeft al wat iets effect: een waveform query kost nu 1.5397040843963623 seconden, een kleine winst tegen de 1.75 seconden eerder.
+
+### Een zichtbare trace niet opnieuw zichtbaar maken
+Voor de zekerheid had ik bij het capturen van een kanaal de code opgenomen voor het zichtbaar maken van de trace op het scherm, omdat capturen van een niet zichtbare trace een foutmelding op levert. In de Tek Call monitor viel op dat de waveform preamble query in dat geval duidelijk langer duurder. Waarom? Geen idee, maar het was de reden om die ene regel code uit de capture methode te halen.
+
+Dat heeft een heel aardig effect: 1 waveform capture kost nu: 1.0539557933807373 sec
+
+
+### Capturing zonder query van de waveform preamble.
+Eveneens voor de zekerheid wordt bij elke query de preamble opgehaald, want dan heb je altijd de laatste configuratie uit de oscilloscoop. Maar die aanpak is wel duur met 0.8 sec volgens de call monitor. Niet bij elke capture hoeft de instelling van de scoop te zijn veranderd. Daarnaast zou je op basis van de meting vooraf een instelling van de scoop kunnen forceren. Waarom dan die instelling opvragen. Die weet je dan toch, het is alleen wat meer geklier in de code. Als test gooi ik het opvragen van de preamble uit de capture.
+
+Dit levert opnieuw een leuke versnelling op: 1 maal capture (zonder preamble) kost nu nog 0.21351289749145508 sec. Dat scheelt enorm.
+
+## Wel of niet expect_termination=False in read_binary_values
+Met de toevoeging wordt de instructie om een waveform van de TdS op te vragen:
+
+`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', expect_termination=False, container=np.array)`
+Dat heeft als resultaat:
+`1 maal een capture kost: 0.22129535675048828`
+
+En die waarde blijft aardig stabiel. Zonder de toevoeging, dus met instructie:
+`bin_wave = self.visaInstr.query_binary_values('curve?\n', datatype='b', container=np.array)`
+Kost het:
+1 maal een capture kost: 0.21689510345458984
+
+Dat maakt dus nauwelijks verschil. Logisch, want end-termination check was al uitgezet.
+
+### HEADER ON or HEADER OFF
+Zie de TDS programmer manual: Header en Verbose. beide kunnen uit. Header OFF: dan krijg je alleen de data, dus moet iets sneller zijn. Verbose OFF: dan retourneert de scope alleen korte namen. Zal ook iets sneller zijn....
+Na testen blijkt dat de Header al uit stond bij deze TDS. Verbose on/off, maakt niet uit.
+
+### Even vergelijken: de siglent SDS1202x-e proberen
+
+Dat gaat een stuk sneller:
+1 maal een capture kost: 0.016802549362182617 sec, waarbij de geheugendiepte op 7K was ingesteld. Echt veel sneller dan de TDS!
+
 
 # TDS2002C hack
 het lijkt alsof het mogelijk is de 2002C te upgraden, zie https://www.eevblog.com/forum/testgear/tds-1000-2000-3000-bw-hack/
 
 #OWON DGE1060
+
 De Chinese firma OWON maakt zeer goed betaalbare labapparatuur die degelijk ogen en ook zo voelen. Zo heb ik via AliExpress voor 70 euri een DGE1060, een functiegenerator (één kanaal) met ca 60 MHz bandbreedte en met een enorme verzameling voorgeprogrammeerde signalen. Hoewel dat door OWON niet duidelijk wordt aangegeven, was er het vermoeden dat deze generator (serie) ook via SCPI bestuurd zou kunnen worden.
 
 # Besturing via pyvisa
