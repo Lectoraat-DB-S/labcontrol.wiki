@@ -7,14 +7,14 @@ Voor het schrijven van de code van Labcontrol zijn een aantal keuzes gemaakt:
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) producenten. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de grote T&M bedrijven veelal een eigen VISA driver ter beschikking hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert. Helaas zijn die drivers vaak (alleen) beschikbaar op de NI site die niet echt uitblinkt in gebruiksvriendelijkheid, zeker niet in de sectie 'third party drivers'.
 
-# VISA Links
+## VISA Links
 
 https://documentation.help/VISA.NET/
 
 Hele interessante website over instrument control icm Python:
 https://sweep-me.net/python_projects
 
-# NI-VISA: bloatware en langzaam
+## NI-VISA: bloatware en langzaam
 Tijdens de uitvoering van een Python meetscript (AC sweep), leek het erop dat NI-VISA enorm traag is. De test werd uitgevoerd onder de volgende condities:
 * Een "kaal en vers geïnstalleerde" Windows 11 laptop, waarbij de laptop ruim geheugen en processorkracht heeft en daarom niet de bottleneck kon zijn geweest.
 * Een verse installatie van de NI-VISA suite en Python (3.13.3).
@@ -31,13 +31,25 @@ Er zijn een aantal opties bedacht om te proberen de hierboven beschreven situati
 2. wel of geen read/write termination of andere termination proberen => geen effect
 3. een kortere timeout =>dat lijkt wel iets effect te hebben, maar het gegeven dat scripts voortijdig crashen wegens een timeout, is een te groot nadeel.
 
-#TEKVISA
+# TEKVISA
 Tektronix blijkt een eigen implementatie te hebben van VISA: [TEKVISA](https://www.tek.com/en/search?keywords=tekvisa&facets=_templatename%3dsoftware%26parsedsoftwaretype%3dDriver&sort=desc). Daarbij blijkt er ook Python package te zijn die of via TEKVISA of NIVISA en anders via pyvisa-py alle instrumenten aangesloten op een computer probeert weer te geven: [tm-devices](https://tm-devices.readthedocs.io/latest/).
+
+# Rohde & Schwartz
+De derde implementatie die ik al doende per ongeluk tegenkwam, is de VISA implementatie van R&S. Deze implementatie werd besproken in een youtube filmpje, waarbij NI VISA tegenover R&S VISA werd gezet. Conclusie: als je een beetje weet wat je doet, is de R&S implementatie veruit beter, want die is compact, degelijk en snel. NI is lomp groot en je krijgt allemaal zooi op de computer waar je niet om gevraagd hebt. Helaas heb ik de de link niet bewaard.
+
+https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
+https://www.rohde-schwarz.com/au/driver-pages/remote-control/why-visa_231254.html
+
+en 
+
+https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-148812.html
+
+
 
 # Tektronix TDS2002C Experimenten
 Tijdens testen van een AC sweep script in Python, bleek dat het opvragen van twee 'Waveforms' van een TDS2002C erg lang te duren: 3.5 tot bijna 4.7 seconden. dat is ruim 1.75 sec per waveform! De vraag was ligt dit aan NI-VISA, aan de TDS2002C, aan de laptop performance, aan Python of aan PyVisa. Vanwege geklooi met de NI MyRIO DAQ, was de gok dat het waarschijnlijk aan NI-VISA lag.
 
-### TekVISA erop
+## Een TDS2002C i.c.m. een laptop met TekVISA erop
 Aanpak:
 * een herstelpunt onder Windows 11 gemaakt
 * NI-VISA eraf, TekVISA erop.
@@ -129,14 +141,6 @@ Dat gaat een stuk sneller:
 
 
 
-
-## Nummer 3: Rohde & Schwartz
-https://www.rohde-schwarz.com/cz/driver-pages/remote-control/3-visa-and-tools_231388.html
-https://www.rohde-schwarz.com/au/driver-pages/remote-control/why-visa_231254.html
-
-en 
-
-https://www.rohde-schwarz.com/cz/applications/r-s-visa-application-note_56280-148812.html
 
 ## Toch communicatie maar geen NI noch TEK?
 
