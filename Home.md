@@ -5,7 +5,7 @@ In deze wiki is alle documentatie te vinden over Labcontrol en de de ontwikkelin
 Labcontrol verandert elke computer in een persoonlijke labassistent, waarmee je systemen kunt testen, analyseren en karakteriseren. Langdurige meetsessies  en eindeloze handmatige handelingen behoren tot het verleden. Labcontrol biedt elke gebruiker automatisch meten volgens voorgedefinieerd recept. Via een gestandaardiseerde software interface voor elk meetapparaat kun jij, vanachter een computerscherm, eenvoudig het lab op afstand besturen. 
 
 # Ik wil ook Labcontrol
-Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/installer/batch/install.bat) vind install.bat Dat is een (DOS) batch bestand die de software download en installeert. Als je op de link klikt, verschijnt in jouw browserscherm de code van de installer op beeld, onderstaande afbeelding:
+Dat kan. [Hier](https://github.com/Lectoraat-DB-S/labcontrol/blob/main/src/installer/batch/install.bat) vind je eeninstall.bat. Een installer in de vorm van een (DOS) batch bestand die meest noodzakelijke software voor jou download en installeert. Als je op de link klikt, verschijnt onderstaande afbeelding:
 
 <img width="945" height="409" alt="afbeelding" src="https://github.com/user-attachments/assets/dcc70e73-6aec-448b-9358-b576f509f7ee" />
 
