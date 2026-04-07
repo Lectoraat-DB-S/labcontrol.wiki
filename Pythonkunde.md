@@ -796,7 +796,8 @@ PyInstaller is tested against Windows, MacOS X, and Linux. However, it is not a 
 
 pyinstaller.org
 
-# API docs
+# API documentatie schrijven en genereren.
+API is een afkorting voor **A**pplication **P**rogramming **I**nterface en met API doc doelen programmeurs op een beschrijving van functionaliteit ('endpoints') en hoe die functionaliteit kan benaderen. API doc beschrijven dus alle functies en/of methoden, precondities zoals hardware ('resources'), parameters en eventuele as well as examples of common requests and responses.
 # Introductie
 
 Net als bijvoorbeeld Java en C++, heeft Python ook de mogelijkheid om documentatie over de code automatisch te genereren. Er zijn veel verschillende manieren, waarbij de tool `Sphinx` regelmatig genoemd wordt. Doen = leren, vandaar direct voor Sphinx gekozen.
