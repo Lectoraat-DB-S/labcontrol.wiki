@@ -830,7 +830,7 @@ Belangrijk: je moet in index.rst op de juiste manier de docu subpaginas er in ha
 
 ## links
 
-1. [ReadTheDocs tutorial(]https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html)
+1. [ReadTheDocs tutorial](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html)
 2. [Hoofdpagina Sphinx](https://www.sphinx-doc.org/en/master/index.html)
 3. [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
 4. [Artikel over schrijven APIdoc](https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/)
