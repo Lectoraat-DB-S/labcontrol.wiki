@@ -797,17 +797,24 @@ PyInstaller is tested against Windows, MacOS X, and Linux. However, it is not a 
 pyinstaller.org
 
 # API documentatie schrijven en genereren.
-API is een afkorting voor **A**pplication **P**rogramming **I**nterface en met API doc doelen programmeurs op een beschrijving van functionaliteit ('endpoints') en hoe die functionaliteit kan benaderen. API doc beschrijven dus alle functies en/of methoden, precondities zoals hardware ('resources'), parameters en eventuele as well as examples of common requests and responses.
+API is een afkorting voor **A**pplication **P**rogramming **I**nterface en met API doc doelen programmeurs op een beschrijving van functionaliteit ('endpoints') en hoe die functionaliteit kan benaderen. API doc beschrijven dus alle functies en/of methoden, precondities zoals hardware ('resources'), parameters en eventuele as well as examples of common requests and responses. Mijn kennis over APIdoc is oud, ik ken het van mijn ITA payment terminal JAVA ontwikkeling bij Technolution, waar wij JavaDoc gebruikten.
+
 # Introductie
 
-Net als bijvoorbeeld Java en C++, heeft Python ook de mogelijkheid om documentatie over de code automatisch te genereren. Er zijn veel verschillende manieren, waarbij de tool `Sphinx` regelmatig genoemd wordt. Doen = leren, vandaar direct voor Sphinx gekozen.
+Net dus als Java en C++, heeft Python ook de mogelijkheid om documentatie over de code automatisch , d.w.z. op basis van commentaar in de code, te genereren. Een korte rondgang op Internet leert dat er veel verschillende manieren met bijbehorende tools bestaan. Omdat noch mijn ervaring noch mijn kennis up-to-date is heb ik min of meer het eerste dat ik i.c.m. met het woord Python ik tegenkwam gekozen. In dit geval heb ik blind en direct voor `Sphinx` gekozen.
 
 ## installeren
 pip install Sphinx
 
 ## initialiseren
-Gebruik hiervoor een kant en klaar script:
-sphinx-quickstart 
+
+1. Ga in de root directory van de docs tree. In dit geval is dat `C:\github\labcontrol\src`
+2. Genereer het noodzakelijke conf.py. Dit kan via een kant en klare script: `sphinx-quickstart .\docs`
+3. Bewerk de gegenereerde conf.py bestand. Stel benodigde zaken in zoals: working directories, welke thema, wat wil je niet meenemen. Zie hieronder en zie vooral de links.
+4. Genereer documentatie op basis van de code: `sphinx-apidoc -o ./docs/source ./src`
+5. Bouw de documentatie. Dat kan via het commando: `sphinx-build -M html docs/source/ docs/build/`
+En als het goed is worden de html bestanden in de subdir 'build' gezet.
+
 
 ## geklier
 Sphinx gaat heel snel mis en dan zie je geen doc van je code. 
@@ -820,3 +827,10 @@ Bij het voorbeeld is dit ook het geval. De BLE import mislukt op Windows, waardo
 `autodoc_mock_imports = ['bluepy']`
 
 Belangrijk: je moet in index.rst op de juiste manier de docu subpaginas er in hangen, anders zie je wel wat maar ook niet veel.
+
+## links
+
+https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html
+https://www.sphinx-doc.org/en/master/index.html
+https://www.sphinx-doc.org/en/master/usage/quickstart.html
+https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/
