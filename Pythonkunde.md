@@ -169,19 +169,6 @@ https://medium.com/@Med1um1/using-matplotlib-in-jupyter-notebooks-comparing-meth
 ## Notebook gaat Lab worden.
 Jupyter's website vermeld duidelijk dat JupyterLab de toekomst is
 
-## Jupyter voorbeelden
-Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die mooie voorbeelden op. De lijst zal over de tijd heen vast wel groeien. Sommige mensen zijn bijzonder slim en hebben te veel tijd, of zoiets.
-
-1. [Dynamics and Control](https://dynamics-and-control.readthedocs.io/en/latest/0_Getting_Started/Notebook%20introduction.html)
-2. [Python Control System Lib](https://python-control.readthedocs.io/en/latest/index.html)
-3. [Math notebooks](https://github.com/xandhiller/maths_notebooks)
-5. [LecturesOnSignalProcessing](https://github.com/jfbercher/LecturesSignalProcessing)
-6. [IPythonCookBook een boek of Python en Jupyter](https://github.com/ipython-books/cookbook-2nd)
-7. [scikit-dsp-comm ](https://scikit-dsp-comm.readthedocs.io/en/stable/index.html)
-8. [Notebook Gallery](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
-9. [Physical Computing Lab](https://makeabilitylab.github.io/physcomp/signals/)
-10. [PCP from Audio Labs (o.a. Fraunhofer institut)](https://www.audiolabs-erlangen.de/resources/MIR/PCP/PCP.html)
-
 # Automatisch Testen
 'Automated Testing' is een techniek om software te testen (te valideren) op correcte functionaliteit, zie [hier](https://www.techtarget.com/searchsoftwarequality/definition/automated-software-testing) en dit [artikel](https://www.toptal.com/python/an-introduction-to-mocking-in-python) voor uitleg hierover.
 Deze tak van sport is enorm gegroeid dankzij 'Agile' en 'DevOps' methodieken, wat je ook weer terug kun zien in 'Continuous Delivery' (CD) & 'Continious Integration' (CI). Doel: het software(test)proces sneller maken, door het testen zoveel mogelijk te automatiseren. Zodra ontwikkelaars nieuwe functionaliteit in de software hebben geschreven en in de repository hebben ingecheckt, controleert CI de nieuwe code op fouten en gevaren en CD controleert of de software wel goed werkt, automatisch! Zie: [bron](https://www.geeksforgeeks.org/automation-testing-software-testing/).
