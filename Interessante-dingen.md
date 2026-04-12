@@ -2,8 +2,14 @@
 
 Hieronder volgt een lijst met andere software (projecten) al dan niet op basis van Python, waarbij meetapparatuur kan worden aangestuurd.
 
-## labcontrol bestaat al
-Het credo: alles wat ik bedenk, zal vast al bestaan. Dat klopt zeker voor labcontrol en die opvatting had ik voordat ik begon met het schrijven van labcontrol. Hieronder is een lijstje met links naar videos, sites, blogs of repos die ik interessant vond. 
+## lab automation en andere software systemen
+Het credo: alles wat ik bedenk, zal vast al bestaan. Dat dit klopt heb ik al vaker ondervonden dus had ik die opvatting al voordat ik begon met het ontwikkelen van labcontrol. En dat is ook zo. Ten eerste: de naam labcontrol is al bezet, getuige deze [link](https://labcontrol.eu/). Labcontrol is een zgn Laboratory Information Management System (LIMS), software dat je hele (bio)chemische installatie beheert. Naast LIMS, bestaan er andere 'lab automation' systemen, hieronder zie je een lijstje:
+
+[bron](https://www.materials.zone/blog/top-10-lab-automation-software-solutions)
+<img width="827" height="937" alt="image" src="https://github.com/user-attachments/assets/a8bbca37-1c04-401d-ad05-afd0d4650f95" />
+
+
+Hieronder is een lijstje met links naar videos, sites, blogs of repos die ik interessant vond. 
 
 1. https://instrumental-lib.readthedocs.io/en/stable/
 2. https://core-electronics.com.au/guides/automating-test-equipment-with-python/
