@@ -2,7 +2,7 @@
 
 Hieronder volgt een lijst met andere software (projecten) al dan niet op basis van Python, waarbij meetapparatuur kan worden aangestuurd.
 
-# labcontrol bestaat al
+## labcontrol bestaat al
 Het credo: alles wat ik bedenk, zal vast al bestaan. Dat klopt zeker voor labcontrol en die opvatting had ik voordat ik begon met het schrijven van labcontrol. Hieronder is een lijstje met links naar videos, sites, blogs of repos die ik interessant vond. 
 
 1. https://instrumental-lib.readthedocs.io/en/stable/
@@ -15,6 +15,14 @@ Windows driver en hardware ontwikkeling: https://learn.microsoft.com/en-us/windo
 ## scikit-rf 
 
 [scikit-rf](https://scikit-rf.org/) is een Open Source software gericht RF/Microwave engineering, geschreven in Python. Het is een interessant pakketje met functionaliteit op conversie, plotting, curve fitting, inclusief de aansturing van een (beperkte) set RF test en  meetapparatuur, waaronder één van de NANO VNA's!
+
+# Feedback control systems & Python
+
+Met dank aan Martin: https://python-control.readthedocs.io/en/0.10.1/intro.html  
+
+Op zoek naar iets en dit gevonden:
+https://github.com/LabPy/lantz/tree/master
+https://lantz.readthedocs.io/en/0.3/tutorial/building.html
 
 
 
