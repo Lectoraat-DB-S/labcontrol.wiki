@@ -16,6 +16,21 @@ Windows driver en hardware ontwikkeling: https://learn.microsoft.com/en-us/windo
 
 [scikit-rf](https://scikit-rf.org/) is een Open Source software gericht RF/Microwave engineering, geschreven in Python. Het is een interessant pakketje met functionaliteit op conversie, plotting, curve fitting, inclusief de aansturing van een (beperkte) set RF test en  meetapparatuur, waaronder één van de NANO VNA's!
 
+# Jupyter Notebook voorbeelden
+Er zijn hele mooie Notebooks gemaakt. Deze paragraaf somt een aantal van die mooie voorbeelden op. De lijst zal over de tijd heen vast wel groeien. Sommige mensen zijn bijzonder slim en hebben te veel tijd, of zoiets.
+
+1. [Dynamics and Control](https://dynamics-and-control.readthedocs.io/en/latest/0_Getting_Started/Notebook%20introduction.html)
+2. [Python Control System Lib](https://python-control.readthedocs.io/en/latest/index.html)
+3. [Math notebooks](https://github.com/xandhiller/maths_notebooks)
+5. [LecturesOnSignalProcessing](https://github.com/jfbercher/LecturesSignalProcessing)
+6. [IPythonCookBook een boek of Python en Jupyter](https://github.com/ipython-books/cookbook-2nd)
+7. [scikit-dsp-comm ](https://scikit-dsp-comm.readthedocs.io/en/stable/index.html)
+8. [Notebook Gallery](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
+9. [Physical Computing Lab](https://makeabilitylab.github.io/physcomp/signals/)
+10. [PCP from Audio Labs (o.a. Fraunhofer institut)](https://www.audiolabs-erlangen.de/resources/MIR/PCP/PCP.html)
+
+
+
 # Feedback control systems & Python
 
 Met dank aan Martin: https://python-control.readthedocs.io/en/0.10.1/intro.html  
