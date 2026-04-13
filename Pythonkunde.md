@@ -815,6 +815,17 @@ Bij het voorbeeld is dit ook het geval. De BLE import mislukt op Windows, waardo
 
 Belangrijk: je moet in index.rst op de juiste manier de docu subpaginas er in hangen, anders zie je wel wat maar ook niet veel.
 
+## Publicatie op readthedocs
+
+Ik heb een login aangemaakt en het dashboard van mijn account vind je [hier](https://app.readthedocs.org/dashboard/)
+
+## Ideën voor het publicatie van de APIdoc
+
+De html die door quickstart wordt gemaakt is niet heel mooi. Readthedocs van bijvoorbeeld pyvisa ziet er veel beter uit. Dat lijkt, voor zover ik nu kan zeggen, door twee dingen te komen:
+1. De configuratie in conf.py. Zie [hier](https://github.com/scikit-rf/scikit-rf/blob/master/doc/source/conf.py) een voorbeeld van scikit-rf.
+2. De setup van index.rst en regelateerde bestanden. Zie [hier](https://raw.githubusercontent.com/scikit-rf/scikit-rf/refs/heads/master/doc/source/index.rst) een voorbeeld van index.rst van scikit-rf.
+Wat opvalt is dat hier gewerkt wordt met referenties naar (zelf geschreven) subpagina's waarin ook sphinx commando's staan. Mijn voornemen is om op dergelijke wijze te verwerken in mijn eigen setup.
+
 ## links
 
 1. [ReadTheDocs tutorial](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html)
