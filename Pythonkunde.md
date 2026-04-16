@@ -804,10 +804,23 @@ En als het goed is worden de html bestanden in de subdir 'build' gezet.
 
 
 ## geklier
-Sphinx gaat heel snel mis en dan zie je geen doc van je code. 
-Dit is een site met goede instructies:https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html
-Er kan geoefend worden met de bijbehorende Github repo, waaruit de volgende conclusie is getrokken: alle aangehaalde imports moeten bestaan, anders gaat Sphinx op z'n bek. Een klein hikje in het proces en het gaat mis, waardoor er geen enkele docu wordt gegenereerd. Heel irritant, de log wordt ergens ver weg in een dir gedrukt, maar dat had ik wel in moeten kijken. Had veel tijd gescheeld.
+In het begin vond ik de omgang met Sphinx ronduit geklier. Een klein missertje in de configuratie levert absoluut geen apidoc op maar wel enorm veel errors. Gelukkig is er een site met goede instructies:https://sphinx-rtd-tutorial.readthedocs.io/en/latest/index.html
+Er is flink geoefend worden met de bij de tutorial behorende Github repo en daarna met de code in labcontrol repo. Belangrijkste conclusies na best wel veel geklier zijn:
+1. Alle, in de code aangehaalde imports moeten bestaan, anders gaat Sphinx op z'n bek. Een klein hikje in het proces en het gaat mis, waardoor er geen enkele docu wordt gegenereerd. 
+2. Sphinx logt, maar die log wordt ergens ver weg in een obscure directory gedrukt (Eerder een Windhoos probleem). In console output wordt locatie van het log bestand aangegeven. Even goed zoeken.
+3. Er bestaat (waarschijnlijk) een verschil tussen het generen van de doc op de lokale (Windows 11) computer en de generatie online op de ReadTheDocs server. Voor lokale generatie moet je de Python runtime voeden met het juiste pad, anders kan Sphinx de code niet vinden tijdens generatie. Vreemd, want tijdens de auto generatie van de *.rst bestanden zeurt Sphinx nergens over. Om lokale generatie aan de praat te krijgen heb ik het volgende toegevoegd aan mijn conf.py:
 
+```python
+# copied some configuration from https://github.com/pyvisa/pyvisa/blob/main/docs/source/conf.py
+import os
+import sys
+#sys.path.insert(0, os.path.abspath('../../labcontrol/'))
+sys.path.insert(0, os.path.abspath('../..'))
+sys.path.append(os.path.abspath('../../labcontrol'))
+sys.path.append(os.path.abspath('../../labcontrol/devices'))
+sys.path.append(os.path.abspath('..'))
+sys.path.append(os.path.abspath('.'))
+```
 ## Niet mokken, gewoon mocken!
 Bij het voorbeeld is dit ook het geval. De BLE import mislukt op Windows, waardoor Sphinx misgaat. Er is iets als een mockup configuratie, dat valt nog eens te testen, om te kijken of je niet alle refs hoeft te verwijderen in de code, zie https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html#confval-autodoc_mock_imports. Om de mislukte BLE import te onderdrukken voeg je het volgende aan conf.py toe:
 
