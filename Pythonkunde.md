@@ -818,8 +818,6 @@ import sys
 sys.path.insert(0, os.path.abspath('../..'))
 sys.path.append(os.path.abspath('../../labcontrol'))
 sys.path.append(os.path.abspath('../../labcontrol/devices'))
-sys.path.append(os.path.abspath('..'))
-sys.path.append(os.path.abspath('.'))
 ```
 ## Niet mokken, gewoon mocken!
 Bij het voorbeeld is dit ook het geval. De BLE import mislukt op Windows, waardoor Sphinx misgaat. Er is iets als een mockup configuratie, dat valt nog eens te testen, om te kijken of je niet alle refs hoeft te verwijderen in de code, zie https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html#confval-autodoc_mock_imports. Om de mislukte BLE import te onderdrukken voeg je het volgende aan conf.py toe:
