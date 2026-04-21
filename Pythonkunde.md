@@ -7,7 +7,37 @@ https://stackoverflow.com/questions/28130722/python-bytes-concatenation
 https://stackoverflow.com/questions/8263899/read-into-a-bytearray-at-an-offset
 
 # Python & lmfit
-In Python zitten standaard al een hoop wiskundige functies. Andere bibliotheken en utilities die gebruikt worden bij manipulatie van veel getallen (arrays) zijn Numpy en SciPy. Lmfit is een uitbreiding op de laatste, met name als je wilt parametriseren.
+In Python zitten standaard al een hoop wiskundige functies. Andere bibliotheken en utilities die gebruikt worden bij manipulatie van veel getallen (arrays) zijn Numpy en SciPy. Lmfit is een interessante uitbreiding op de laatste, met name voor curvefitting/schatten van parameters. Lmfit heeft hele mooie en uitgebreide documentatie.
+
+## Toepassing lmfit binnen Labcontrol
+Om het automatisch meten van een frequentieresponsie te verbeteren wordt er in de code gebruik gemaakt van lmfit.Model() met de bijbehorende lmfit.Model().fit(). Een frequentieresponsie is niks anders dan een AC sweep met sinussen. Je kies een start frequentie en je gaat in een aantal stappen naar een zelfgekozen stopfrequentie. Bij elke frequentie meet je met de oscilloscoop zowel het ingangssignaal als het uitgangssignaal. Door de beide sinusvormige waveforms fit een wiskundige sinus functie, waarbij het gaat om de parameters van beide signalen. Dat is toegevoegd omdat een simplistische meting door bij elke frequentie het maximum van de waveform te bepalen een lelijke plot van de overdracht opleverde. Het plotten van de parameters van de beide gefitte sinussen leverde een veel mooiere overdrachtsplot op.
+
+## Lmfit issues
+Tijdens de ontwikkeling van Labcontrol ben ik de volgende issues tegen gekomen:
+1. Fitten van een sinus gaat exponentieel meer tijd kosten ingeval van waveforms bestaande uit veel samples.
+2. Op de windows 11 werklaptop van Windesheim lijkt Python geen processor rescources te krijgen. Dit lijkt samen te vallen met bovenstaand punt.
+3. Er is een verschil tussen debugmode uitvoering en normal uitvoering (op een windows 11 Windesheim werklaptop): de code werkt wel (in acht nemen bovenstaande twee punten) in debug mode (zonder breakpoints), maar niet in normale uitvoeringsmode.
+
+Ad 2
+zie:
+
+https://stackoverflow.com/questions/33432204/launch-program-with-python-on-a-specific-core
+
+https://learn.microsoft.com/en-us/windows/win32/procthread/processor-groups
+
+
+Ad 3. Wanneer de sinusfitting wel werkt in debub, krijg je bij normale uitvoering de volgende melding:
+
+```
+File "C:\Users\p78511225\.pyenv\pyenv-win\versions\3.11.9\Lib\site-packages\lmfit\model.py", line 884, in _residual
+    diff = data - model
+           ~~~~~^~~~~~~
+ValueError: operands could not be broadcast together with shapes (7000,) (350,) 
+```
+
+Ergens wordt een array een factor 20 kleiner gemaakt. Hoe dan? 
+In deze [link](https://stackoverflow.com/questions/16220425/valueerror-operands-could-not-be-broadcast-together-with-shapes-0-26-when-u) staat een mogelijk oorzaak. Het kan dat een array ergens wordt omgezet in een list of ik heb ergens een list ingepropt. Daar gaat dan een matrix vermenigvuldig niet goed op.
+Vreemde is dat bij debug wel goed gaat en bij normal run niet. Timing issue? Misschien maar op een linux machine proberen of binnen WinPython?
 
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
