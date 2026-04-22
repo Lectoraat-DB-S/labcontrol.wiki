@@ -48,7 +48,7 @@ a. Uitsluiten van invloed van VSC, door uitvoering van de code op een linux mach
 b. De code nogeens een keer as-is op werklaptop windesheim uitvoeren, maar dan met de Tektronix oscilloscoop. Deze construeert waveforms van 2500 samples en dan is de code een stuk sneller. De vraag is of dan de code wel werkt in normale executie mode. 
 Opmerking: op 22/4/26 heb ik optie b uitgevoerd: as-is normaal laten runnen (dus NIET debug) met een Tektronix TDS2002C. Dat werkt goed, zie onderstaande plaatjes. Tenzij er andere gekke dingen onderwater gebeuren, denk ik dat een timeout afloopt, of dat een andere thread de inhoud van de databuffers die gebruikt worden bij het fitten, verminkt. De vraag is hoe deze hypothese kan onderbouwen/bewijzen.
 
-<img width="800" height="480" alt="afbeelding" src="https://github.com/user-attachments/assets/77ac43e4-a1fc-4820-9603-c17e1bd6440a" />
+<img width="800" height="440" alt="afbeelding" src="https://github.com/user-attachments/assets/77ac43e4-a1fc-4820-9603-c17e1bd6440a" />
 
 <img width="1920" height="980" alt="afbeelding" src="https://github.com/user-attachments/assets/39f90348-6d0d-47bb-8038-865b490e3798" />
 
