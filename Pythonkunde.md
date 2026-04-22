@@ -18,6 +18,9 @@ Tijdens de ontwikkeling van Labcontrol ben ik de volgende issues tegen gekomen:
 2. Op de windows 11 werklaptop van Windesheim lijkt Python geen processor rescources te krijgen. Dit lijkt samen te vallen met bovenstaand punt.
 3. Er is een verschil tussen debugmode uitvoering en normal uitvoering (op een windows 11 Windesheim werklaptop): de code werkt wel (in acht nemen bovenstaande twee punten) in debug mode (zonder breakpoints), maar niet in normale uitvoeringsmode.
 
+Ad 1.
+Bovenstaande uitspraak is gevolg van test op 21-4-2026 met een Siglent SDS1202X-E, waarbij er waveforms van 700k werden gemaakt. In debug mode duurde het dan heel erg lang voordat één fit klaar zou zijn. Ik heb daar niet opgewacht, ik heb uitvoering afgebroken en de bufferdiepte teruggeschroefd naar 7k samples. Nu werd de fit in redelijke tijd uitgevoerd.
+
 Ad 2
 zie:
 
@@ -36,8 +39,12 @@ ValueError: operands could not be broadcast together with shapes (7000,) (350,)
 ```
 
 Ergens wordt een array een factor 20 kleiner gemaakt. Hoe dan? 
-In deze [link](https://stackoverflow.com/questions/16220425/valueerror-operands-could-not-be-broadcast-together-with-shapes-0-26-when-u) staat een mogelijk oorzaak. Het kan dat een array ergens wordt omgezet in een list of ik heb ergens een list ingepropt. Daar gaat dan een matrix vermenigvuldig niet goed op.
-Vreemde is dat bij debug wel goed gaat en bij normal run niet. Timing issue? Misschien maar op een linux machine proberen of binnen WinPython?
+De melding "could not be broadcast" is een waarschijnlijk een fout vanuit Numpy. Met 'broadcasting' worden de regels bedoeld waarnmee Numpy probeert rekenkundige bewerkingen met matrices uit te voeren. Bij het uitvoeren van rekenkundige bewerkingen (+,-,*,/) in het geval dat de operanden matrices zijn, kent voorwaarden en regels, die verschillen per bewerking. Numpy heeft daar een aantal regels voor opgesteld (4 geloof ik), die van stal worden gehaald als de initële dimensies van de matrices niet passen bij de bewerking. In (het deel van) de foutmelding hierboven, staat een substracties van twee matrices. Het verschil tussen twee matrices is een elementsgewijze substracties. Dat kan hier niet: Numpy meldt dat de ene matrix 7000 groot is en de andere 350. Het eerste getal, 7000, kan kloppen, want dat is de ingestelde aantal samples per kanaal. Het tweede getal, 350, is mij duister.
+1. In deze [link](https://stackoverflow.com/questions/16220425/valueerror-operands-could-not-be-broadcast-together-with-shapes-0-26-when-u) staat een mogelijk oorzaak. Het kan zijn dat een array ergens wordt omgezet in een list of ik heb ergens (foutief) een list ingepropt. Daar gaat dan een (Numpy) matrix vermenigvuldig niet goed op. Het schijnt dat een matrix berekening met een list datatype verkeerd kan gaan, omdat de (automatische) conversie van list naar np.array binnen de Numpy functie niet goed gaat. Daarom is het advies bij Numpy matrixberekeningen alle matrix operanden vooraf naar np.array te converteren.
+2. Het vreemde is dat de fitting bij debug wel goed werkt en bij normale uitvoering bovenstaande error geeft. Dat sluit bovenstaande misschien niet uit, maar geeft eerder aan dat bovenstaande niet dé oorzaak is en/of het enige probleem van mijn code. Nu ken ik de verschillen niet tussen normale en debug executie van Python scripts op Windwos 11, maar ik doe twee 'educated guesses': 1. Uitvoering van code gaat in debug mode langzamer en dan werkt het wel. Iets met timing? 2. In debug mode houdt de runtime allerlei registers en statussen bij. Mijn vermoeden is dan dat Read/Write data secties strak afgescherm (d.m.v een semafoor of mutex) worden. Als dat correct is, kan bovenstaande fout ontstaand omdat de twee fitting procedures, die in de code direcht na elkaar worden opgestart, elkaar beïnvloeden. Zou het kunnen zijn dat (een deel van) lmfit of de code daaronder liggend, niet reentrant is? Daar heb ik een kort onderzoekje naar gedaan, waarbij het lijkt dat de lmfit code wel concurrency ondersteunt en dus reentrant zou moeten zijn. Opties:
+
+a. Uitsluiten van invloed van VSC, door uitvoering van de code op een linux machine of binnen WinPython (jupyter?
+b. De code nogeens een keer as-is op werklaptop windesheim uitvoeren, maar dan met de Tektronix oscilloscoop. Deze construeert waveforms van 2500 samples en dan is de code een stuk sneller
 
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
