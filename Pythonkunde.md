@@ -50,7 +50,7 @@ Opmerking: op 22/4/26 heb ik optie b uitgevoerd: as-is normaal laten runnen (dus
 
 <img width="800" height="440" alt="afbeelding" src="https://github.com/user-attachments/assets/77ac43e4-a1fc-4820-9603-c17e1bd6440a" />
 
-<img width="1920" height="980" alt="afbeelding" src="https://github.com/user-attachments/assets/39f90348-6d0d-47bb-8038-865b490e3798" />
+<img width="800" height="440" alt="afbeelding" src="https://github.com/user-attachments/assets/39f90348-6d0d-47bb-8038-865b490e3798" />
 
 
 c. De code herzien door het elke fit operatie in een eigen thread of zelf op een processor te duwen, met daarbij een eigen data-sectie die is afgescherm met semaforen of mutexen. Zie bovenstaande linkjes over het toekennen van een processor aan een Python taak en voor multiprocessing in Python, zie deze [link](https://docs.python.org/3/library/multiprocessing.html#) 
