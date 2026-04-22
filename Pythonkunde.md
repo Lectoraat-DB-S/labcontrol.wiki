@@ -44,7 +44,9 @@ De melding "could not be broadcast" is een waarschijnlijk een fout vanuit Numpy.
 2. Het vreemde is dat de fitting bij debug wel goed werkt en bij normale uitvoering bovenstaande error geeft. Dat sluit bovenstaande misschien niet uit, maar geeft eerder aan dat bovenstaande niet dé oorzaak is en/of het enige probleem van mijn code. Nu ken ik de verschillen niet tussen normale en debug executie van Python scripts op Windwos 11, maar ik doe twee 'educated guesses': 1. Uitvoering van code gaat in debug mode langzamer en dan werkt het wel. Iets met timing? 2. In debug mode houdt de runtime allerlei registers en statussen bij. Mijn vermoeden is dan dat Read/Write data secties strak afgescherm (d.m.v een semafoor of mutex) worden. Als dat correct is, kan bovenstaande fout ontstaand omdat de twee fitting procedures, die in de code direcht na elkaar worden opgestart, elkaar beïnvloeden. Zou het kunnen zijn dat (een deel van) lmfit of de code daaronder liggend, niet reentrant is? Daar heb ik een kort onderzoekje naar gedaan, waarbij het lijkt dat de lmfit code wel concurrency ondersteunt en dus reentrant zou moeten zijn. Opties:
 
 a. Uitsluiten van invloed van VSC, door uitvoering van de code op een linux machine of binnen WinPython (jupyter?
+
 b. De code nogeens een keer as-is op werklaptop windesheim uitvoeren, maar dan met de Tektronix oscilloscoop. Deze construeert waveforms van 2500 samples en dan is de code een stuk sneller. De vraag is of dan de code wel werkt in normale executie mode. 
+
 c. De code herzien door het elke fit operatie in een eigen thread of zelf op een processor te duwen, met daarbij een eigen data-sectie die is afgescherm met semaforen of mutexen. Zie bovenstaande linkjes over het toekennen van een processor aan een Python taak en voor multiprocessing in Python, zie deze [link](https://docs.python.org/3/library/multiprocessing.html#) 
 
 # Python dicts en lists
