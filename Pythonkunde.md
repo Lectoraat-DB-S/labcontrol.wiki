@@ -83,7 +83,7 @@ Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekeninten
 ## Toepassing in Labcontrol
 Multiprocessing lijkt goed te zijn uitgekauwd in Python en het lijkt ook goed te worden ondersteund door Windows 11. Er zijn veel manieren om hetzelfde voor elkaar te krijgen, waarbij het mij duidelijk is dat je goed moet weten wat je doet, anders a) retourneert de code niets of b) wordt de uitvoering van de code niet verdeeld over de fysieke processor. Laatste link hierboven, inhoud dateert van 8 jaar geleden, toont volgend voorbeeld met curvefit:
 
-```
+```Python
 # Creating curve fit function called
 def curvefunction(model, t, h, P0, lbounds, ubounds):
     try:
