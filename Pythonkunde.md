@@ -55,6 +55,18 @@ Opmerking: op 22/4/26 heb ik optie b uitgevoerd: as-is normaal laten runnen (dus
 
 c. De code herzien door het elke fit operatie in een eigen thread of zelf op een processor te duwen, met daarbij een eigen data-sectie die is afgescherm met semaforen of mutexen. Zie bovenstaande linkjes over het toekennen van een processor aan een Python taak en voor multiprocessing in Python, zie deze [link](https://docs.python.org/3/library/multiprocessing.html#) 
 
+# Python en parallellisme
+In aansluiting op eind van de sectie over lmfit, deze sectie over Pythons (ingebouwde) ondersteuning voor parallellisme.
+Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekenintensieve taken die veel tijd kosten, parallel uit te voeren.
+
+https://stackoverflow.com/questions/74445351/python-multiprocessing-of-class-method
+
+https://docs.python.org/3/library/concurrency.html
+
+[Run Python faster with c](https://towardsdatascience.com/make-python-up-to-150x-faster-with-c/)
+
+[LaunchPythonProgrammOnASpecCore](https://stackoverflow.com/questions/33432204/launch-program-with-python-on-a-specific-core)
+
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
 1. Lange bestanden met enorme berg aan Python code.
