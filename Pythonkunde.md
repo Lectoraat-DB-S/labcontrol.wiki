@@ -59,6 +59,7 @@ c. De code herzien door het elke fit operatie in een eigen thread of zelf op een
 In aansluiting op eind van de sectie over lmfit, deze sectie over Pythons (ingebouwde) ondersteuning voor parallellisme.
 Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekenintensieve taken die veel tijd kosten, parallel uit te voeren.
 
+[multithreadingVSmulitprocess](https://medium.com/contentsquare-engineering-blog/multithreading-vs-multiprocessing-in-python-ece023ad55a)
 https://stackoverflow.com/questions/74445351/python-multiprocessing-of-class-method
 
 [Concurrency-Python.org](https://docs.python.org/3/library/concurrency.html)
