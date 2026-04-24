@@ -74,6 +74,7 @@ Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekeninten
 * [PythonFreeThreadingJit](https://realpython.com/python313-free-threading-jit/)
 * [ShowExecutorsInProcessPoolExecutor](https://stackoverflow.com/questions/66663466/show-the-running-executors-identifications-in-processpoolexecutor)
 * [MultiProcAMemberFunc](https://stackoverflow.com/questions/49636078/multiprocessing-a-member-function)
+* [MultiProcMemFuncClassInArray](https://stackoverflow.com/questions/70427812/multi-processing-member-function-of-a-class-store-in-array-in-python)
 
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
