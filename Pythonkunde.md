@@ -80,6 +80,36 @@ Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekeninten
 * [Uitleg Pickel bij Multiprocessing](https://stackoverflow.com/questions/72015099/how-to-call-a-function-that-is-inside-another-function-using-pool-multiprocessin)
 * [lmfit icm multiprocessing](https://www.reddit.com/r/Python/comments/7r9ls9/looking_for_help_a_good_guide_to_parallelising/)
 
+## Toepassing in Labcontrol
+Multiprocessing lijkt goed te zijn uitgekauwd in Python en het lijkt ook goed te worden ondersteund door Windows 11. Er zijn veel manieren om hetzelfde voor elkaar te krijgen, waarbij het mij duidelijk is dat je goed moet weten wat je doet, anders a) retourneert de code niets of b) wordt de uitvoering van de code niet verdeeld over de fysieke processor. Laatste link hierboven, inhoud dateert van 8 jaar geleden, toont volgend voorbeeld met curvefit:
+
+```
+# Creating curve fit function called
+def curvefunction(model, t, h, P0, lbounds, ubounds):
+    try:
+        opt, cov = curve_fit(model, t, h, p0=P0, bounds=(lbounds, ubounds))
+    except RuntimeError as e:
+        print(e)
+        opt = np.full(5, np.inf)
+return opt
+
+# Monte Carlo method to find best fit
+data = []
+
+for j in range(n_runs):
+    # Create list of tuples for starmap
+    i1, i2, i3, i4, i5 = np.random.choice(n_samaples, 5)
+    initial_guess = (amplitude[i1], period[i3], phase[i2], Velocity[i4], Acceleration[i5])
+    CurvefitValues = (sin_vel_model, t_diff, v, initial_guess, lower_limits, upper_limits)
+    data.append(CurvefitValues)
+
+# Use Pool and curvefit to get all the parameters
+with Pool(2*cpu_count()-1) as pool:
+    out = pool.starmap(curvefunction, data)
+    pool.close()
+    pool.join()
+```
+
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
 1. Lange bestanden met enorme berg aan Python code.
