@@ -63,12 +63,16 @@ https://stackoverflow.com/questions/74445351/python-multiprocessing-of-class-met
 
 [Concurrency-Python.org](https://docs.python.org/3/library/concurrency.html)
 [Multiprocessor-Python.org](https://docs.python.org/3/library/multiprocessing.html#)
+[Concurrency-Python.org](https://docs.python.org/3/library/concurrency.html)
 
 [Run Python faster with c](https://towardsdatascience.com/make-python-up-to-150x-faster-with-c/)
 
 [LaunchPythonProgrammOnASpecCore](https://stackoverflow.com/questions/33432204/launch-program-with-python-on-a-specific-core)
 
 [SpeedUpPythonWithConcurrency](https://realpython.com/python-concurrency/)
+[IntroPythonThreading](https://realpython.com/intro-to-python-threading/)
+[PythonThreadsIntro](https://medium.com/@staytechrich/threading-001-introduction-to-python-threads-5ba62d6c70d2)
+[PythonFreeThreadingJit](https://realpython.com/python313-free-threading-jit/)
 
 [ShowExecutorsInProcessPoolExecutor](https://stackoverflow.com/questions/66663466/show-the-running-executors-identifications-in-processpoolexecutor)
 
