@@ -80,7 +80,7 @@ Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekeninten
 * [Uitleg Pickel bij Multiprocessing](https://stackoverflow.com/questions/72015099/how-to-call-a-function-that-is-inside-another-function-using-pool-multiprocessin)
 * [lmfit icm multiprocessing](https://www.reddit.com/r/Python/comments/7r9ls9/looking_for_help_a_good_guide_to_parallelising/)
 
-## Toepassing in Labcontrol
+## Een eerste analyse van bovenstaande
 Multiprocessing lijkt goed te zijn uitgekauwd in Python en het lijkt ook goed te worden ondersteund door Windows 11. Er zijn veel manieren om hetzelfde voor elkaar te krijgen, waarbij het mij duidelijk is dat je goed moet weten wat je doet, anders a) retourneert de code niets of b) wordt de uitvoering van de code niet verdeeld over de fysieke processor. Laatste link hierboven, inhoud dateert van 8 jaar geleden, toont volgend voorbeeld met curvefit:
 
 ```Python
@@ -109,7 +109,22 @@ with Pool(2*cpu_count()-1) as pool:
     pool.close()
     pool.join()
 ```
+Helaas niet een volledig voorbeeld maar ik kan er wel iets uithalen. Op basis van de andere links durf ik aan te nemen dat de volledige versie van bovenstaande code wel echt gewerkt heeft/zou kunnen werken. De reden is dat de functies en de data globale scope hebben in het voorbeeld. Dat is iets wat ik niet ga willen binnen Labcontrol, waar de fitting gedaan wordt binnen lidfuncties van klassen. Dat lijkt ook te moeten kunnen, zie onderstaand voorbeeld van [stack overflow](https://stackoverflow.com/questions/72015099/how-to-call-a-function-that-is-inside-another-function-using-pool-multiprocessin):
 
+```Python
+from multiprocessing import Pool
+
+class Wrap:
+    def inside(self, a):
+        print(a)
+
+def main():
+    pool = Pool() 
+    pool.map(Wrap().inside, 'Ok' * 10)
+
+if __name__ == '__main__':
+    main()
+```
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
 1. Lange bestanden met enorme berg aan Python code.
