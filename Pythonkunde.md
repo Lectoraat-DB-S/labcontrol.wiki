@@ -78,6 +78,7 @@ Python biedt een aantal mogelijkheden aan om blokkerende I/O calls of rekeninten
 * [MultiProcWithQueue](https://eli.thegreenplace.net/2012/01/16/python-parallelizing-cpu-bound-tasks-with-multiprocessing/)
 * [Uitgebreide uitleg over Pool.map() functie](https://stackoverflow.com/questions/53751050/multiprocessing-understanding-logic-behind-chunksize)
 * [Uitleg Pickel bij Multiprocessing](https://stackoverflow.com/questions/72015099/how-to-call-a-function-that-is-inside-another-function-using-pool-multiprocessin)
+* [lmfit icm multiprocessing](https://www.reddit.com/r/Python/comments/7r9ls9/looking_for_help_a_good_guide_to_parallelising/)
 
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
