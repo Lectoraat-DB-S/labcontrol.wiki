@@ -125,6 +125,46 @@ def main():
 if __name__ == '__main__':
     main()
 ```
+Met bovenstaande wat getest. De manier van (om)denken zodat het (op mijn manier) past in labcontrol lukt niet zo best. Dat komt waarschijnlijk vooral omdat ik zelf graag werk met queues in geval met freertos of QNX. Daarom spreek de richting van de inhoud uit deze [link](https://eli.thegreenplace.net/2012/01/16/python-parallelizing-cpu-bound-tasks-with-multiprocessing/) mij veel meer aan:
+````Python
+def mp_factorizer(nums, nprocs):
+    def worker(nums, out_q):
+        """ The worker function, invoked in a process. 'nums' is a
+            list of numbers to factor. The results are placed in
+            a dictionary that's pushed to a queue.
+        """
+        outdict = {}
+        for n in nums:
+            outdict[n] = factorize_naive(n)
+        out_q.put(outdict)
+
+    # Each process will get 'chunksize' nums and a queue to put his out
+    # dict into
+    out_q = Queue()
+    chunksize = int(math.ceil(len(nums) / float(nprocs)))
+    procs = []
+
+    for i in range(nprocs):
+        p = multiprocessing.Process(
+                target=worker,
+                args=(nums[chunksize * i:chunksize * (i + 1)],
+                      out_q))
+        procs.append(p)
+        p.start()
+
+    # Collect all results into a single result dict. We know how many dicts
+    # with results to expect.
+    resultdict = {}
+    for i in range(nprocs):
+        resultdict.update(out_q.get())
+
+    # Wait for all worker processes to finish
+    for p in procs:
+        p.join()
+
+    return resultdict
+```
+De volledige code van de snippets die in de bron blog staat, kun je [hier](https://github.com/eliben/code-for-blog/tree/main/2012/parallel_python_multiprocessing) vinden.
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
 1. Lange bestanden met enorme berg aan Python code.
