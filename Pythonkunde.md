@@ -129,7 +129,7 @@ if __name__ == '__main__':
 
 Met bovenstaande wat getest. De manier van (om)denken zodat het (op mijn manier) past in labcontrol lukt niet zo best. Dat komt waarschijnlijk vooral omdat ik zelf graag werk met queues in geval met freertos of QNX. Daarom spreek de richting van de inhoud uit deze [link](https://eli.thegreenplace.net/2012/01/16/python-parallelizing-cpu-bound-tasks-with-multiprocessing/) mij veel meer aan:
 
-````Python
+```Python
 def mp_factorizer(nums, nprocs):
     def worker(nums, out_q):
         """ The worker function, invoked in a process. 'nums' is a
