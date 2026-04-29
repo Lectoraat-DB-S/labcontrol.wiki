@@ -1004,3 +1004,4 @@ Wat opvalt is dat hier gewerkt wordt met referenties naar (zelf geschreven) subp
 3. [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
 4. [Artikel over schrijven APIdoc](https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/)
 5. [Een Restructured Text Cheatsheet](https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst)
+6. [Code highlighting in Sphinx](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#code-examples)
