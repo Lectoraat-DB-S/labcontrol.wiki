@@ -167,6 +167,7 @@ def mp_factorizer(nums, nprocs):
 
     return resultdict
 ```
+
 De volledige code van de snippets die in de bron blog staat, kun je [hier](https://github.com/eliben/code-for-blog/tree/main/2012/parallel_python_multiprocessing) vinden.
 # Python dicts en lists
 Net elk apparaat reageert even handig op foutieve SCPI commando's. Robuuste code zou moeten controleren of een parameter wel mag en zou ook een input parameters moeten vertalen naar de juiste SCPI notatie, indien mogelijk. De oplossing tot nu is dat elke methode van elk afzonderlijke instrument driver, zowel de input parameters controleert op correcte type en range en vervolgens zorg draagt voor de vertaling in correcte SCPI. Dat heeft nadelen:
