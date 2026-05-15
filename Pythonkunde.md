@@ -1,5 +1,8 @@
 Al programmerende leer je meer van de mogelijkheden van een taal, of anders gezegd gaandeweg het programmeren zie je in dat je van een facet van de taal geen bal snapt. Dan zoek je dat uit. Deze pagina is een verzameling van die zoektocht, om te voorkomen dat hetgeen geleerd is weer zo makkelijk vervliegt.
 
+# Public en private in Python:
+Public en private werkt in Python anders dan bij Java en C#. Dit [artikel](https://realpython.com/python-double-underscore/)
+
 # Python & bytes
 
 https://stackoverflow.com/questions/28130722/python-bytes-concatenation
