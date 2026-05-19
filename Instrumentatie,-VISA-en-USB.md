@@ -4,8 +4,18 @@ Voor het schrijven van de code van Labcontrol zijn een aantal keuzes gemaakt:
 3. NI-VISA. De VISA implementatie van National Instruments (NI) was oorspronkelijk de eerste keuze, omdat NI al bekend was vanwege eerdere ervaringen met LABVIEW.
 
 # VISA
+Enige info over Virtual Instrument Software Architecture (VISA). Het eerste dat ik tegenkwam tijdens het coderen van labcontrol.
+
+## Wat is VISA
 Virtual instrument software architecture (VISA) was en is nog steeds het fundamentele uitgangspunt in de ontwikkeling van labcontrol. VISA is dé 'application programming interface' (API) van veel Test & Measurement (T&M) producenten. De VISA standaard specificeert communicatie tussen computer en apparaat, niet alleen over de specifieke T&M bussen als GPIB en VXI, maar beschrijft ook protocollen over PC intefaces zoals TCP/IP (via VXI-11 specificatie) en USB (middels USBTMC). VISA wordt tegenwoordig beheerd door [IVI Foundation](http://www.ivifoundation.org/).
 Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de grote T&M bedrijven veelal een eigen VISA driver ter beschikking hebben. Dit zou een goede alternatief kunnen zijn voor de installatie van de standaard NI-VISA drivers software, waarmee je direct ook een enorme berg aan 'bloatware' op jouw computer installeert. Helaas zijn die drivers vaak (alleen) beschikbaar op de NI site die niet echt uitblinkt in gebruiksvriendelijkheid, zeker niet in de sectie 'third party drivers'.
+
+## VISA en instrument control
+De ontwikkeling van labcontrol zit in de fase dat meerdere processen interacteren met één instrument. De Python aansturing kan daar nu niet meer omgaan, met het risico dat acquisities verstoord worden met als resultaat corrupte data. Het is op dit moment het gebrek van de code, niet van VISA. Een VISA compliant apparaat moet met aanvragen meerdere clients tegelijkertijd om kunnen gaan. VISA biedt hiervoor de mogelijkheid om o.a. de status van een apparaat te wissen en uit te lezen. Deze interface zal tzt bestudeerd,uitgezocht en gebruikt moeten worden in de labcontrol code.
+
+Interessante links betreffende dit onderwerp:
+* [Using Instrument Status Register](https://www.ni.com/en/support/documentation/supplemental/06/using-instrument-status-registers-and-service-requests-in-labvie.html)
+* [Event Handling - PyVisa](https://pyvisa.readthedocs.io/en/latest/introduction/event_handling.html)
 
 ## VISA Links
 
