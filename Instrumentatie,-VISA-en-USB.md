@@ -19,6 +19,7 @@ Interessante links betreffende dit onderwerp:
 * [StackOverflow discussie: wachten tijdens calls](https://stackoverflow.com/questions/30725746/is-it-normal-to-wait-for-some-time-between-operations-under-the-visa-protocol)
 * [VISA Timeout Considerations](https://coppermountaintech.com/help-r/visa-timeout-considerations.html)
 * [Synchronizing Instruments - KeySight](https://www.keysight.com/us/en/lib/resources/training-materials/synchronizing-instrument-io-with-opc-srq-and-polling.html)
+* [VXI & Python LAN control Siglent apparatuur](https://telonic.co.uk/programming-example-using-vxi11-lxi-and-python-for-lan-control-without-sockets/)
 
 ## VISA Links
 
