@@ -17,6 +17,8 @@ Interessante links betreffende dit onderwerp:
 * [Using Instrument Status Register](https://www.ni.com/en/support/documentation/supplemental/06/using-instrument-status-registers-and-service-requests-in-labvie.html)
 * [Event Handling - PyVisa](https://pyvisa.readthedocs.io/en/latest/introduction/event_handling.html)
 * [StackOverflow discussie: wachten tijdens calls](https://stackoverflow.com/questions/30725746/is-it-normal-to-wait-for-some-time-between-operations-under-the-visa-protocol)
+* [VISA Timeout Considerations](https://coppermountaintech.com/help-r/visa-timeout-considerations.html)
+* [Synchronizing Instruments - KeySight](https://www.keysight.com/us/en/lib/resources/training-materials/synchronizing-instrument-io-with-opc-srq-and-polling.html)
 
 ## VISA Links
 
