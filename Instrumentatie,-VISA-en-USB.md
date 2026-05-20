@@ -35,6 +35,9 @@ Mocht dat niet meer gelden (het artikel noemt een voorbeeld) dan geeft NI de vol
 
 ## VISA Links
 
+[Intro to SCPI & PyVisa](https://goughlui.com/2021/03/28/tutorial-introduction-to-scpi-automation-of-test-equipment-with-pyvisa/)
+
+
 https://documentation.help/VISA.NET/
 
 Hele interessante website over instrument control icm Python:
