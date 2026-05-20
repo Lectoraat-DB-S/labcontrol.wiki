@@ -15,6 +15,7 @@ De ontwikkeling van labcontrol zit in de fase dat meerdere processen interactere
 
 Interessante links betreffende dit onderwerp:
 1.  [Using Instrument Status Register](https://www.ni.com/en/support/documentation/supplemental/06/using-instrument-status-registers-and-service-requests-in-labvie.html)
+2. [PyVISA docs](https://www.pyvisa.com/docs)
 2. [Event Handling - PyVisa](https://pyvisa.readthedocs.io/en/latest/introduction/event_handling.html)
 3. [StackOverflow discussie: wachten tijdens calls](https://stackoverflow.com/questions/30725746/is-it-normal-to-wait-for-some-time-between-operations-under-the-visa-protocol)
 4. [VISA Timeout Considerations](https://coppermountaintech.com/help-r/visa-timeout-considerations.html)
