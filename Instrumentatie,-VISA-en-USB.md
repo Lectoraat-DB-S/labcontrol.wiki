@@ -14,12 +14,24 @@ Op IVI Foundation site is veel documentatie te vinden, waaruit blijkt dat de gro
 De ontwikkeling van labcontrol zit in de fase dat meerdere processen interacteren met één instrument. De Python aansturing kan daar nu niet meer omgaan, met het risico dat acquisities verstoord worden met als resultaat corrupte data. Het is op dit moment het gebrek van de code, niet van VISA. Een VISA compliant apparaat moet met aanvragen meerdere clients tegelijkertijd om kunnen gaan. VISA biedt hiervoor de mogelijkheid om o.a. de status van een apparaat te wissen en uit te lezen. Deze interface zal tzt bestudeerd,uitgezocht en gebruikt moeten worden in de labcontrol code.
 
 Interessante links betreffende dit onderwerp:
-* [Using Instrument Status Register](https://www.ni.com/en/support/documentation/supplemental/06/using-instrument-status-registers-and-service-requests-in-labvie.html)
-* [Event Handling - PyVisa](https://pyvisa.readthedocs.io/en/latest/introduction/event_handling.html)
-* [StackOverflow discussie: wachten tijdens calls](https://stackoverflow.com/questions/30725746/is-it-normal-to-wait-for-some-time-between-operations-under-the-visa-protocol)
-* [VISA Timeout Considerations](https://coppermountaintech.com/help-r/visa-timeout-considerations.html)
-* [Synchronizing Instruments - KeySight](https://www.keysight.com/us/en/lib/resources/training-materials/synchronizing-instrument-io-with-opc-srq-and-polling.html)
-* [VXI & Python LAN control Siglent apparatuur](https://telonic.co.uk/programming-example-using-vxi11-lxi-and-python-for-lan-control-without-sockets/)
+1.  [Using Instrument Status Register](https://www.ni.com/en/support/documentation/supplemental/06/using-instrument-status-registers-and-service-requests-in-labvie.html)
+2. [Event Handling - PyVisa](https://pyvisa.readthedocs.io/en/latest/introduction/event_handling.html)
+3. [StackOverflow discussie: wachten tijdens calls](https://stackoverflow.com/questions/30725746/is-it-normal-to-wait-for-some-time-between-operations-under-the-visa-protocol)
+4. [VISA Timeout Considerations](https://coppermountaintech.com/help-r/visa-timeout-considerations.html)
+5. [Synchronizing Instruments - KeySight](https://www.keysight.com/us/en/lib/resources/training-materials/synchronizing-instrument-io-with-opc-srq-and-polling.html)
+6. [VXI & Python LAN control Siglent apparatuur](https://telonic.co.uk/programming-example-using-vxi11-lxi-and-python-for-lan-control-without-sockets/)
+
+Ad 1. Redelijk duidelijk artikel van NI met uitgebreide uitleg over hoe de de status van een meetinstrument kan uitlezen. Hierbij een korte samenvatting. Het artikel begint met de stelling dat voor de meeste gevallen geldt dat synchrone communicatie met 'message based instruments' voldoende is. De aanname is dat de in de meeste gevallen een eenmalig enkelvoudige meting/acquisitie dusdanig snel is, dat je vanuit de besturing gezien een vrijwel onmiddellijke reactie van het apparaat kan verwachten. Enige geavanceerde controle over het apparaat is dan niet nodig.
+
+Mocht dat niet meer gelden (het artikel noemt een voorbeeld) dan geeft NI de volgende programmatische opties gebaseerd op door IEEE.488.2 geboden functionaliteit:
+1. Zet de VISA timeout property op een hoge waarde.
+2. Query synchronisatie door het continu uitlezen van het Status Byte Register. In PyVisa kan dit via de functie (methode) read_stb van de Messagebased Resource class
+3. Query synchronisatie door het gebruiken van zgn. 'Service Requests'.
+4. Command synchronisatie door het gebruiken van 'Service Requests'
+5. Reageren op events die kunnen optreden, ook dit gaat via 'Service Requests'
+6. Opvragen van en reageren op instrument specifieke events.
+
+ 
 
 ## VISA Links
 
