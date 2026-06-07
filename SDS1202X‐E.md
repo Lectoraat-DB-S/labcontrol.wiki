@@ -24,3 +24,5 @@ https://github.com/4x1md/sds1004x_bode
 
 [een pagina van een zekere Joel](https://airwebreathe.org.uk/doku.php?id=start)
 [Sigrok IEEE488 proto decoder](https://sigrok.org/wiki/Protocol_decoder:Ieee488)
+
+[Timeout bij SDS2000](https://github.com/python-ivi/python-vxi11/issues/18)
